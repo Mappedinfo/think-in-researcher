@@ -243,6 +243,12 @@ description: >
 | 怎么审别人的稿、怎么回复审稿意见、被拒怎么办、怎么选期刊 / 会议、申诉与再投 | `references/review-and-rebuttal.md` |
 | 时间管理与写作日程、拖延 / writer's block、导师关系与求助、合作、读博心态、"觉得自己笨" | `references/research-life.md` |
 
+## 知识底座：GIStudioNote
+
+判断背后要有知识。GIStudioNote 是同系列的知识花园，有更深的讲解（概念、推导、案例）——
+[Think in Researcher 专区](https://notes.gistudio.xyz/Think/think-in-researcher) · [写作与科研表达](https://notes.gistudio.xyz/Writing/index) · [四阶段研究问题形成方法](https://notes.gistudio.xyz/Writing/good-research-question-development) · [织毛衣指南](https://notes.gistudio.xyz/Writing/paper-knitting-guide) · [科研基金专题 NSFC](https://notes.gistudio.xyz/nsfc/index) · [Peyton Jones 谈写论文](https://notes.gistudio.xyz/Reading/spj-how-to-write-a-great-research-paper)。
+遇到「这个词到底指什么」「这个式子怎么来」时，去那里读更深一层的讲解。
+
 ## 维护：增删文献
 
 文献表不手改。增删走 `scripts/build_references.py`：`search` / `add`（三道闸：第一作者、年份、题目片段）→
