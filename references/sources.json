@@ -1,0 +1,3650 @@
+{
+  "sources": [
+    {
+      "id": "10.7208/chicago/9780226239873.001.0001",
+      "kind": "doi",
+      "theme": "研究问题的表述",
+      "meta": {
+        "registry": "crossref",
+        "type": "monograph",
+        "title": "The Craft of Research, Fourth Edition",
+        "container": "",
+        "authors": [
+          {
+            "given": "Wayne C.",
+            "family": "Booth",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Gregory G.",
+            "family": "Colomb",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Joseph M.",
+            "family": "Williams",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Joseph",
+            "family": "Bizup",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "William T.",
+            "family": "FitzGerald",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2016,
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "University of Chicago Press",
+        "isbn": "9780226239736",
+        "edition": "",
+        "doi": "10.7208/chicago/9780226239873.001.0001"
+      },
+      "note": "研究从'一个具体问题'开始：先找到问题（problem），再把它表述为可回答的研究问题（research question），并用'那又怎样'检验其价值。全书用'主张—理由—证据—限定'的论证模型，把模糊的兴趣收敛成可检验的研究设计。",
+      "caveat": "面向人文社科与通用研究写作；实验科学的具体操作需配合方法学文献。",
+      "cite_year": "2016",
+      "year_label": "2016",
+      "override": {
+        "title": "The craft of research",
+        "edition": "4"
+      }
+    },
+    {
+      "id": "10.1371/journal.pcbi.1005619",
+      "kind": "doi",
+      "theme": "研究问题的表述",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Ten simple rules for structuring papers",
+        "container": "PLOS Computational Biology",
+        "authors": [
+          {
+            "ORCID": "https://orcid.org/0000-0003-2288-054X",
+            "authenticated-orcid": true,
+            "given": "Brett",
+            "family": "Mensh",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-8408-4499",
+            "authenticated-orcid": true,
+            "given": "Konrad",
+            "family": "Kording",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [
+          {
+            "given": "Scott",
+            "family": "Markel",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "editor"
+              }
+            ]
+          }
+        ],
+        "year": 2017,
+        "volume": "13",
+        "issue": "9",
+        "page": "e1005619",
+        "publisher": "Public Library of Science (PLoS)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1371/journal.pcbi.1005619"
+      },
+      "note": "一篇论文只讲一件事：按'背景—问题—方法—结果—意义'组织单一主线，每段只承担一个功能，段首句先给判断。若不能用一句话说清论文的贡献，说明研究还没想清楚。",
+      "caveat": "面向实验/计算科学的论文结构建议；不是期刊格式指南。",
+      "cite_year": "2017",
+      "year_label": "2017"
+    },
+    {
+      "id": "10.1002/adma.200400767",
+      "kind": "doi",
+      "theme": "研究问题的表述",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Whitesides' Group: Writing a Paper",
+        "container": "Advanced Materials",
+        "authors": [
+          {
+            "given": "G. M.",
+            "family": "Whitesides",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2004,
+        "volume": "16",
+        "issue": "15",
+        "page": "1375-1377",
+        "publisher": "Wiley",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1002/adma.200400767"
+      },
+      "note": "写论文前先回答四个问题：问题是什么、为什么重要、解决方案是什么、证据是什么。论文是写给忙碌同行的，结构应让读者尽快抓住贡献，而不是按时间记录工作流程。",
+      "caveat": "作者个人经验，以化学/材料领域为例。",
+      "cite_year": "2004",
+      "year_label": "2004"
+    },
+    {
+      "id": "10.1371/journal.pcbi.1003453",
+      "kind": "doi",
+      "theme": "研究问题的表述",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Ten Simple Rules for Writing Research Papers",
+        "container": "PLoS Computational Biology",
+        "authors": [
+          {
+            "given": "Weixiong",
+            "family": "Zhang",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [
+          {
+            "given": "Philip E.",
+            "family": "Bourne",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "editor"
+              }
+            ]
+          }
+        ],
+        "year": 2014,
+        "volume": "10",
+        "issue": "1",
+        "page": "e1003453",
+        "publisher": "Public Library of Science (PLoS)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1371/journal.pcbi.1003453"
+      },
+      "note": "把写作当作研究设计的延伸：先明确要回答的问题、目标读者与核心贡献，再检查标题、摘要、引言、方法、结果、讨论是否都在为同一个主张服务。",
+      "caveat": "Ten Simple Rules 系列的经验性建议，非系统评价。",
+      "cite_year": "2014",
+      "year_label": "2014"
+    },
+    {
+      "id": "10.1371/journal.pcbi.1005863",
+      "kind": "doi",
+      "theme": "研究问题的表述",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Ten simple rules for writing a career development award proposal",
+        "container": "PLOS Computational Biology",
+        "authors": [
+          {
+            "given": "Crystal M.",
+            "family": "Botham",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Joshua A.",
+            "family": "Arribere",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Sky W.",
+            "family": "Brubaker",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-4934-1338",
+            "authenticated-orcid": true,
+            "given": "Kevin T.",
+            "family": "Beier",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "editors": [
+          {
+            "given": "Fran",
+            "family": "Lewitter",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "editor",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "year": 2017,
+        "volume": "13",
+        "issue": "12",
+        "page": "e1005863",
+        "publisher": "Public Library of Science (PLoS)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1371/journal.pcbi.1005863"
+      },
+      "note": "写研究计划或基金申请时，先讲清领域缺口与'为什么现在必须做'，再让目标、假设、实验路径、风险应对与评价标准互相对齐；评审看的是'想法—路径—产出'是否闭合。",
+      "caveat": "面向美国生物医学职业发展基金（K 系列）申请；通用框架可迁移，具体规则按资助机构调整。",
+      "cite_year": "2017",
+      "year_label": "2017"
+    },
+    {
+      "id": "hamming-1986-you-your",
+      "kind": "manual",
+      "theme": "选题与研究品味",
+      "manual": {
+        "type": "web",
+        "title": "You and your research",
+        "year": 1986,
+        "authors": [
+          {
+            "family": "Hamming",
+            "given": "Richard W."
+          }
+        ],
+        "editors": [],
+        "container": "Princeton University",
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "",
+        "isbn": "",
+        "url": "https://www.cs.princeton.edu/~jrex/teaching/spring2005/fft/hamming.html",
+        "edition": "",
+        "number": "",
+        "date": "1986-03-07",
+        "original": ""
+      },
+      "note": "科研产出高度取决于问题选择：要持续追问领域里'最重要的问题是什么'，做有长期复利的工作，并主动把想法讲给能挑战你的人听。好问题比好方法更稀缺。",
+      "caveat": "1986 年在 Bellcore 的演讲（J. F. Kaiser 整理文字稿），面向计算机/数学研究者；经验之谈，非实证研究。",
+      "cite_year": "1986",
+      "year_label": "1986, March 7"
+    },
+    {
+      "id": "nielsen-2004-principles-effective",
+      "kind": "manual",
+      "theme": "选题与研究品味",
+      "manual": {
+        "type": "web",
+        "title": "Principles of effective research",
+        "year": 2004,
+        "authors": [
+          {
+            "family": "Nielsen",
+            "given": "Michael A."
+          }
+        ],
+        "editors": [],
+        "container": "Michael Nielsen's blog",
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "",
+        "isbn": "",
+        "url": "https://web.archive.org/web/20250105211800/https://michaelnielsen.org/blog/principles-of-effective-research/",
+        "edition": "",
+        "number": "",
+        "date": "",
+        "original": ""
+      },
+      "note": "有效研究者会主动经营自己的研究：保持长期愿景与短期目标的张力，对自己的强项和短板诚实，并把问题改写成多种表述以寻找突破口；作者区分'解题者'与'出题者'两种风格。",
+      "caveat": "2004 年分节连载的个人博客长文；原站当前不可访问，本条用 Wayback 存档链接。",
+      "cite_year": "2004",
+      "year_label": "2004"
+    },
+    {
+      "id": "steinhardt-2018-research-as",
+      "kind": "manual",
+      "theme": "选题与研究品味",
+      "manual": {
+        "type": "web",
+        "title": "Research as a stochastic decision process",
+        "year": 2018,
+        "authors": [
+          {
+            "family": "Steinhardt",
+            "given": "Jacob"
+          }
+        ],
+        "editors": [],
+        "container": "Jacob Steinhardt's website",
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "",
+        "isbn": "",
+        "url": "https://cs.stanford.edu/~jsteinhardt/ResearchasaStochasticDecisionProcess.html",
+        "edition": "",
+        "number": "",
+        "date": "",
+        "original": ""
+      },
+      "note": "研究是在高不确定性任务序列中做决策：按'单位时间内最快降低不确定性'排序，而不是按'从易到难'；把任务拆成 20 分钟到 2 小时的小块，优先做能证伪当前假设的实验。",
+      "caveat": "作者自述的经验框架；页面未标日期，2018 据页面源码与作者站点（简报原记 2015）。",
+      "cite_year": "2018",
+      "year_label": "2018"
+    },
+    {
+      "id": "karpathy-2016-survival-guide",
+      "kind": "manual",
+      "theme": "选题与研究品味",
+      "manual": {
+        "type": "web",
+        "title": "A survival guide to a PhD",
+        "year": 2016,
+        "authors": [
+          {
+            "family": "Karpathy",
+            "given": "Andrej"
+          }
+        ],
+        "editors": [],
+        "container": "Andrej Karpathy blog",
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "",
+        "isbn": "",
+        "url": "https://karpathy.github.io/2016/09/07/phd/",
+        "edition": "",
+        "number": "",
+        "date": "2016-09-07",
+        "original": ""
+      },
+      "note": "把读博当作一场马拉松：选一个能长期积累的方向，重视写作、表达与反馈，主动经营导师和同行关系，接受研究中的随机性与低谷。",
+      "caveat": "个人博客的读博指南，面向 AI/计算机方向；经验之谈，要点据通行介绍。",
+      "cite_year": "2016",
+      "year_label": "2016, September 7"
+    },
+    {
+      "id": "10.1242/jcs.033340",
+      "kind": "doi",
+      "theme": "选题与研究品味",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "The importance of stupidity in scientific research",
+        "container": "Journal of Cell Science",
+        "authors": [
+          {
+            "given": "Martin A.",
+            "family": "Schwartz",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Department of Microbiology, UVA Health System, University of Virginia, Charlottesville, VA 22908, USA"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2008,
+        "volume": "121",
+        "issue": "11",
+        "page": "1771-1771",
+        "publisher": "The Company of Biologists",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1242/jcs.033340"
+      },
+      "note": "科研中最难受的不是'不知道'，而是'知道自己不知道什么'：从解题转向发现问题时的那种'愚蠢感'是正常的，它标志着你进入了真正的研究。",
+      "caveat": "一篇一页的随笔（Journal of Cell Science），适合用来安慰和鼓励学生，不是方法论。",
+      "cite_year": "2008",
+      "year_label": "2008",
+      "override": {
+        "page": "1771"
+      }
+    },
+    {
+      "id": "10.1145/1273445.1273458",
+      "kind": "doi",
+      "theme": "读文献与综述",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "How to read a paper",
+        "container": "ACM SIGCOMM Computer Communication Review",
+        "authors": [
+          {
+            "given": "S.",
+            "family": "Keshav",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "University of Waterloo"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2007,
+        "volume": "37",
+        "issue": "3",
+        "page": "83-84",
+        "publisher": "Association for Computing Machinery (ACM)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1145/1273445.1273458"
+      },
+      "note": "读论文分三遍：第一遍读标题、摘要、引言、结论与图表，判断是否相关；第二遍读方法与证据，弄清主张如何成立；第三遍才逐行推演，只留给少数真正需要的论文。",
+      "caveat": "面向计算机系统的三遍读法；不涉及文献综述的组织方法。",
+      "cite_year": "2007",
+      "year_label": "2007"
+    },
+    {
+      "id": "10.1371/journal.pcbi.1003149",
+      "kind": "doi",
+      "theme": "读文献与综述",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Ten Simple Rules for Writing a Literature Review",
+        "container": "PLoS Computational Biology",
+        "authors": [
+          {
+            "given": "Marco",
+            "family": "Pautasso",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [
+          {
+            "given": "Philip E.",
+            "family": "Bourne",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "editor"
+              }
+            ]
+          }
+        ],
+        "year": 2013,
+        "volume": "9",
+        "issue": "7",
+        "page": "e1003149",
+        "publisher": "Public Library of Science (PLoS)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1371/journal.pcbi.1003149"
+      },
+      "note": "文献综述不是文献摘要的堆叠，而是围绕一个明确问题、按主题或方法脉络组织证据，指出共识、分歧与空白；先搭结构再写作，避免'一篇一段'的罗列。",
+      "caveat": "Ten Simple Rules 系列的经验性指南。",
+      "cite_year": "2013",
+      "year_label": "2013"
+    },
+    {
+      "id": "adler-1972-how-read",
+      "kind": "manual",
+      "theme": "读文献与综述",
+      "manual": {
+        "type": "book",
+        "title": "How to read a book: The classic guide to intelligent reading",
+        "year": 1972,
+        "authors": [
+          {
+            "family": "Adler",
+            "given": "Mortimer J."
+          },
+          {
+            "family": "Van Doren",
+            "given": "Charles"
+          }
+        ],
+        "editors": [],
+        "container": "",
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "Simon and Schuster",
+        "isbn": "9780671212094",
+        "url": "",
+        "edition": "",
+        "number": "",
+        "date": "",
+        "original": ""
+      },
+      "note": "阅读分层次：基础阅读、检视阅读（快速判断一本书讲什么、怎么组织）、分析阅读（与作者对话、提炼论证）和主题阅读（围绕一个问题比较多本书）；读一本书要先问'它在谈什么、说得对吗、与我何干'。",
+      "caveat": "原书面向一般阅读与经典著作，不是科研文献管理手册；本条为 1972 年修订版。",
+      "cite_year": "1972",
+      "year_label": "1972",
+      "override": {
+        "publisher": "Simon & Schuster"
+      }
+    },
+    {
+      "id": "10.2307/4132319",
+      "kind": "doi",
+      "theme": "读文献与综述",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Analyzing the Past to Prepare for the Future: Writing a Literature Review",
+        "container": "MIS Quarterly",
+        "authors": [
+          {
+            "given": "Jane",
+            "family": "Webster",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Queen’s School of Business, Queen’s University, Kingston, ON K7L 3N6, Canada"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Richard T.",
+            "family": "Watson",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Terry College of Business, The University of Georgia, Athens, GA 30602–6273, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2002,
+        "volume": "26",
+        "issue": "2",
+        "page": "xiii-xxiii",
+        "publisher": "MIS Quarterly",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.2307/4132319"
+      },
+      "note": "好的文献综述要先建立概念结构：定义核心概念并分类，再按概念矩阵组织文献，从而识别已有研究的空白，把综述变成后续研究的论证基础。",
+      "caveat": "面向信息系统领域；以概念为中心的综述方法，不适用于所有学科。",
+      "cite_year": "2002",
+      "year_label": "2002"
+    },
+    {
+      "id": "10.1037/0033-2909.118.2.172",
+      "kind": "doi",
+      "theme": "读文献与综述",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Writing a review article for Psychological Bulletin.",
+        "container": "Psychological Bulletin",
+        "authors": [
+          {
+            "given": "Daryl J.",
+            "family": "Bem",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 1995,
+        "volume": "118",
+        "issue": "2",
+        "page": "172-177",
+        "publisher": "American Psychological Association (APA)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1037/0033-2909.118.2.172"
+      },
+      "note": "综述文章应围绕一个正在争论的理论问题：先陈述共识与分歧，再按逻辑展开证据，让读者看到'为什么现在需要这篇综述'；它是有论点的文章，不是文献摘要的集合。",
+      "caveat": "面向《Psychological Bulletin》的写作指南；具体期刊规范不同。",
+      "cite_year": "1995",
+      "year_label": "1995",
+      "override": {
+        "title": "Writing a review article for Psychological Bulletin"
+      }
+    },
+    {
+      "id": "10.1371/journal.pcbi.1004961",
+      "kind": "doi",
+      "theme": "研究设计与实验",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Ten Simple Rules for Effective Statistical Practice",
+        "container": "PLOS Computational Biology",
+        "authors": [
+          {
+            "given": "Robert E.",
+            "family": "Kass",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Brian S.",
+            "family": "Caffo",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-9202-6341",
+            "authenticated-orcid": true,
+            "given": "Marie",
+            "family": "Davidian",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Xiao-Li",
+            "family": "Meng",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Bin",
+            "family": "Yu",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Nancy",
+            "family": "Reid",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [
+          {
+            "given": "Fran",
+            "family": "Lewitter",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "editor"
+              }
+            ]
+          }
+        ],
+        "year": 2016,
+        "volume": "12",
+        "issue": "6",
+        "page": "e1004961",
+        "publisher": "Public Library of Science (PLoS)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1371/journal.pcbi.1004961"
+      },
+      "note": "统计实践从设计开始：明确要估计的效应与变异来源，保证样本量与随机化，区分验证性分析与探索性分析，报告不确定性而不是只报 p 值。",
+      "caveat": "Ten Simple Rules 系列的经验性建议。",
+      "cite_year": "2016",
+      "year_label": "2016"
+    },
+    {
+      "id": "shadish-2002-experimental-quasi",
+      "kind": "manual",
+      "theme": "研究设计与实验",
+      "manual": {
+        "type": "book",
+        "title": "Experimental and quasi-experimental designs for generalized causal inference",
+        "year": 2002,
+        "authors": [
+          {
+            "family": "Shadish",
+            "given": "William R."
+          },
+          {
+            "family": "Cook",
+            "given": "Thomas D."
+          },
+          {
+            "family": "Campbell",
+            "given": "Donald T."
+          }
+        ],
+        "editors": [],
+        "container": "",
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "Houghton Mifflin",
+        "isbn": "9780395615560",
+        "url": "",
+        "edition": "",
+        "number": "",
+        "date": "",
+        "original": ""
+      },
+      "note": "因果推断的关键是区分随机实验与准实验：设计要明确因果主张、比较组、时间结构与可忽略性假设；不能随机分配时，要系统考虑选择、成熟、历史、回归等偏差来源。",
+      "caveat": "经典教科书（2002），偏社会科学与项目评估；不是某一学科的实验操作手册。",
+      "cite_year": "2002",
+      "year_label": "2002"
+    },
+    {
+      "id": "10.1073/pnas.1708274114",
+      "kind": "doi",
+      "theme": "研究设计与实验",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "The preregistration revolution",
+        "container": "Proceedings of the National Academy of Sciences",
+        "authors": [
+          {
+            "ORCID": "https://orcid.org/0000-0001-6797-5476",
+            "authenticated-orcid": false,
+            "given": "Brian A.",
+            "family": "Nosek",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Center for Open Science, Charlottesville, VA 22903;"
+              },
+              {
+                "name": "Department of Psychology, University of Virginia, Charlottesville, VA 22904"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-8607-2579",
+            "authenticated-orcid": false,
+            "given": "Charles R.",
+            "family": "Ebersole",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Psychology, University of Virginia, Charlottesville, VA 22904"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-2241-7259",
+            "authenticated-orcid": false,
+            "given": "Alexander C.",
+            "family": "DeHaven",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Center for Open Science, Charlottesville, VA 22903;"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-3125-5888",
+            "authenticated-orcid": false,
+            "given": "David T.",
+            "family": "Mellor",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Center for Open Science, Charlottesville, VA 22903;"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2018,
+        "volume": "115",
+        "issue": "11",
+        "page": "2600-2606",
+        "publisher": "National Academy of Sciences",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1073/pnas.1708274114"
+      },
+      "note": "预注册把假设、分析计划与决策规则在研究前固定并公开，使验证性研究与探索性研究可以区分；它不禁止探索，而是让探索被明确标注为探索。",
+      "caveat": "以心理学/社会科学为例；预注册不能替代好的设计。",
+      "cite_year": "2018",
+      "year_label": "2018"
+    },
+    {
+      "id": "montgomery-2017-design-analysis",
+      "kind": "manual",
+      "theme": "研究设计与实验",
+      "manual": {
+        "type": "book",
+        "title": "Design and analysis of experiments",
+        "year": 2017,
+        "authors": [
+          {
+            "family": "Montgomery",
+            "given": "Douglas C."
+          }
+        ],
+        "editors": [],
+        "container": "",
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "Wiley",
+        "isbn": "9781119113478",
+        "url": "",
+        "edition": "9",
+        "number": "",
+        "date": "",
+        "original": ""
+      },
+      "note": "实验设计是用最少资源获得可靠因果信息：随机化、区组、重复、析因设计与响应面方法决定了能估计哪些效应以及估计的精度。",
+      "caveat": "工程统计教材，偏析因/响应面；不覆盖定性设计。",
+      "cite_year": "2017",
+      "year_label": "2017"
+    },
+    {
+      "id": "10.1177/0956797611417632",
+      "kind": "doi",
+      "theme": "研究设计与实验",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant",
+        "container": "Psychological Science",
+        "authors": [
+          {
+            "given": "Joseph P.",
+            "family": "Simmons",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Wharton School, University of Pennsylvania"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Leif D.",
+            "family": "Nelson",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Haas School of Business, University of California, Berkeley"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Uri",
+            "family": "Simonsohn",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Wharton School, University of Pennsylvania"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2011,
+        "volume": "22",
+        "issue": "11",
+        "page": "1359-1366",
+        "publisher": "SAGE Publications",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1177/0956797611417632"
+      },
+      "note": "研究者自由度（何时停止收数据、排除哪些被试、控制哪些变量、报告哪些因变量）足以让'显著结果'变成任意选择的结果；透明报告所有决策、预先设定分析方案是避免自欺的最低要求。",
+      "caveat": "基于实验心理学的演示与模拟；偏差大小随领域而异。",
+      "cite_year": "2011",
+      "year_label": "2011"
+    },
+    {
+      "id": "10.1371/journal.pcbi.1003285",
+      "kind": "doi",
+      "theme": "实验执行与复现",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Ten Simple Rules for Reproducible Computational Research",
+        "container": "PLoS Computational Biology",
+        "authors": [
+          {
+            "given": "Geir Kjetil",
+            "family": "Sandve",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Anton",
+            "family": "Nekrutenko",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "James",
+            "family": "Taylor",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Eivind",
+            "family": "Hovig",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [
+          {
+            "given": "Philip E.",
+            "family": "Bourne",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "editor"
+              }
+            ]
+          }
+        ],
+        "year": 2013,
+        "volume": "9",
+        "issue": "10",
+        "page": "e1003285",
+        "publisher": "Public Library of Science (PLoS)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1371/journal.pcbi.1003285"
+      },
+      "note": "复现性不是最后打包一下，而是贯穿日常：所有中间结果由脚本生成、原始数据只读、用版本控制和参数文件记录每一步，并保留能一键重跑的入口。",
+      "caveat": "面向计算科学；侧重技术实践，不覆盖实验记录的全部。",
+      "cite_year": "2013",
+      "year_label": "2013"
+    },
+    {
+      "id": "10.1371/journal.pcbi.1004947",
+      "kind": "doi",
+      "theme": "实验执行与复现",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Ten Simple Rules for Taking Advantage of Git and GitHub",
+        "container": "PLOS Computational Biology",
+        "authors": [
+          {
+            "given": "Yasset",
+            "family": "Perez-Riverol",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-1520-2268",
+            "authenticated-orcid": false,
+            "given": "Laurent",
+            "family": "Gatto",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Rui",
+            "family": "Wang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Timo",
+            "family": "Sachsenberg",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-7522-4007",
+            "authenticated-orcid": false,
+            "given": "Julian",
+            "family": "Uszkoreit",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-8228-5374",
+            "authenticated-orcid": true,
+            "given": "Felipe da Veiga",
+            "family": "Leprevost",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Christian",
+            "family": "Fufezan",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-0279-7335",
+            "authenticated-orcid": true,
+            "given": "Tobias",
+            "family": "Ternent",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Stephen J.",
+            "family": "Eglen",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-5934-7525",
+            "authenticated-orcid": true,
+            "given": "Daniel S.",
+            "family": "Katz",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-5676-7898",
+            "authenticated-orcid": true,
+            "given": "Tom J.",
+            "family": "Pollard",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-5299-3292",
+            "authenticated-orcid": true,
+            "given": "Alexander",
+            "family": "Konovalov",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-8141-7788",
+            "authenticated-orcid": true,
+            "given": "Robert M.",
+            "family": "Flight",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-3764-6051",
+            "authenticated-orcid": true,
+            "given": "Kai",
+            "family": "Blin",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-3905-4335",
+            "authenticated-orcid": true,
+            "given": "Juan Antonio",
+            "family": "Vizcaíno",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [
+          {
+            "given": "Scott",
+            "family": "Markel",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "editor"
+              }
+            ]
+          }
+        ],
+        "year": 2016,
+        "volume": "12",
+        "issue": "7",
+        "page": "e1004947",
+        "publisher": "Public Library of Science (PLoS)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1371/journal.pcbi.1004947"
+      },
+      "note": "Git/GitHub 不只是代码托管：用分支管理实验、用 issue 记录待办与讨论、用 README 与环境文件说明如何复现，把研究协作变成可审计的版本历史。",
+      "caveat": "面向计算/生物信息项目；不讨论敏感数据合规。",
+      "cite_year": "2016",
+      "year_label": "2016",
+      "override": {
+        "title": "Ten simple rules for taking advantage of Git and GitHub"
+      }
+    },
+    {
+      "id": "10.1038/sdata.2016.18",
+      "kind": "doi",
+      "theme": "实验执行与复现",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "The FAIR Guiding Principles for scientific data management and stewardship",
+        "container": "Scientific Data",
+        "authors": [
+          {
+            "ORCID": "https://orcid.org/0000-0001-6960-357X",
+            "authenticated-orcid": false,
+            "given": "Mark D.",
+            "family": "Wilkinson",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-4727-9435",
+            "authenticated-orcid": false,
+            "given": "Michel",
+            "family": "Dumontier",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-0209-4480",
+            "authenticated-orcid": false,
+            "given": "IJsbrand Jan",
+            "family": "Aalbersberg",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-0179-7384",
+            "authenticated-orcid": false,
+            "given": "Gabrielle",
+            "family": "Appleton",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-8042-4131",
+            "authenticated-orcid": false,
+            "given": "Myles",
+            "family": "Axton",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-2829-6715",
+            "authenticated-orcid": false,
+            "given": "Arie",
+            "family": "Baak",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-4155-5910",
+            "authenticated-orcid": false,
+            "given": "Niklas",
+            "family": "Blomberg",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-0327-638X",
+            "authenticated-orcid": false,
+            "given": "Jan-Willem",
+            "family": "Boiten",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-1164-1351",
+            "authenticated-orcid": false,
+            "given": "Luiz Bonino",
+            "family": "da Silva Santos",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-7618-7292",
+            "authenticated-orcid": false,
+            "given": "Philip E.",
+            "family": "Bourne",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Jildau",
+            "family": "Bouwman",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-8686-0017",
+            "authenticated-orcid": false,
+            "given": "Anthony J.",
+            "family": "Brookes",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-4060-7360",
+            "authenticated-orcid": false,
+            "given": "Tim",
+            "family": "Clark",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-1304-1939",
+            "authenticated-orcid": false,
+            "given": "Mercè",
+            "family": "Crosas",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-5654-2392",
+            "authenticated-orcid": false,
+            "given": "Ingrid",
+            "family": "Dillo",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-8599-7345",
+            "authenticated-orcid": false,
+            "given": "Olivier",
+            "family": "Dumon",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-6444-1436",
+            "authenticated-orcid": false,
+            "given": "Scott",
+            "family": "Edmunds",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-5301-3142",
+            "authenticated-orcid": false,
+            "given": "Chris T.",
+            "family": "Evelo",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-4368-8058",
+            "authenticated-orcid": false,
+            "given": "Richard",
+            "family": "Finkers",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-3499-8262",
+            "authenticated-orcid": false,
+            "given": "Alejandra",
+            "family": "Gonzalez-Beltran",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-5711-4872",
+            "authenticated-orcid": false,
+            "given": "Alasdair J.G.",
+            "family": "Gray",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-0183-6910",
+            "authenticated-orcid": false,
+            "given": "Paul",
+            "family": "Groth",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-1219-2137",
+            "authenticated-orcid": false,
+            "given": "Carole",
+            "family": "Goble",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-5212-7052",
+            "authenticated-orcid": false,
+            "given": "Jeffrey S.",
+            "family": "Grethe",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-8641-4930",
+            "authenticated-orcid": false,
+            "given": "Jaap",
+            "family": "Heringa",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-4450-3112",
+            "authenticated-orcid": false,
+            "given": "Peter A.C",
+            "family": "’t Hoen",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-6825-9439",
+            "authenticated-orcid": false,
+            "given": "Rob",
+            "family": "Hooft",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-1267-0234",
+            "authenticated-orcid": false,
+            "given": "Tobias",
+            "family": "Kuhn",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Ruben",
+            "family": "Kok",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-7352-1400",
+            "authenticated-orcid": false,
+            "given": "Joost",
+            "family": "Kok",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-2401-4223",
+            "authenticated-orcid": false,
+            "given": "Scott J.",
+            "family": "Lusher",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-8406-3871",
+            "authenticated-orcid": false,
+            "given": "Maryann E.",
+            "family": "Martone",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Albert",
+            "family": "Mons",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-9610-5728",
+            "authenticated-orcid": false,
+            "given": "Abel L.",
+            "family": "Packer",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-3165-5344",
+            "authenticated-orcid": false,
+            "given": "Bengt",
+            "family": "Persson",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-9853-5668",
+            "authenticated-orcid": false,
+            "given": "Philippe",
+            "family": "Rocca-Serra",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-8691-772X",
+            "authenticated-orcid": false,
+            "given": "Marco",
+            "family": "Roos",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Rene",
+            "family": "van Schaik",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-5306-5690",
+            "authenticated-orcid": false,
+            "given": "Susanna-Assunta",
+            "family": "Sansone",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-8888-635X",
+            "authenticated-orcid": false,
+            "given": "Erik",
+            "family": "Schultes",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-7516-6246",
+            "authenticated-orcid": false,
+            "given": "Thierry",
+            "family": "Sengstag",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-1386-0731",
+            "authenticated-orcid": false,
+            "given": "Ted",
+            "family": "Slater",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "George",
+            "family": "Strawn",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-0979-3401",
+            "authenticated-orcid": false,
+            "given": "Morris A.",
+            "family": "Swertz",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-7633-1442",
+            "authenticated-orcid": false,
+            "given": "Mark",
+            "family": "Thompson",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Johan",
+            "family": "van der Lei",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-1377-9386",
+            "authenticated-orcid": false,
+            "given": "Erik",
+            "family": "van Mulligen",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-4836-6568",
+            "authenticated-orcid": false,
+            "given": "Jan",
+            "family": "Velterop",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-9773-4008",
+            "authenticated-orcid": false,
+            "given": "Andra",
+            "family": "Waagmeester",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Peter",
+            "family": "Wittenburg",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-1279-5133",
+            "authenticated-orcid": false,
+            "given": "Katherine",
+            "family": "Wolstencroft",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-6935-9028",
+            "authenticated-orcid": false,
+            "given": "Jun",
+            "family": "Zhao",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-3934-0072",
+            "authenticated-orcid": false,
+            "given": "Barend",
+            "family": "Mons",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2016,
+        "volume": "3",
+        "issue": "1",
+        "page": "",
+        "publisher": "Springer Science and Business Media LLC",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1038/sdata.2016.18"
+      },
+      "note": "可复用的科学数据应满足 FAIR：可发现、可访问、可互操作、可复用；数据本身、元数据与持久标识符要和论文一样被认真管理。",
+      "caveat": "FAIR 是数据管理原则，不等于'数据必须公开'。",
+      "cite_year": "2016",
+      "year_label": "2016",
+      "override": {
+        "page": "160018"
+      }
+    },
+    {
+      "id": "10.1371/journal.pcbi.1003542",
+      "kind": "doi",
+      "theme": "实验执行与复现",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Ten Simple Rules for the Care and Feeding of Scientific Data",
+        "container": "PLoS Computational Biology",
+        "authors": [
+          {
+            "given": "Alyssa",
+            "family": "Goodman",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Alberto",
+            "family": "Pepe",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Alexander W.",
+            "family": "Blocker",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Christine L.",
+            "family": "Borgman",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Kyle",
+            "family": "Cranmer",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Merce",
+            "family": "Crosas",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Rosanne",
+            "family": "Di Stefano",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Yolanda",
+            "family": "Gil",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Paul",
+            "family": "Groth",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Margaret",
+            "family": "Hedstrom",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "David W.",
+            "family": "Hogg",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Vinay",
+            "family": "Kashyap",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Ashish",
+            "family": "Mahabal",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Aneta",
+            "family": "Siemiginowska",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Aleksandra",
+            "family": "Slavkovic",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [
+          {
+            "given": "Philip E.",
+            "family": "Bourne",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "editor"
+              }
+            ]
+          }
+        ],
+        "year": 2014,
+        "volume": "10",
+        "issue": "4",
+        "page": "e1003542",
+        "publisher": "Public Library of Science (PLoS)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1371/journal.pcbi.1003542"
+      },
+      "note": "科学数据需要'养'：从项目开始就规划命名、目录、元数据、备份与存档，记录数据如何产生、由谁维护、如何引用，而不是等到投稿前才收拾。",
+      "caveat": "经验性 Ten Simple Rules。",
+      "cite_year": "2014",
+      "year_label": "2014"
+    },
+    {
+      "id": "karpathy-2019-recipe-training",
+      "kind": "manual",
+      "theme": "实验执行与复现",
+      "manual": {
+        "type": "web",
+        "title": "A recipe for training neural networks",
+        "year": 2019,
+        "authors": [
+          {
+            "family": "Karpathy",
+            "given": "Andrej"
+          }
+        ],
+        "editors": [],
+        "container": "Andrej Karpathy blog",
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "",
+        "isbn": "",
+        "url": "https://karpathy.github.io/2019/04/25/recipe/",
+        "edition": "",
+        "number": "",
+        "date": "2019-04-25",
+        "original": ""
+      },
+      "note": "训练模型前先用小数据集把模型过拟合，确认流程无误；之后逐步增加复杂度，每次只改一件事并对照损失曲线与日志定位问题，警惕数据泄漏和验证集污染。",
+      "caveat": "面向深度学习的经验清单；不适用于传统统计实验。",
+      "cite_year": "2019",
+      "year_label": "2019, April 25"
+    },
+    {
+      "id": "pineau-2021-improving-reproducibility",
+      "kind": "manual",
+      "theme": "实验执行与复现",
+      "manual": {
+        "type": "journal-article",
+        "title": "Improving reproducibility in machine learning research (A report from the NeurIPS 2019 reproducibility program)",
+        "year": 2021,
+        "authors": [
+          {
+            "family": "Pineau",
+            "given": "Joelle"
+          },
+          {
+            "family": "Vincent-Lamarre",
+            "given": "Philippe"
+          },
+          {
+            "family": "Sinha",
+            "given": "Koustuv"
+          },
+          {
+            "family": "Larivière",
+            "given": "Vincent"
+          },
+          {
+            "family": "Beygelzimer",
+            "given": "Alina"
+          },
+          {
+            "family": "d'Alché-Buc",
+            "given": "Florence"
+          },
+          {
+            "family": "Fox",
+            "given": "Emily"
+          },
+          {
+            "family": "Larochelle",
+            "given": "Hugo"
+          }
+        ],
+        "editors": [],
+        "container": "Journal of Machine Learning Research",
+        "volume": "22",
+        "issue": "164",
+        "page": "1-20",
+        "publisher": "",
+        "isbn": "",
+        "url": "https://www.jmlr.org/papers/v22/20-303.html",
+        "edition": "",
+        "number": "",
+        "date": "",
+        "original": ""
+      },
+      "note": "可复现性需要把代码、数据、环境、随机种子与计算资源一并报告；NeurIPS 2019 可复现性报告（含调查与检查清单）说明，公开代码和详细实验说明能显著提高结果被复现的概率。",
+      "caveat": "机器学习会议的报告与调查；结论以 ML 实验为主。",
+      "cite_year": "2021",
+      "year_label": "2021"
+    },
+    {
+      "id": "schimel-2012-writing-science",
+      "kind": "manual",
+      "theme": "论文写作",
+      "manual": {
+        "type": "book",
+        "title": "Writing science: How to write papers that get cited and proposals that get funded",
+        "year": 2012,
+        "authors": [
+          {
+            "family": "Schimel",
+            "given": "Joshua"
+          }
+        ],
+        "editors": [],
+        "container": "",
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "Oxford University Press",
+        "isbn": "9780199760244",
+        "url": "",
+        "edition": "",
+        "number": "",
+        "date": "",
+        "original": ""
+      },
+      "note": "科学写作是把研究讲成一个'故事'：明确核心问题与主要发现，按'问题—结果—意义'安排叙事，让每一节都推进同一个论点；先定故事线，再写句子。",
+      "caveat": "面向生态/自然科学写作；'故事'不等于编造叙事。",
+      "cite_year": "2012",
+      "year_label": "2012"
+    },
+    {
+      "id": "10.1007/978-1-4419-8288-9",
+      "kind": "doi",
+      "theme": "论文写作",
+      "meta": {
+        "registry": "crossref",
+        "type": "book",
+        "title": "The Craft of Scientific Writing",
+        "container": "",
+        "authors": [
+          {
+            "given": "Michael",
+            "family": "Alley",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2018,
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "Springer New York",
+        "isbn": "9781441982872",
+        "edition": "",
+        "doi": "10.1007/978-1-4419-8288-9"
+      },
+      "note": "科技写作先分析读者、目的与场合，再决定详略与结构；句子要避免歧义、把重点放在读者预期的位置，图表与文字分工。",
+      "caveat": "以工程技术写作为例；覆盖论文、报告、提案等多种文体。",
+      "cite_year": "2018",
+      "year_label": "2018",
+      "override": {
+        "publisher": "Springer",
+        "edition": "4"
+      }
+    },
+    {
+      "id": "10.1142/p605",
+      "kind": "doi",
+      "theme": "论文写作",
+      "meta": {
+        "registry": "crossref",
+        "type": "monograph",
+        "title": "Science Research Writing for Non-Native Speakers of English",
+        "container": "",
+        "authors": [
+          {
+            "given": "Hilary",
+            "family": "Glasman-Deal",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Imperial College LondonUK"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2009,
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "IMPERIAL COLLEGE PRESS",
+        "isbn": "9781848163096",
+        "edition": "",
+        "doi": "10.1142/p605"
+      },
+      "note": "科研论文每一节都有固定的修辞功能：引言建立缺失与目标，方法说明可信度，结果只报告发现，讨论解释意义与局限；先写每节的功能句，再填细节。",
+      "caveat": "面向非英语母语者的写作教材；例子以理工科论文为主。",
+      "cite_year": "2009",
+      "year_label": "2009",
+      "override": {
+        "publisher": "Imperial College Press",
+        "year": 2010
+      }
+    },
+    {
+      "id": "10.7208/chicago/9780226041377.001.0001",
+      "kind": "doi",
+      "theme": "论文写作",
+      "meta": {
+        "registry": "crossref",
+        "type": "monograph",
+        "title": "Writing for Social Scientists: How to Start and Finish Your Thesis, Book, or Article: Second Edition",
+        "container": "",
+        "authors": [
+          {
+            "given": "Howard S.",
+            "family": "Becker",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Pamela",
+            "family": "Richards",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2007,
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "University of Chicago Press",
+        "isbn": "9780226041322",
+        "edition": "",
+        "doi": "10.7208/chicago/9780226041377.001.0001"
+      },
+      "note": "学术写作的障碍多半不是技巧，而是'必须一次写对'的完美主义与身份焦虑；先写出来再改，把写作当日常手艺，而不是等灵感。",
+      "caveat": "面向社会学/人文学者；个人化随笔式建议。",
+      "cite_year": "2007",
+      "year_label": "2007",
+      "override": {
+        "title": "Writing for social scientists: How to start and finish your thesis, book, or article",
+        "edition": "2",
+        "authors": [
+          {
+            "family": "Becker",
+            "given": "Howard S."
+          }
+        ]
+      }
+    },
+    {
+      "id": "peyton-jones-2016-how",
+      "kind": "manual",
+      "theme": "论文写作",
+      "manual": {
+        "type": "web",
+        "title": "How to write a great research paper",
+        "year": 2016,
+        "authors": [
+          {
+            "family": "Peyton Jones",
+            "given": "Simon"
+          }
+        ],
+        "editors": [],
+        "container": "Microsoft Research",
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "",
+        "isbn": "",
+        "url": "https://www.microsoft.com/en-us/research/academic-program/write-great-research-paper/",
+        "edition": "",
+        "number": "",
+        "date": "",
+        "original": ""
+      },
+      "note": "写论文的目标是让读者接受一个想法：从'问题—洞见—结果'三句话出发，先写引言和结论，再写方法；用具体例子解释核心洞见，删掉与主线无关的细节。",
+      "caveat": "面向计算机科学论文的演讲；具体格式因领域而异。",
+      "cite_year": "2016",
+      "year_label": "2016"
+    },
+    {
+      "id": "10.1371/journal.pcbi.1003833",
+      "kind": "doi",
+      "theme": "图表与汇报",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Ten Simple Rules for Better Figures",
+        "container": "PLoS Computational Biology",
+        "authors": [
+          {
+            "given": "Nicolas P.",
+            "family": "Rougier",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Michael",
+            "family": "Droettboom",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Philip E.",
+            "family": "Bourne",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2014,
+        "volume": "10",
+        "issue": "9",
+        "page": "e1003833",
+        "publisher": "Public Library of Science (PLoS)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1371/journal.pcbi.1003833"
+      },
+      "note": "图是为了让读者在最短时间看见数据：按信息选图型（分布用点/箱线、关系用散点、趋势用线），去掉无信息的装饰，保证字号与颜色可读，并让图能脱离正文独立读懂。",
+      "caveat": "面向科研图表；不含交互式可视化。",
+      "cite_year": "2014",
+      "year_label": "2014"
+    },
+    {
+      "id": "10.1371/journal.pcbi.0030102",
+      "kind": "doi",
+      "theme": "图表与汇报",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Ten Simple Rules for a Good Poster Presentation",
+        "container": "PLoS Computational Biology",
+        "authors": [
+          {
+            "given": "Thomas C.",
+            "family": "Erren",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Philip E.",
+            "family": "Bourne",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2007,
+        "volume": "3",
+        "issue": "5",
+        "page": "e102",
+        "publisher": "Public Library of Science (PLoS)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1371/journal.pcbi.0030102"
+      },
+      "note": "海报是'30 秒内能被读懂'的研究摘要：一个核心信息、清晰的标题与图，按'目的—方法—结果—结论'布局，留白比塞满更有说服力。",
+      "caveat": "经验性 Ten Simple Rules；不同会议的尺寸规范不同。",
+      "cite_year": "2007",
+      "year_label": "2007"
+    },
+    {
+      "id": "10.1371/journal.pcbi.0030077",
+      "kind": "doi",
+      "theme": "图表与汇报",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Ten Simple Rules for Making Good Oral Presentations",
+        "container": "PLoS Computational Biology",
+        "authors": [
+          {
+            "given": "Philip E.",
+            "family": "Bourne",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2007,
+        "volume": "3",
+        "issue": "4",
+        "page": "e77",
+        "publisher": "Public Library of Science (PLoS)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1371/journal.pcbi.0030077"
+      },
+      "note": "口头报告要围绕听众能带走的一条信息：控制语速与时间，每页只讲一件事，用图不用字，提前演练并准备被提问；报告不是把论文念一遍。",
+      "caveat": "经验性 Ten Simple Rules。",
+      "cite_year": "2007",
+      "year_label": "2007"
+    },
+    {
+      "id": "tufte-2001-visual-display",
+      "kind": "manual",
+      "theme": "图表与汇报",
+      "manual": {
+        "type": "book",
+        "title": "The visual display of quantitative information",
+        "year": 2001,
+        "authors": [
+          {
+            "family": "Tufte",
+            "given": "Edward R."
+          }
+        ],
+        "editors": [],
+        "container": "",
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "Graphics Press",
+        "isbn": "9780961392147",
+        "url": "",
+        "edition": "2",
+        "number": "",
+        "date": "",
+        "original": ""
+      },
+      "note": "好的统计图形以'数据墨水比'为核心：少用装饰性网格、阴影和 3D 效果，让每一滴墨水都用来呈现数据；小多图、散点图与直接标注比花哨图表更能显示结构。",
+      "caveat": "经典视觉设计著作；部分极端主张（如极简坐标轴）有争议。",
+      "cite_year": "2001",
+      "year_label": "2001"
+    },
+    {
+      "id": "10.1371/journal.pbio.1002128",
+      "kind": "doi",
+      "theme": "图表与汇报",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm",
+        "container": "PLOS Biology",
+        "authors": [
+          {
+            "given": "Tracey L.",
+            "family": "Weissgerber",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Natasa M.",
+            "family": "Milic",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Stacey J.",
+            "family": "Winham",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Vesna D.",
+            "family": "Garovic",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2015,
+        "volume": "13",
+        "issue": "4",
+        "page": "e1002128",
+        "publisher": "Public Library of Science (PLoS)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1371/journal.pbio.1002128"
+      },
+      "note": "只画均值柱状图加误差线会掩盖数据分布和离群值；应直接展示个体数据点（散点、箱线、小提琴或点图），并说明样本量与统计方法。",
+      "caveat": "基于生物医学期刊的图表审查；面向小样本实验。",
+      "cite_year": "2015",
+      "year_label": "2015"
+    },
+    {
+      "id": "10.1371/journal.pcbi.0020110",
+      "kind": "doi",
+      "theme": "审稿与回复",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Ten Simple Rules for Reviewers",
+        "container": "PLoS Computational Biology",
+        "authors": [
+          {
+            "given": "Philip E.",
+            "family": "Bourne",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Alon",
+            "family": "Korngreen",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2006,
+        "volume": "2",
+        "issue": "9",
+        "page": "e110",
+        "publisher": "Public Library of Science (PLoS)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1371/journal.pcbi.0020110"
+      },
+      "note": "审稿是帮助编辑和作者改进论文：先读摘要判断贡献，再看方法是否支撑结论、证据是否充分、表述是否清楚；评价对事不对人，并给出可操作的修改建议。",
+      "caveat": "经验性 Ten Simple Rules；不是审稿伦理的完整规范。",
+      "cite_year": "2006",
+      "year_label": "2006"
+    },
+    {
+      "id": "10.1371/journal.pcbi.1005730",
+      "kind": "doi",
+      "theme": "审稿与回复",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Ten simple rules for writing a response to reviewers",
+        "container": "PLOS Computational Biology",
+        "authors": [
+          {
+            "ORCID": "https://orcid.org/0000-0001-7283-4715",
+            "authenticated-orcid": true,
+            "given": "William Stafford",
+            "family": "Noble",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2017,
+        "volume": "13",
+        "issue": "10",
+        "page": "e1005730",
+        "publisher": "Public Library of Science (PLoS)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1371/journal.pcbi.1005730"
+      },
+      "note": "回复审稿人要逐条回应：先感谢，再复述对方的关切，说明你改了什么或为什么这样改；即使不同意，也要给出证据与礼貌的论证，并标出修改稿中的位置。",
+      "caveat": "经验性 Ten Simple Rules。",
+      "cite_year": "2017",
+      "year_label": "2017"
+    },
+    {
+      "id": "10.1371/journal.pcbi.1014359",
+      "kind": "doi",
+      "theme": "审稿与回复",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Ten simple rules for writing a peer review",
+        "container": "PLOS Computational Biology",
+        "authors": [
+          {
+            "given": "Farzana",
+            "family": "Rahman",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-4110-4431",
+            "authenticated-orcid": true,
+            "given": "Dan",
+            "family": "DeBlasio",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [
+          {
+            "given": "Scott",
+            "family": "Markel",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "editor"
+              }
+            ]
+          }
+        ],
+        "year": 2026,
+        "volume": "22",
+        "issue": "6",
+        "page": "e1014359",
+        "publisher": "Public Library of Science (PLoS)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1371/journal.pcbi.1014359"
+      },
+      "note": "写审稿意见要围绕'论文是否回答了它提出的问题、证据是否足够、读者能否读懂'展开：先给总体判断，再分条列具体问题与建议，避免情绪化语言。",
+      "caveat": "2026 年 PLOS Comput Biol 的 Ten Simple Rules；要点据标题与系列体例，未核全文。",
+      "cite_year": "2026",
+      "year_label": "2026"
+    },
+    {
+      "id": "10.1002/asi.22784",
+      "kind": "doi",
+      "theme": "审稿与回复",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Bias in peer review",
+        "container": "Journal of the American Society for Information Science and Technology",
+        "authors": [
+          {
+            "given": "Carole J.",
+            "family": "Lee",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Department of Philosophy University of Washington  361 Savery Hall Seattle WA 98195"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Cassidy R.",
+            "family": "Sugimoto",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "School of Library and Information Science Indiana University  1320 East Tenth Street Bloomington IN 47405"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Guo",
+            "family": "Zhang",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "School of Library and Information Science Indiana University  1320 East Tenth Street Bloomington IN 47405"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Blaise",
+            "family": "Cronin",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "School of Library and Information Science Indiana University  1320 East Tenth Street Bloomington IN 47405"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2013,
+        "volume": "64",
+        "issue": "1",
+        "page": "2-17",
+        "publisher": "Wiley",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1002/asi.22784"
+      },
+      "note": "同行评审存在作者—审稿人关系、性别、机构声望、创新性偏好等系统性偏差；理解这些偏差能让作者在写作与回复中更主动地减少误解，也让审稿人更自觉。",
+      "caveat": "文献综述（JASIST）；偏差大小随领域与评审形式而异。",
+      "cite_year": "2013",
+      "year_label": "2013"
+    },
+    {
+      "id": "10.1037/0000109-000",
+      "kind": "doi",
+      "theme": "科研习惯与生涯",
+      "meta": {
+        "registry": "crossref",
+        "type": "book",
+        "title": "How to write a lot: A practical guide to productive academic writing (2nd ed.).",
+        "container": "",
+        "authors": [
+          {
+            "given": "Paul J.",
+            "family": "Silvia",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2019,
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "American Psychological Association",
+        "isbn": "1433829738",
+        "edition": "",
+        "doi": "10.1037/0000109-000"
+      },
+      "note": "学术写作不靠灵感而靠日程：设定固定的写作时间，用写作小组与记录维持产出，把'找时间写'换成'排时间写'；写作是一种可训练的习惯。",
+      "caveat": "面向心理学/社会科学写作者；部分建议偏个人经验。",
+      "cite_year": "2019",
+      "year_label": "2019",
+      "override": {
+        "title": "How to write a lot: A practical guide to productive academic writing",
+        "edition": "2",
+        "year": 2018
+      }
+    },
+    {
+      "id": "feibelman-2011-phd-is",
+      "kind": "manual",
+      "theme": "科研习惯与生涯",
+      "manual": {
+        "type": "book",
+        "title": "A PhD is not enough!: A guide to survival in science",
+        "year": 2011,
+        "authors": [
+          {
+            "family": "Feibelman",
+            "given": "Peter J."
+          }
+        ],
+        "editors": [],
+        "container": "",
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "Basic Books",
+        "isbn": "9780465022229",
+        "url": "",
+        "edition": "",
+        "number": "",
+        "date": "",
+        "original": ""
+      },
+      "note": "博士训练不等于职业准备：要主动经营可见度、发表、人脉、申请与职业规划；导师、项目和运气只是外部条件，职业需要自己去设计。",
+      "caveat": "面向物理学/自然科学博士；写于 1990 年代，部分制度信息已过时。",
+      "cite_year": "2011",
+      "year_label": "2011"
+    },
+    {
+      "id": "10.1145/197149.197154",
+      "kind": "doi",
+      "theme": "科研习惯与生涯",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "How to succeed in graduate school: a guide for students and advisors: part I of II",
+        "container": "XRDS: Crossroads, The ACM Magazine for Students",
+        "authors": [
+          {
+            "given": "Marie",
+            "family": "desJardins",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "SRI International"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 1994,
+        "volume": "1",
+        "issue": "2",
+        "page": "3-9",
+        "publisher": "Association for Computing Machinery (ACM)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1145/197149.197154"
+      },
+      "note": "研究生阶段最大的困难是结构缺失与信息不对称：尽早明确目标，主动与导师沟通，建立研究日志与文献数据库，按周/月设定小目标，并学会向同行求助。",
+      "caveat": "面向计算机研究生；1994/1995 年分两部分发表于 ACM Crossroads，本条为第一部分。",
+      "cite_year": "1994",
+      "year_label": "1994",
+      "override": {
+        "title": "How to succeed in graduate school: A guide for students and advisors: Part I of II"
+      }
+    },
+    {
+      "id": "10.1371/journal.pcbi.0030229",
+      "kind": "doi",
+      "theme": "科研习惯与生涯",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Ten Simple Rules for Graduate Students",
+        "container": "PLoS Computational Biology",
+        "authors": [
+          {
+            "given": "Jenny",
+            "family": "Gu",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Philip E.",
+            "family": "Bourne",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2007,
+        "volume": "3",
+        "issue": "11",
+        "page": "e229",
+        "publisher": "Public Library of Science (PLoS)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1371/journal.pcbi.0030229"
+      },
+      "note": "研究生要把自己当初级合作者：选导师与课题看匹配度，主动提出计划与阶段目标，定期汇报进展，学会写论文、做报告和处理反馈。",
+      "caveat": "Ten Simple Rules 经验性指南。",
+      "cite_year": "2007",
+      "year_label": "2007"
+    },
+    {
+      "id": "orwell-1946-politics-english",
+      "kind": "manual",
+      "theme": "语言与表达",
+      "manual": {
+        "type": "web",
+        "title": "Politics and the English language",
+        "year": 1946,
+        "authors": [
+          {
+            "family": "Orwell",
+            "given": "George"
+          }
+        ],
+        "editors": [],
+        "container": "Horizon",
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "",
+        "isbn": "",
+        "url": "https://orwell.ru/library/essays/politics/english/e_polit",
+        "edition": "",
+        "number": "",
+        "date": "1946-04",
+        "original": ""
+      },
+      "note": "政治与学术语言常被现成短语、死隐喻和空洞套话占据；好的写作要问'我到底想说什么'，用具体、简短、主动的句子，删掉为了显得高深的词。",
+      "caveat": "1946 年的随笔，不是学术写作规范；其规则带时代色彩，宜作原则而非教条。",
+      "cite_year": "1946",
+      "year_label": "1946, April"
+    },
+    {
+      "id": "pinker-2014-sense-style",
+      "kind": "manual",
+      "theme": "语言与表达",
+      "manual": {
+        "type": "book",
+        "title": "The sense of style: The thinking person's guide to writing in the 21st century",
+        "year": 2014,
+        "authors": [
+          {
+            "family": "Pinker",
+            "given": "Steven"
+          }
+        ],
+        "editors": [],
+        "container": "",
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "Viking",
+        "isbn": "9780670025855",
+        "url": "",
+        "edition": "",
+        "number": "",
+        "date": "",
+        "original": ""
+      },
+      "note": "好的非虚构写作要理解读者的认知：用'经典风格'把已知信息放句首、新信息放句尾，避免名词化和不必要的术语；清晰不是浅薄，而是把复杂的事讲明白。",
+      "caveat": "面向大众非虚构写作；学术论文的惯例不完全适用。",
+      "cite_year": "2014",
+      "year_label": "2014"
+    },
+    {
+      "id": "strunk-2000-elements-style",
+      "kind": "manual",
+      "theme": "语言与表达",
+      "manual": {
+        "type": "book",
+        "title": "The elements of style",
+        "year": 2000,
+        "authors": [
+          {
+            "family": "Strunk",
+            "given": "William"
+          },
+          {
+            "family": "White",
+            "given": "E. B."
+          }
+        ],
+        "editors": [],
+        "container": "",
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "Longman",
+        "isbn": "9780205309023",
+        "url": "",
+        "edition": "4",
+        "number": "",
+        "date": "",
+        "original": ""
+      },
+      "note": "写作要简洁：删去多余的词，用主动语态，把相关的话放在一起，用具体词而不是抽象名词；'省略不必要的词'是清晰的第一要务。",
+      "caveat": "20 世纪美国英语的传统规范；部分规则（如禁用被动语态）已被现代文体学修正。",
+      "cite_year": "2000",
+      "year_label": "2000"
+    },
+    {
+      "id": "gopen-1990-science-scientific",
+      "kind": "manual",
+      "theme": "语言与表达",
+      "manual": {
+        "type": "journal-article",
+        "title": "The science of scientific writing",
+        "year": 1990,
+        "authors": [
+          {
+            "family": "Gopen",
+            "given": "George D."
+          },
+          {
+            "family": "Swan",
+            "given": "Judith A."
+          }
+        ],
+        "editors": [],
+        "container": "American Scientist",
+        "volume": "78",
+        "issue": "6",
+        "page": "550-558",
+        "publisher": "",
+        "isbn": "",
+        "url": "https://www.usenix.org/sites/default/files/gopen_and_swan_science_of_scientific_writing.pdf",
+        "edition": "",
+        "number": "",
+        "date": "",
+        "original": ""
+      },
+      "note": "读者按句子结构而不是按作者意图来理解：把已知信息放句首、把要强调的新信息放句尾，让主语与动词靠近，保持段落的'话题—评论'结构，读者就能更准确地抓住意思。",
+      "caveat": "基于英语修辞经验；规则是倾向性的，不是绝对语法。",
+      "cite_year": "1990",
+      "year_label": "1990"
+    },
+    {
+      "id": "sword-2012-stylish-academic",
+      "kind": "manual",
+      "theme": "语言与表达",
+      "manual": {
+        "type": "book",
+        "title": "Stylish academic writing",
+        "year": 2012,
+        "authors": [
+          {
+            "family": "Sword",
+            "given": "Helen"
+          }
+        ],
+        "editors": [],
+        "container": "",
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "Harvard University Press",
+        "isbn": "9780674069138",
+        "url": "",
+        "edition": "",
+        "number": "",
+        "date": "",
+        "original": ""
+      },
+      "note": "对学术文体的抽样分析发现，'好的学术写作'并不等于堆砌术语：受好评的学术文本往往使用具体动词、清晰的叙事结构和个人化表达，而不是抽象名词与黑话。",
+      "caveat": "基于学术文本的抽样与体裁分析；'好'的标准带学科差异。",
+      "cite_year": "2012",
+      "year_label": "2012"
+    },
+    {
+      "id": "10.1126/sciadv.adt3813",
+      "kind": "doi",
+      "theme": "语言与表达",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Delving into LLM-assisted writing in biomedical publications through excess vocabulary",
+        "container": "Science Advances",
+        "authors": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-5639-7209",
+            "authenticated-orcid": true,
+            "given": "Dmitry",
+            "family": "Kobak",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Hertie Institute for AI in Brain Health, University of Tübingen, 72076 Tübingen, Germany."
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0005-6840-7979",
+            "authenticated-orcid": true,
+            "given": "Rita",
+            "family": "González-Márquez",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Hertie Institute for AI in Brain Health, University of Tübingen, 72076 Tübingen, Germany."
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-7709-1172",
+            "authenticated-orcid": true,
+            "given": "Emőke-Ágnes",
+            "family": "Horvát",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Northwestern University, Evanston, 60208 IL, USA."
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Jan",
+            "family": "Lause",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Hertie Institute for AI in Brain Health, University of Tübingen, 72076 Tübingen, Germany."
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2025,
+        "volume": "11",
+        "issue": "27",
+        "page": "",
+        "publisher": "American Association for the Advancement of Science (AAAS)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1126/sciadv.adt3813"
+      },
+      "note": "大模型辅助写作会在文本中留下'超额词汇'：如 delve、underscore 等词的使用频率在 ChatGPT 发布后异常上升；这类套话既可被检测，也提醒作者不要用模型套语替代自己的表达。",
+      "caveat": "基于生物医学文献的词频分析；不能据此判断单篇论文是否由 LLM 撰写。",
+      "cite_year": "2025",
+      "year_label": "2025",
+      "override": {
+        "page": "eadt3813"
+      }
+    }
+  ]
+}
