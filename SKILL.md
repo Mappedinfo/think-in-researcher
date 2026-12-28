@@ -249,6 +249,8 @@ description: >
 [Think in Researcher 专区](https://notes.gistudio.xyz/think/think-in-researcher) · [写作与科研表达](https://notes.gistudio.xyz/writing/index) · [四阶段研究问题形成方法](https://notes.gistudio.xyz/writing/good-research-question-development) · [织毛衣指南](https://notes.gistudio.xyz/writing/paper-knitting-guide) · [科研基金专题 NSFC](https://notes.gistudio.xyz/nsfc/index) · [Peyton Jones 谈写论文](https://notes.gistudio.xyz/reading/spj-how-to-write-a-great-research-paper)。
 遇到「这个词到底指什么」「这个式子怎么来」时，去那里读更深一层的讲解。
 
+注意：GIStudioNote 为个人维护的笔记，可能存在更新不及时、解释能力有限或错误；请谨慎使用，关键论点请回到原始文献自行求证。
+
 ## 维护：增删文献
 
 文献表不手改。增删走 `scripts/build_references.py`：`search` / `add`（三道闸：第一作者、年份、题目片段）→
