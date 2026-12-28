@@ -246,7 +246,7 @@ description: >
 ## 知识底座：GIStudioNote
 
 判断背后要有知识。GIStudioNote 是同系列的知识花园，有更深的讲解（概念、推导、案例）——
-[Think in Researcher 专区](https://notes.gistudio.xyz/Think/think-in-researcher) · [写作与科研表达](https://notes.gistudio.xyz/Writing/index) · [四阶段研究问题形成方法](https://notes.gistudio.xyz/Writing/good-research-question-development) · [织毛衣指南](https://notes.gistudio.xyz/Writing/paper-knitting-guide) · [科研基金专题 NSFC](https://notes.gistudio.xyz/nsfc/index) · [Peyton Jones 谈写论文](https://notes.gistudio.xyz/Reading/spj-how-to-write-a-great-research-paper)。
+[Think in Researcher 专区](https://notes.gistudio.xyz/think/think-in-researcher) · [写作与科研表达](https://notes.gistudio.xyz/writing/index) · [四阶段研究问题形成方法](https://notes.gistudio.xyz/writing/good-research-question-development) · [织毛衣指南](https://notes.gistudio.xyz/writing/paper-knitting-guide) · [科研基金专题 NSFC](https://notes.gistudio.xyz/nsfc/index) · [Peyton Jones 谈写论文](https://notes.gistudio.xyz/reading/spj-how-to-write-a-great-research-paper)。
 遇到「这个词到底指什么」「这个式子怎么来」时，去那里读更深一层的讲解。
 
 ## 维护：增删文献
