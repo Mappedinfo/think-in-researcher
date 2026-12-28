@@ -38,6 +38,11 @@ python scripts/build_references.py build          # 重新生成 references.md �
 python scripts/build_references.py check          # 核对正文引用
 ```
 
+## 相关
+
+- 系列站：<https://mappedinfo.github.io/think-series/> · 给模型读的一页：<https://mappedinfo.github.io/think-series/llms.txt>
+- 姊妹 skill（同作者，本地工作区）：`coherence`（起承转合 + 总分总：写作与汇报的骨架）、`rigor`（实验设计与数字溯源）
+
 ## License
 
 MIT
