@@ -2609,8 +2609,8 @@
       },
       "note": "科研论文每一节都有固定的修辞功能：引言建立缺失与目标，方法说明可信度，结果只报告发现，讨论解释意义与局限；先写每节的功能句，再填细节。",
       "caveat": "面向非英语母语者的写作教材；例子以理工科论文为主。",
-      "cite_year": "2009",
-      "year_label": "2009",
+      "cite_year": "2010",
+      "year_label": "2010",
       "override": {
         "publisher": "Imperial College Press",
         "year": 2010
@@ -3244,8 +3244,8 @@
       },
       "note": "学术写作不靠灵感而靠日程：设定固定的写作时间，用写作小组与记录维持产出，把'找时间写'换成'排时间写'；写作是一种可训练的习惯。",
       "caveat": "面向心理学/社会科学写作者；部分建议偏个人经验。",
-      "cite_year": "2019",
-      "year_label": "2019",
+      "cite_year": "2018",
+      "year_label": "2018",
       "override": {
         "title": "How to write a lot: A practical guide to productive academic writing",
         "edition": "2",
@@ -3645,6 +3645,839 @@
       "override": {
         "page": "eadt3813"
       }
+    },
+    {
+      "id": "10.2307/1958356",
+      "kind": "doi",
+      "theme": "科研判断（术语·对话·方法与第一性原理）",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Concept Misformation in Comparative Politics",
+        "container": "American Political Science Review",
+        "authors": [
+          {
+            "given": "Giovanni",
+            "family": "Sartori",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 1970,
+        "volume": "64",
+        "issue": "4",
+        "page": "1033-1053",
+        "publisher": "Cambridge University Press (CUP)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.2307/1958356"
+      },
+      "note": "提出“概念拉伸”（conceptual stretching）：把源自某一语境的概念不加限定地推广到别的语境，会让概念外延扩张、内涵变空；比较研究要沿“抽象阶梯”明确概念层次与适用范围。支持：跨语言/跨语境直接搬运术语容易造成混淆。",
+      "caveat": "比较政治学的概念方法论论文，不是翻译研究；不提供具体术语的译法。",
+      "cite_year": "1970",
+      "year_label": "1970"
+    },
+    {
+      "id": "10.1016/j.esp.2007.06.001",
+      "kind": "doi",
+      "theme": "科研判断（术语·对话·方法与第一性原理）",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "As can be seen: Lexical bundles and disciplinary variation",
+        "container": "English for Specific Purposes",
+        "authors": [
+          {
+            "given": "Ken",
+            "family": "Hyland",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2008,
+        "volume": "27",
+        "issue": "1",
+        "page": "4-21",
+        "publisher": "Elsevier BV",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1016/j.esp.2007.06.001"
+      },
+      "note": "用大型学术英语语料比较不同学科学术论文中四词词块（lexical bundles）的使用：不同学科有各自惯用的表达套路与功能分布；学术写作的“地道”是学科社群惯例，不只是通用语法。",
+      "caveat": "语料为英语学术论文，结论是语料统计规律而非写作规范；未核全文。",
+      "cite_year": "2008",
+      "year_label": "2008"
+    },
+    {
+      "id": "swales-1990-genre-analysis",
+      "kind": "manual",
+      "theme": "科研判断（术语·对话·方法与第一性原理）",
+      "manual": {
+        "type": "book",
+        "title": "Genre analysis: English in academic and research settings",
+        "year": 1990,
+        "authors": [
+          {
+            "family": "Swales",
+            "given": "John M."
+          }
+        ],
+        "editors": [],
+        "container": "",
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "Cambridge University Press",
+        "isbn": "9780521338134",
+        "url": "",
+        "edition": "",
+        "number": "",
+        "date": "",
+        "original": ""
+      },
+      "note": "提出“话语社群”（discourse community）与体裁分析：学术论文是一种有规约的交际体裁，引言用 CARS 模型在既有文献的对话中给自己定位；阅读与写作学术文本先要识别“这是哪个社群的对话、它在回应谁”。",
+      "caveat": "应用语言学/体裁分析专著，不是实证研究；CARS 模型后来有修订与批评；未核全文。",
+      "cite_year": "1990",
+      "year_label": "1990"
+    },
+    {
+      "id": "10.4324/9781315619187",
+      "kind": "doi",
+      "theme": "科研判断（术语·对话·方法与第一性原理）",
+      "meta": {
+        "registry": "crossref",
+        "type": "book",
+        "title": "In Other Words: A Coursebook on Translation",
+        "container": "",
+        "authors": [
+          {
+            "given": "Mona",
+            "family": "Baker",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2018,
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "Routledge",
+        "isbn": "9781315619187",
+        "edition": "3",
+        "doi": "10.4324/9781315619187"
+      },
+      "note": "系统讨论翻译中的“对等”问题：词层、语法层与语用层都存在非对等，直译或直接借用可能产生误导（如假朋友）；译者需识别语义场、搭配与语境差异后再选择。",
+      "caveat": "翻译教材（第 3 版），面向翻译实践而非学术术语规范；不提供具体术语的标准译法。",
+      "cite_year": "2018",
+      "year_label": "2018"
+    },
+    {
+      "id": "bazerman-1988-shaping-written",
+      "kind": "manual",
+      "theme": "科研判断（术语·对话·方法与第一性原理）",
+      "manual": {
+        "type": "book",
+        "title": "Shaping written knowledge: The genre and activity of the experimental article in science",
+        "year": 1988,
+        "authors": [
+          {
+            "family": "Bazerman",
+            "given": "Charles"
+          }
+        ],
+        "editors": [],
+        "container": "",
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "University of Wisconsin Press",
+        "isbn": "9780299116941",
+        "url": "",
+        "edition": "",
+        "number": "",
+        "date": "",
+        "original": ""
+      },
+      "note": "用科学史材料说明实验论文这一体裁如何在社会活动系统中演化：论文不只是报告结果，而是在特定读者、机构与期刊惯例中建立事实、争取认同；写论文是参与一个持续的知识对话。",
+      "caveat": "科学史/修辞学专著（案例以物理学为主），非量化研究。",
+      "cite_year": "1988",
+      "year_label": "1988"
+    },
+    {
+      "id": "10.1177/030631289019003001",
+      "kind": "doi",
+      "theme": "科研判断（术语·对话·方法与第一性原理）",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Institutional Ecology, `Translations' and Boundary Objects: Amateurs and Professionals in Berkeley's Museum of Vertebrate Zoology, 1907-39",
+        "container": "Social Studies of Science",
+        "authors": [
+          {
+            "given": "Susan Leigh",
+            "family": "Star",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "(SLS) Department of Information and Computer Science, University of California, Irvine, California 92717, USA;"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "James R.",
+            "family": "Griesemer",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "(JRG) Department of Philosophy, University of California, Davis, California 95616, USA."
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 1989,
+        "volume": "19",
+        "issue": "3",
+        "page": "387-420",
+        "publisher": "SAGE Publications",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1177/030631289019003001"
+      },
+      "note": "提出“边界对象”（boundary object）：不同社群与行动者可以在同一对象上合作，却各自保留不同的解释与用途；共享术语或对象不等于共享同一套含义，跨圈沟通需要标准化方法与可翻译的边界对象。",
+      "caveat": "基于自然历史博物馆的个案研究；概念后来被管理学/STS 广泛借用，用法有差异。",
+      "cite_year": "1989",
+      "year_label": "1989",
+      "override": {
+        "title": "Institutional ecology, 'translations' and boundary objects: Amateurs and professionals in Berkeley's Museum of Vertebrate Zoology, 1907-39"
+      }
+    },
+    {
+      "id": "10.7208/chicago/9780226458106.001.0001",
+      "kind": "doi",
+      "theme": "科研判断（术语·对话·方法与第一性原理）",
+      "meta": {
+        "registry": "crossref",
+        "type": "monograph",
+        "title": "The Structure of Scientific Revolutions",
+        "container": "",
+        "authors": [
+          {
+            "given": "Thomas S.",
+            "family": "Kuhn",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 1996,
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "University of Chicago Press",
+        "isbn": "9780226458083",
+        "edition": "",
+        "doi": "10.7208/chicago/9780226458106.001.0001"
+      },
+      "note": "科学共同体在范式内共享范例、术语与实践；危机与革命改变的不只是理论，还有“什么问题算问题、什么词指什么”。不同圈子术语不一致，常是范式差异的表征。",
+      "caveat": "1962 年初版、1970 年第二版增补后记；此条按 1996 年芝加哥大学出版社版注册；“范式”用法有争议，不是精确操作定义。",
+      "cite_year": "1996",
+      "year_label": "1996"
+    },
+    {
+      "id": "10.1126/science.159.3810.56",
+      "kind": "doi",
+      "theme": "科研判断（术语·对话·方法与第一性原理）",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "The Matthew Effect in Science: The reward and communication systems of science are considered.",
+        "container": "Science",
+        "authors": [
+          {
+            "given": "Robert K.",
+            "family": "Merton",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Columbia University, New York 10027"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 1968,
+        "volume": "159",
+        "issue": "3810",
+        "page": "56-63",
+        "publisher": "American Association for the Advancement of Science (AAAS)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1126/science.159.3810.56"
+      },
+      "note": "科学奖励系统中的“马太效应”：已有声望的学者与机构获得与其贡献不成比例的可见度与资源，而不知名者的贡献更难被看见；学术影响力的分布不完全等同于贡献大小。",
+      "caveat": "1968 年的社会学分析，非当代实证；只说明声望与可见度存在累积优势，不否定所有引用指标。",
+      "cite_year": "1968",
+      "year_label": "1968",
+      "override": {
+        "title": "The Matthew effect in science: The reward and communication systems of science are considered"
+      }
+    },
+    {
+      "id": "10.1038/520429a",
+      "kind": "doi",
+      "theme": "科研判断（术语·对话·方法与第一性原理）",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Bibliometrics: The Leiden Manifesto for research metrics",
+        "container": "Nature",
+        "authors": [
+          {
+            "given": "Diana",
+            "family": "Hicks",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Paul",
+            "family": "Wouters",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Ludo",
+            "family": "Waltman",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Sarah",
+            "family": "de Rijcke",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Ismael",
+            "family": "Rafols",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2015,
+        "volume": "520",
+        "issue": "7548",
+        "page": "429-431",
+        "publisher": "Springer Science and Business Media LLC",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1038/520429a"
+      },
+      "note": "《莱顿宣言》提出十条科研评价原则：指标应支持而非替代专家判断，要考虑学科差异、任务性质与本地语境，避免把期刊影响因子误用于评价单篇论文或个人。",
+      "caveat": "立场性宣言，非实证研究；不反对量化，而是反对误用指标。",
+      "cite_year": "2015",
+      "year_label": "2015",
+      "override": {
+        "title": "Bibliometrics: The Leiden Manifesto for research metrics"
+      }
+    },
+    {
+      "id": "10.1016/j.respol.2017.06.006",
+      "kind": "doi",
+      "theme": "科研判断（术语·对话·方法与第一性原理）",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Bias against novelty in science: A cautionary tale for users of bibliometric indicators",
+        "container": "Research Policy",
+        "authors": [
+          {
+            "given": "Jian",
+            "family": "Wang",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Reinhilde",
+            "family": "Veugelers",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Paula",
+            "family": "Stephan",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2017,
+        "volume": "46",
+        "issue": "8",
+        "page": "1416-1436",
+        "publisher": "Elsevier BV",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1016/j.respol.2017.06.006"
+      },
+      "note": "用论文层面数据发现：高新颖性论文短期被引用更少、长期可能有更大影响；用短期引用指标评估研究会系统性低估新颖工作。",
+      "caveat": "基于特定文献计量数据与作者对“新颖性”的操作定义，不能直接外推到所有领域；提示的是指标时间窗偏差。",
+      "cite_year": "2017",
+      "year_label": "2017"
+    },
+    {
+      "id": "10.5465/amr.2007.26586086",
+      "kind": "doi",
+      "theme": "科研判断（术语·对话·方法与第一性原理）",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Methodological fit in management field research",
+        "container": "Academy of Management Review",
+        "authors": [
+          {
+            "given": "Amy C.",
+            "family": "Edmondson",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Harvard Business School"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Stacy E.",
+            "family": "Mcmanus",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Monitor Executive Development"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2007,
+        "volume": "32",
+        "issue": "4",
+        "page": "1246-1264",
+        "publisher": "Academy of Management",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.5465/amr.2007.26586086"
+      },
+      "note": "提出“方法学匹配”（methodological fit）：研究问题、已有研究、研究设计与理论贡献四者要保持内在一致；方法由问题与研究阶段决定，而不是反过来。",
+      "caveat": "面向管理学田野研究的框架，不是一刀切标准；未核全文。",
+      "cite_year": "2007",
+      "year_label": "2007",
+      "override": {
+        "authors": [
+          {
+            "family": "Edmondson",
+            "given": "Amy C."
+          },
+          {
+            "family": "McManus",
+            "given": "Stacy E."
+          }
+        ]
+      }
+    },
+    {
+      "id": "10.2307/258554",
+      "kind": "doi",
+      "theme": "科研判断（术语·对话·方法与第一性原理）",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "What Constitutes a Theoretical Contribution?",
+        "container": "The Academy of Management Review",
+        "authors": [
+          {
+            "given": "David A.",
+            "family": "Whetten",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 1989,
+        "volume": "14",
+        "issue": "4",
+        "page": "490",
+        "publisher": "Academy of Management",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.2307/258554"
+      },
+      "note": "理论贡献要看“变化”而非“种类”：相对已有理论，新在哪些因素（what）、为什么（why）、在什么条件下（when/where）与如何（how）；只换名词或场景而不回答“什么变了”，很难算贡献。",
+      "caveat": "编辑评论/方法论短文，非实证研究；贡献大小仍要领域判断。要点据摘要与通识，未核全文。",
+      "cite_year": "1989",
+      "year_label": "1989",
+      "override": {
+        "page": "490-495"
+      }
+    },
+    {
+      "id": "10.4324/9780203875858",
+      "kind": "doi",
+      "theme": "科研判断（术语·对话·方法与第一性原理）",
+      "meta": {
+        "registry": "crossref",
+        "type": "book",
+        "title": "The Concept of Mind: 60th Anniversary Edition",
+        "container": "",
+        "authors": [
+          {
+            "given": "Gilbert",
+            "family": "Ryle",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2009,
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "Routledge",
+        "isbn": "9780203875858",
+        "edition": "1",
+        "doi": "10.4324/9780203875858"
+      },
+      "note": "区分“知道怎么做”（knowing how）与“知道那个事实”（knowing that）：做某事的技能与能力不能被还原为一组命题知识；这一区分是后来 know-how / knowing-that 讨论的源头。",
+      "caveat": "1949 年初版；此条为 60 周年 Routledge 版（2009）；哲学论证，不涉及科研训练的实证。",
+      "cite_year": "2009",
+      "year_label": "2009"
+    },
+    {
+      "id": "polanyi-2009-tacit-dimension",
+      "kind": "manual",
+      "theme": "科研判断（术语·对话·方法与第一性原理）",
+      "manual": {
+        "type": "book",
+        "title": "The tacit dimension",
+        "year": 2009,
+        "authors": [
+          {
+            "family": "Polanyi",
+            "given": "Michael"
+          }
+        ],
+        "editors": [],
+        "container": "",
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "University of Chicago Press",
+        "isbn": "9780226672984",
+        "url": "",
+        "edition": "",
+        "number": "",
+        "date": "",
+        "original": 1966
+      },
+      "note": "提出“默会知识”（tacit knowledge）：我们知道的比能说出来的多，许多技能、判断与识别依赖长期实践中形成的、难以完全言传的知识。",
+      "caveat": "1966 年初版（Doubleday），此条为 2009 年芝加哥大学出版社重印本；哲学性论述，非实证研究；不能拿它替“说不清”辩护。",
+      "cite_year": "2009",
+      "year_label": "2009"
+    },
+    {
+      "id": "10.1287/orsc.5.1.14",
+      "kind": "doi",
+      "theme": "科研判断（术语·对话·方法与第一性原理）",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "A Dynamic Theory of Organizational Knowledge Creation",
+        "container": "Organization Science",
+        "authors": [
+          {
+            "given": "Ikujiro",
+            "family": "Nonaka",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Institute of Business Research, Hitotsubashi University, Kunitachi, Tokyo, Japan"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 1994,
+        "volume": "5",
+        "issue": "1",
+        "page": "14-37",
+        "publisher": "Institute for Operations Research and the Management Sciences (INFORMS)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1287/orsc.5.1.14"
+      },
+      "note": "组织知识通过隐性与显性知识的持续互动（社会化、外化、组合、内化）被创造；隐性知识需要实践共同体中的互动与默会学习。",
+      "caveat": "组织管理领域的理论模型，非科研训练实证；SECI 模型存在批评，不能当普遍实证规律。",
+      "cite_year": "1994",
+      "year_label": "1994"
+    },
+    {
+      "id": "10.1086/392759",
+      "kind": "doi",
+      "theme": "科研判断（术语·对话·方法与第一性原理）",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Thinking about Mechanisms",
+        "container": "Philosophy of Science",
+        "authors": [
+          {
+            "given": "Peter",
+            "family": "Machamer",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Lindley",
+            "family": "Darden",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Carl F.",
+            "family": "Craver",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2000,
+        "volume": "67",
+        "issue": "1",
+        "page": "1-25",
+        "publisher": "Cambridge University Press (CUP)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1086/392759"
+      },
+      "note": "分析“机制”概念：由实体（entities）与活动（activities）组织起来、产生规律性变化；理解“为什么”在于给出机制说明，而不只是找相关或列定律。",
+      "caveat": "科学哲学论文，例子来自生物科学；不提供做实验的操作手册。",
+      "cite_year": "2000",
+      "year_label": "2000"
+    },
+    {
+      "id": "10.1111/1365-2664.12321",
+      "kind": "doi",
+      "theme": "科研判断（术语·对话·方法与第一性原理）",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "EDITORIAL: Bridging the knowing–doing gap: know‐who, know‐what, know‐why, know‐how and know‐when",
+        "container": "Journal of Applied Ecology",
+        "authors": [
+          {
+            "given": "Philip E.",
+            "family": "Hulme",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "The Bio‐Protection Research Centre Lincoln University PO Box 84 Christchurch New Zealand"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2014,
+        "volume": "51",
+        "issue": "5",
+        "page": "1131-1136",
+        "publisher": "Wiley",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1111/1365-2664.12321"
+      },
+      "note": "把知识分成 know-who、know-what、know-why、know-how、know-when 等类型，指出知识向实践的转化需要不同知识配合；单有“为什么”或单有“怎么做”都不足以打通“知道—做到”的缺口。",
+      "caveat": "应用生态学的社论，非系统实证；分类是作者的综合，不是标准定义。",
+      "cite_year": "2014",
+      "year_label": "2014",
+      "override": {
+        "title": "Bridging the knowing-doing gap: Know-who, know-what, know-why, know-how and know-when"
+      }
+    },
+    {
+      "id": "kaplan-1998-conduct-inquiry",
+      "kind": "manual",
+      "theme": "科研判断（术语·对话·方法与第一性原理）",
+      "manual": {
+        "type": "book",
+        "title": "The conduct of inquiry: Methodology for behavioral science",
+        "year": 1998,
+        "authors": [
+          {
+            "family": "Kaplan",
+            "given": "Abraham"
+          }
+        ],
+        "editors": [],
+        "container": "",
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "publisher": "Transaction Publishers",
+        "isbn": "9780765804488",
+        "url": "",
+        "edition": "",
+        "number": "",
+        "date": "",
+        "original": "1964"
+      },
+      "note": "方法论经典：科学方法不是固定规程，而是提出问题、选择工具与解释结果的整体探究；其中“工具定律”（law of the instrument）提醒：给小男孩一把锤子，他会觉得一切都需要敲打——工具会影响你看见什么问题。",
+      "caveat": "1964 年初版（Chandler），此条为 1998 年 Transaction 重印版；“工具定律”是比喻，不是实证结论。"
     }
   ]
 }
