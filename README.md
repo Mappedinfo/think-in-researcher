@@ -1,48 +1,46 @@
 # Think in Researcher
 
-像一位有经验的研究者 / 导师一样，就「怎么做科研」给出通用方法与建议的 skill。
+A skill that gives general methods and advice on “how to do research” (怎么做科研), in the voice of an experienced researcher/advisor.
 
-读文献、选题、设计实验、写论文、作报告、投稿与回复审稿、科研习惯，以及术语、研究对话、方法必要性与第一性原理——先给判断，再给依据和建议，
-并引用书、博客、演讲与经验文章（不必高影响因子，只要逻辑自洽、与已有建议不冲突）。
-只转述文献，不放原文全文。
+Reading the literature, choosing a topic, designing experiments, writing papers, giving talks, submitting and responding to reviewers, research habits—and terminology, research conversation, methodological necessity, and first principles. It gives the judgment first, then the grounds and advice, and cites books, blogs, talks, and experience pieces (not necessarily high-impact, as long as they are coherent and do not conflict with existing advice).
+It paraphrases the literature only; it does not reproduce full texts.
 
-> 在线预览：<https://mappedinfo.github.io/think-series/think-in-researcher/> · 系列站：<https://mappedinfo.github.io/think-series/>
+> Online preview: <https://mappedinfo.github.io/think-series/think-in-researcher/> · Series site: <https://mappedinfo.github.io/think-series/>
 
-## 内容
+## Contents
 
-| 文件 | 说明 |
+| File | Description |
 |---|---|
-| `SKILL.md` | 入口：世界观、**招牌模板「30 秒讲清研究：背景 → 输入 → 方法 → 输出 → 评价」**、常见误区、常见做法、回答流程、引用规则、路由表 |
-| `references/<主题>.md` | 12 个主题文件（见下） |
-| `references/references.md` | 参考文献表（70 条，APA 第 7 版） |
-| `references/source-notes.md` | 要点卡：短引用 → 主张转述 → 引用边界 |
-| `references/sources.json` | 文献元数据快照（Crossref / DataCite / 手工核对） |
-| `scripts/build_references.py` | 文献入库、生成与核对脚本 |
+| `SKILL.md` | Entry point: worldview, **signature template “the 30-second pitch for your research: context → input → method → output → evaluation”**, common misconceptions, common practices, answering workflow, citation rules, routing table |
+| `references/<topic>.md` | 12 topic files (see below) |
+| `references/references.md` | Reference list (70 entries, APA 7th edition) |
+| `references/source-notes.md` | Source notes: short citation → claim paraphrase → citation boundary |
+| `references/sources.json` | Snapshot of bibliographic metadata (Crossref / DataCite / manual verification) |
+| `scripts/build_references.py` | Script for adding references, generating and checking the list |
 
-主题文件：`research-paradigms` · `research-framing` · `choosing-problems` · `literature-reading` · `research-design` ·
+Topic files: `research-paradigms` · `research-framing` · `choosing-problems` · `literature-reading` · `research-design` ·
 `experiment-practice` · `paper-writing` · `plain-language` · `figures-and-talks` · `review-and-rebuttal` · `research-life` ·
 `research-judgment`
 
-## 使用
+## Usage
 
-把本目录放到 ZCode 的 skill 目录（如 `~/.zcode/skills/think-in-researcher/`）即可被自动发现；
-也可以直接让 agent 读 `SKILL.md` 并按其中的路由表查阅 `references/`。
+Place this directory in ZCode's skills directory (e.g. `~/.zcode/skills/think-in-researcher/`) and it will be discovered automatically; alternatively, have an agent read `SKILL.md` and follow its routing table into `references/`.
 
-## 维护
+## Maintenance
 
-文献表不手改。增删文献走 `scripts/build_references.py`：
+Do not edit the reference list by hand. Add or remove references through `scripts/build_references.py`:
 
 ```
-python scripts/build_references.py search "…"     # Crossref 检索
+python scripts/build_references.py search "…"     # Crossref search
 python scripts/build_references.py add DOI --author … --year … --expect "…" --theme "…" --note "…" --caveat "…"
-python scripts/build_references.py build          # 重新生成 references.md 与 source-notes.md
-python scripts/build_references.py check          # 核对正文引用
+python scripts/build_references.py build          # regenerate references.md and source-notes.md
+python scripts/build_references.py check          # verify in-text citations
 ```
 
-## 相关
+## Related
 
-- 系列站：<https://mappedinfo.github.io/think-series/> · 给模型读的一页：<https://mappedinfo.github.io/think-series/llms.txt>
-- 姊妹 skill（同作者，本地工作区）：`coherence`（起承转合 + 总分总：写作与汇报的骨架）、`rigor`（实验设计与数字溯源）
+- Series site: <https://mappedinfo.github.io/think-series/> · One page for models: <https://mappedinfo.github.io/think-series/llms.txt>
+- Companion skills (same author, local workspace): `coherence` (narrative arc + general-specific-general structure: the skeleton for writing and presentations), `rigor` (experimental design and number provenance)
 
 ## License
 

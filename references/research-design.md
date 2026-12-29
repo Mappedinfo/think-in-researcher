@@ -1,126 +1,90 @@
-# 研究设计：怎么把一个问题变成能做、能信的研究
+# Research design: Turning a question into a study that can be done and trusted
 
-回答"这个想法怎么变成可检验的假设""要不要设对照组、要不要做消融""样本量多少够""这个设计能不能下因果结论"
-"要不要预注册""第一步先做什么"这类问题。设计实验、写开题或方法部分、判断别人的设计能不能支撑结论时读。
-研究问题的表述在 `research-framing.md`；实验的工程执行在 `experiment-practice.md`。
+Answers questions such as “How do I turn this idea into a testable hypothesis?”, “Should I set up a control group, and should I run ablations?”, “How large a sample is enough?”, “Can this design support a causal conclusion?”, “Should I preregister?”, and “What do I do first?”. Read it when designing experiments, writing a proposal or a methods section, or judging whether someone else's design can support its conclusions. How to formulate the research question is in `research-framing.md`; the engineering execution of experiments is in `experiment-practice.md`.
 
-## 核心观点
+## Core claims
 
-1. **设计的起点是可证伪的假设，不是一套方法：先写清"如果我对，会看到什么；如果我错，会看到什么"。**
-   Booth et al. (2016) 把研究从"问题"收敛为可回答的研究问题，并主张论证由主张、理由、证据、限定组成；
-   设计就是把这条论证链落成可观察的比较。Botham et al. (2017) 要求目标、假设、实验路径与评价标准互相对齐：
-   **填不出来的那一格，就是设计还没闭合的地方。**（实践共识；Botham et al. 面向基金申请）
+1. **The starting point of a design is a falsifiable hypothesis, not a set of methods: first write down “if I am right, what will I see; if I am wrong, what will I see.”**
+   Booth et al. (2016) narrow research from a “problem” to an answerable research question, and hold that an argument consists of claim, reason, evidence, and qualifier; design is turning this argument chain into observable comparisons. Botham et al. (2017) require goals, hypotheses, experimental path, and evaluation criteria to align with each other: **the cell you cannot fill in is where the design has not closed.** (Practitioner consensus; Botham et al. is aimed at grant applications)
 
-2. **变量和指标要在看数据之前定义清楚：要估计的效应是什么、变异从哪来。** Kass et al. (2016) 把"明确
-   要估计的效应与变异来源"放在统计实践的第一条；Montgomery (2017) 用响应变量、因子、区组（blocking）与
-   重复来描述一个实验能估计什么。**一个概念若落不到可测量、可重复的指标上，它就还没有进入设计。**
-   （实践共识）
+2. **Variables and metrics must be defined before looking at the data: what effect is to be estimated, and where variation comes from.** Kass et al. (2016) put “state the effect to be estimated and the sources of variation” first among statistical practices; Montgomery (2017) uses response variables, factors, blocking, and replication to describe what an experiment can estimate. **A concept that cannot be landed on a measurable, repeatable metric has not yet entered the design.** (Practitioner consensus)
 
-3. **没有比较组就没有"因为"：每个因果主张都要能回答"跟什么比"。** Shadish et al. (2002) 把因果推断的
-   核心放在反事实比较、时间结构与可忽略性（ignorability）假设上；Montgomery (2017) 的对照、重复、随机化
-   与区组是让比较可解释的手段。**"用了新方法，效果变好了"如果没有同期对照，只是描述，不是因果。**（实践共识）
+3. **Without a comparison group there is no “because”: every causal claim must be able to answer “compared with what.”** Shadish et al. (2002) place the core of causal inference in counterfactual comparison, temporal structure, and the ignorability assumption; Montgomery (2017)'s control, replication, randomization, and blocking are the means by which a comparison becomes interpretable. **“We used a new method and it worked better” without a concurrent control is description, not causation.** (Practitioner consensus)
 
-4. **能随机就随机；不能随机，就把选择、成熟、历史、回归等偏差来源逐条摆出来，而不是把它叫作实验。**
-   Shadish et al. (2002) 区分随机实验与准实验（quasi-experiment）：不能随机分配时，要系统考虑选择偏差、
-   成熟、历史、向均值回归等替代解释。**准实验不是"差一点的实验"，而是需要额外假设和额外论证的因果设计。**
-   （实践共识）
+4. **Randomize if you can; if you cannot, lay out selection, maturation, history, regression, and other sources of bias one by one instead of calling it an experiment.** Shadish et al. (2002) distinguish randomized experiments from quasi-experiments: when random assignment is impossible, systematically consider selection bias, maturation, history, regression to the mean, and other alternative explanations. **A quasi-experiment is not “a slightly worse experiment” but a causal design that requires extra assumptions and extra argument.** (Practitioner consensus)
 
-5. **样本量不是"能做多少算多少"：先定要检测的效应与可接受的错误率，再定 n；统计计划先于数据。**
-   Kass et al. (2016) 要求保证样本量与随机化、报告不确定性而不只是 p 值；Simmons et al. (2011) 演示了
-   研究者自由度（researcher degrees of freedom：何时停止收数据、排除谁、控制哪些变量、报告哪些因变量）
-   足以让任何结果显著。**样本量、排除标准、主要指标、分析模型，都是设计的一部分，不是结果出来后的选项。**
-   （有实证的演示 + 实践共识）
+5. **Sample size is not “as many as we can manage”: first set the effect to detect and the acceptable error rates, then set n; the statistical plan comes before the data.** Kass et al. (2016) require justifying sample size alongside randomization and reporting uncertainty rather than only p values; Simmons et al. (2011) demonstrate that researcher degrees of freedom (when to stop collecting data, whom to exclude, which variables to control, which dependent variables to report) are enough to make any result significant. **Sample size, exclusion criteria, primary metrics, and analysis models are all part of the design, not options to choose after seeing results.** (Empirical demonstration + practitioner consensus)
 
-6. **研究者自由度是自欺的主要入口：每个岔路口要么预先定死，要么如实报告。** Simmons et al. (2011) 的
-   结论是透明报告所有决策、预设分析方案是避免自欺的最低要求；Kass et al. (2016) 要求区分验证性分析与
-   探索性分析。**事后分析不是错，把事后分析说成事前假设才是错。**（有实证的演示 + 实践共识）
+6. **Researcher degrees of freedom are the main entry point for self-deception: at every fork, either fix the choice in advance or report it honestly.** Simmons et al. (2011)'s conclusion is that transparent reporting of all decisions and a pre-specified analysis plan are the minimum requirements for avoiding self-deception; Kass et al. (2016) require distinguishing confirmatory from exploratory analysis. **Post hoc analysis is not wrong; presenting a post hoc analysis as an a priori hypothesis is.** (Empirical demonstration + practitioner consensus)
 
-7. **预注册（preregistration）不禁止探索，它把"验证"与"探索"分开记账。** Nosek et al. (2018) 说明预注册
-   在研究前固定假设、分析计划与决策规则并公开，使验证性研究与探索性研究可以区分；探索仍可做，只是要被
-   明确标注为探索。边界：预注册不能替代好的设计——设计有硬伤，注册了也救不回来。（方法学共识）
+7. **Preregistration does not forbid exploration; it keeps separate books for “confirmation” and “exploration.”** Nosek et al. (2018) explain that preregistration fixes hypotheses, analysis plan, and decision rules before the study and makes them public, so that confirmatory and exploratory research can be distinguished; exploration is still allowed, it just has to be clearly labeled as exploration. Boundary: preregistration cannot replace good design—if the design has a fatal flaw, registering it will not save it. (Methodological consensus)
 
-8. **内部效度（internal validity）先于外部效度（external validity）：先证明"在这个样本、这个条件下是真的"，
-   推广是另一个需要证据的主张。** Shadish et al. (2002) 把因果推断的目标定为"可推广的因果推断"，同时
-   强调内部效度与外部效度是两个问题。**一个在单一样本、单一场景成立的效应，要推到别的群体或环境，
-   需要额外证据，不能默认成立。**（实践共识）
+8. **Internal validity comes before external validity: first show that it is true “in this sample, under these conditions”; generalization is a separate claim that needs its own evidence.** Shadish et al. (2002) set the goal of causal inference as “generalizable causal inference,” while stressing that internal validity and external validity are two separate questions. **An effect that holds in a single sample and a single setting needs additional evidence to be extended to other populations or environments; it cannot be assumed.** (Practitioner consensus)
 
-9. **先做最小验证：用最少的数据、最简的流程，尽快降低最大的不确定性。** Steinhardt (2018) 建议按
-   "单位时间内最快降低不确定性"给任务排序，优先做能证伪当前假设的实验；Karpathy (2019) 也主张先在小
-   数据集上跑通过拟合，确认流程无误再加复杂度。**最便宜的设计不是最小的完整实验，而是能最早证明"此路不通"
-   的那个实验。**（经验之谈）
+9. **Do a minimal validation first: with the least data and the simplest pipeline, reduce the biggest uncertainty as fast as possible.** Steinhardt (2018) suggests ordering tasks by “how fast they reduce uncertainty per unit time,” prioritizing experiments that can falsify the current hypothesis; Karpathy (2019) also argues for getting fitting to work on a small dataset first, confirming the pipeline is correct, and only then adding complexity. **The cheapest design is not the smallest complete experiment but the one that can first show “this path is a dead end.”** (Experience-based)
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-**把想法变成一页设计表**
-- 写五行：问题 / 假设 / 比较（对照或消融）/ 变量与指标 / 分析计划；每一行都要能填 (Booth et al., 2016;
-  Botham et al., 2017)【经验】。
-- 假设写成可证伪句：预测什么差异、出现在哪个指标上、什么结果会推翻它【经验】。
-- 用"那又怎样"检验问题价值 (Booth et al., 2016)，再用一句"如果成立，领域会有什么不同"检验贡献【经验】。
-- 列出主要威胁与替代解释，各配一个设计上的对策，而不是事后辩解 (Shadish et al., 2002)。
+**Turn an idea into a one-page design table**
+- Write five rows: question / hypothesis / comparison (control or ablation) / variables and metrics / analysis plan; every row must be fillable (Booth et al., 2016; Botham et al., 2017) [Experience].
+- Write hypotheses as falsifiable sentences: what difference is predicted, on which metric it appears, and what result would refute it [Experience].
+- Use the “so what” test for the value of the question (Booth et al., 2016), then use one sentence—“if this holds, how would the field be different?”—to test the contribution [Experience].
+- List the main threats and alternative explanations, each with a design countermeasure, rather than a post hoc excuse (Shadish et al., 2002).
 
-**设对照、随机化与消融**
-- 每个因果主张配一个比较：无处理对照、强基线、或消掉关键部件的消融（ablation）(Shadish et al., 2002;
-  Montgomery, 2017)。
-- 能随机分配就随机；随机化、区组、重复、析因结构（factorial design）决定你能估计哪些效应与精度
-  (Montgomery, 2017)。
-- 消融一次只改一个因素，让它对应假设中的某个机制；不要把"多跑几个模型"叫作消融 (Montgomery, 2017)【经验】。
-- 不能随机时（观察数据、准实验），逐条写清选择、成熟、历史、回归等偏差与应对 (Shadish et al., 2002)。
+**Controls, randomization, and ablation**
+- Give every causal claim a comparison: a no-treatment control, a strong baseline, or an ablation that removes a key component (Shadish et al., 2002; Montgomery, 2017).
+- Randomize if you can; randomization, blocking, replication, and factorial design determine which effects and what precision you can estimate (Montgomery, 2017).
+- An ablation changes one factor at a time, so that it corresponds to some mechanism in the hypothesis; do not call “running a few more models” an ablation (Montgomery, 2017) [Experience].
+- When you cannot randomize (observational data, quasi-experiments), write out selection, maturation, history, regression, and other biases and the countermeasures, one by one (Shadish et al., 2002).
 
-**定样本量与分析计划**
-- 先写要检测的效应大小、变异来源、可接受的假阳性/假阴性率，再定 n；不能"先收完再看够不够"
-  (Kass et al., 2016)【经验】。
-- 预写分析计划：主要指标、排除标准、亚组、停止规则、统计模型；做了计划外分析就在文中标为探索
-  (Simmons et al., 2011; Kass et al., 2016)。
-- 报告效应量与不确定性（区间），不只报 p 值 (Kass et al., 2016)。
-- 样本量不足时，把结论写成"初步"并报告区间，而不是放大解释【经验】。
+**Setting sample size and the analysis plan**
+- First write the effect size to detect, the sources of variation, and the acceptable false-positive/false-negative rates, then set n; you cannot “collect first and see if it is enough” (Kass et al., 2016) [Experience].
+- Pre-write the analysis plan: primary metrics, exclusion criteria, subgroups, stopping rules, statistical models; any analysis not in the plan is labeled exploratory in the text (Simmons et al., 2011; Kass et al., 2016).
+- Report effect sizes and uncertainty (intervals), not only p values (Kass et al., 2016).
+- When the sample is too small, write the conclusion as “preliminary” and report intervals, rather than amplifying the interpretation [Experience].
 
-**做预注册**
-- 写清：假设、样本量依据、主要与次要指标、分析模型、排除规则、决策规则；带时间戳公开 (Nosek et al., 2018)。
-- 探索性发现照实标"探索"，不写成预注册假设 (Nosek et al., 2018)。
-- 预注册前先让同事挑一遍设计硬伤；预注册不替代好设计 (Nosek et al., 2018)【经验】。
+**Preregistering**
+- Write down: hypotheses, sample-size rationale, primary and secondary metrics, analysis models, exclusion rules, decision rules; make them public with a timestamp (Nosek et al., 2018).
+- Label exploratory findings as “exploratory” honestly; do not write them up as preregistered hypotheses (Nosek et al., 2018).
+- Before preregistering, have colleagues try to poke holes in the design; preregistration does not replace good design (Nosek et al., 2018) [Experience].
 
-**先做最小验证**
-- 按"单位时间降低不确定性"排序：先做能证伪假设、最便宜的那个实验 (Steinhardt, 2018)。
-- 小样本、最简流程先跑：确认信号存在、管线通、评价指标对，再扩到全量 (Steinhardt, 2018; Karpathy, 2019)。
-- 最小验证失败就改假设或改设计——这是设计中最便宜的时刻【经验】。
+**Do a minimal validation first**
+- Order by “uncertainty reduced per unit time”: do first the cheapest experiment that can falsify the hypothesis (Steinhardt, 2018).
+- Run a small sample and the simplest pipeline first: confirm the signal exists, the pipeline runs, and the evaluation metric is right, then scale to the full set (Steinhardt, 2018; Karpathy, 2019).
+- If the minimal validation fails, change the hypothesis or change the design—this is the cheapest moment in the design [Experience].
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common claim | How the field sees it | Basis |
 |---|---|---|
-| 先做实验，看看数据再说假设 | 假设、指标、分析计划应先于数据；事后解释要标为探索 | (Nosek et al., 2018; Simmons et al., 2011) |
-| 结果显著，所以效应存在 | 不控制研究者自由度时"显著"可以是任意选择的结果 | (Simmons et al., 2011; Kass et al., 2016) |
-| 设了对照就万事大吉 | 还要看随机化、测量、样本流失与外部效度 | (Shadish et al., 2002; Montgomery, 2017) |
-| 样本越多越好，能收多少收多少 | 样本量要对准要检测的效应与变异来源，且先于数据 | (Kass et al., 2016) |
-| p 值小于 0.05 就说明发现可靠 | 要报告效应量与不确定性，区分验证与探索 | (Kass et al., 2016) |
-| 这个结果能推广到所有场景 | 外部效度是额外主张，需要额外证据 | (Shadish et al., 2002) |
-| 消融就是多跑几个模型 | 消融要对应机制，一次只改一个因素 | (Montgomery, 2017)【经验】 |
-| 预注册会限制探索 | 预注册不禁止探索，只要求把探索标为探索 | (Nosek et al., 2018) |
-| 观察数据也能直接说因果 | 需要随机化或可忽略性等假设，否则要论证替代解释 | (Shadish et al., 2002) |
-| 小样本也能说明大效应 | 小样本估计不稳定；老实报告区间与不确定性 | (Kass et al., 2016) |
-| 设计方案可以边做边改 | 可以改，但要记录改了什么、为什么；不记录就是自由度 | (Simmons et al., 2011) |
+| Run the experiment first, then look at the data and state a hypothesis | Hypothesis, metrics, and analysis plan should precede the data; post hoc explanations should be labeled exploratory | (Nosek et al., 2018; Simmons et al., 2011) |
+| The result is significant, so the effect exists | Without controlling researcher degrees of freedom, “significant” can be the product of arbitrary choices | (Simmons et al., 2011; Kass et al., 2016) |
+| Once you have a control group, you are all set | Still check randomization, measurement, sample attrition, and external validity | (Shadish et al., 2002; Montgomery, 2017) |
+| The more samples the better; collect as many as you can | Sample size must be aimed at the effect to detect and the sources of variation, and set before the data | (Kass et al., 2016) |
+| A p value below 0.05 means the finding is reliable | Report effect sizes and uncertainty; distinguish confirmation from exploration | (Kass et al., 2016) |
+| This result generalizes to every setting | External validity is an additional claim that needs additional evidence | (Shadish et al., 2002) |
+| An ablation is just running a few more models | An ablation must correspond to a mechanism, changing one factor at a time | (Montgomery, 2017) [Experience] |
+| Preregistration restricts exploration | Preregistration does not forbid exploration; it only requires labeling exploration as exploration | (Nosek et al., 2018) |
+| Observational data can also support causal claims directly | That needs assumptions such as randomization or ignorability; otherwise alternative explanations must be argued away | (Shadish et al., 2002) |
+| A small sample can also show a large effect | Small-sample estimates are unstable; report intervals and uncertainty honestly | (Kass et al., 2016) |
+| A design can be changed as you go | It can, but record what changed and why; not recording it is a degree of freedom | (Simmons et al., 2011) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **内部效度 vs 外部效度**：随机实验内部效度高但场景受限，田野/准实验更贴近真实但替代解释多 (Shadish et al.,
-  2002)。这是取舍，不是优劣；按你要回答的问题选，并在论文里说清你牺牲了哪一个。
-- **预注册的适用范围**：Nosek et al. (2018) 主张把验证性与探索性分开；但探索性研究、大数据挖掘、工程系统
-  研究里"先有数据后有假设"是常态，怎么注册仍有争议（初步）；本 skill 的立场是至少把探索标出来【经验】。
-- **显著性检验的地位**：Kass et al. (2016) 主张报告不确定性而不是只报 p 值；是否干脆放弃显著性检验，
-  领域内仍有分歧【经验】。也不要走向另一个极端：区间和效应量不是万能药。
-- **"预注册 + 大样本"能否救观察研究**：预注册能约束自由度，但控制不了混杂与测量偏差 (Shadish et al., 2002;
-  Nosek et al., 2018)。因果识别仍依赖设计假设。
-- **机器学习基准算不算实验设计**：用固定公开基准比较方法时，随机化与抽样往往不受控，研究者自由度转移到
-  了调参预算上；这是新兴的方法学讨论（初步），本 skill 不展开【经验】。
+- **Internal validity vs. external validity**: randomized experiments have high internal validity but a restricted setting; field/quasi-experiments are closer to reality but have more alternative explanations (Shadish et al., 2002). This is a trade-off, not a ranking; choose according to the question you want to answer, and say in the paper which one you sacrificed.
+- **The scope of preregistration**: Nosek et al. (2018) argue for separating confirmatory from exploratory research; but in exploratory research, big-data mining, and engineering systems research, “data first, hypothesis later” is the norm, and how to register is still contested (preliminary); this skill's position is to at least label exploration [Experience].
+- **The standing of significance testing**: Kass et al. (2016) argue for reporting uncertainty rather than only p values; whether to abandon significance testing altogether is still disputed in the field [Experience]. Nor go to the other extreme: intervals and effect sizes are not a panacea.
+- **Can “preregistration + large samples” save observational research**: preregistration constrains degrees of freedom but cannot control confounding and measurement bias (Shadish et al., 2002; Nosek et al., 2018). Causal identification still depends on design assumptions.
+- **Do machine learning benchmarks count as experimental design**: when methods are compared on a fixed public benchmark, randomization and sampling are often uncontrolled, and researcher degrees of freedom move to the tuning budget; this is a new methodological discussion (preliminary), which this skill does not expand [Experience].
 
-## 引用边界
+## Citation boundaries
 
-- Shadish et al. (2002)：社会科学与项目评估取向的经典教科书；讲的是设计层面，不是某个学科的操作手册。
-- Montgomery (2017)：工程统计教材，偏析因设计与响应面；不覆盖定性设计。
-- Kass et al. (2016)：Ten Simple Rules 系列的经验性建议，不是统计教科书。
-- Nosek et al. (2018)：以心理学/社会科学为例；预注册不能替代好的设计。
-- Simmons et al. (2011)：基于实验心理学的演示与模拟；偏差大小随领域而异。
-- Botham et al. (2017)：面向美国生物医学职业发展基金（K 系列）申请；框架可迁移，规则按资助机构调整。
-- Booth et al. (2016)：面向人文社科与通用研究写作；实验科学的具体操作需配合方法学文献。
-- Steinhardt (2018)：作者自述的经验框架（年份按 2018 年注册），不是实证研究。
-- 标【经验】处（"五格设计表""先定效应再定 n"的操作细节等）是实践共识，不要写成"研究表明"。
+- Shadish et al. (2002): a classic textbook in the social-science and program-evaluation tradition; it speaks at the level of design, not as an operations manual for any one discipline.
+- Montgomery (2017): an engineering statistics textbook, leaning toward factorial design and response surfaces; does not cover qualitative design.
+- Kass et al. (2016): experience-based advice in the Ten Simple Rules series, not a statistics textbook.
+- Nosek et al. (2018): uses psychology/social science as examples; preregistration cannot replace good design.
+- Simmons et al. (2011): demonstrations and simulations based on experimental psychology; the size of the bias varies by field.
+- Botham et al. (2017): aimed at US biomedical career development (K-series) grant applications; the framework transfers, but rules follow the funder.
+- Booth et al. (2016): aimed at humanities, social science, and general research writing; concrete operations in experimental science need accompanying methodology literature.
+- Steinhardt (2018): the author's own experience framework (year registered as 2018), not an empirical study.
+- Places marked [Experience] (operational details such as the “five-cell design table” and “set the effect before setting n”) are practitioner consensus and should not be written as “research shows.”

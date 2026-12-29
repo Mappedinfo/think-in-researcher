@@ -1,167 +1,141 @@
-# 说人话：把黑话和套话从交付的文字里删掉
+# Plain language: Cutting jargon and clichés out of the text you deliver
 
-回答“为什么我写的字越看越绕”“AI 写的东西为什么一眼假”“摘要怎么才讲得明白”
-“代码、论文、日常文字能不能用一套标准”这类问题。写论文或摘要、写代码、写文档、改学生稿时读。
-论文的段落与结构见 `paper-writing.md`；报告的讲法见 `figures-and-talks.md`。
+Answers questions such as “Why does my writing read more and more convoluted?”, “Why does AI writing look fake at a glance?”, “How do I make an abstract clear?”, and “Can code, papers, and everyday writing share one standard?”. Read it when writing a paper or abstract, writing code, writing documentation, or revising a student's draft. Paragraphs and structure of papers are in `paper-writing.md`; how to give talks is in `figures-and-talks.md`.
 
-## 核心观点
+## Core claims
 
-1. **工作稿和成稿是两样东西：工作时的变量名可以短、草稿可以随手，交付的文字必须为读者重写。**
-   工作稿只给你自己看，目标是快：变量名 x、tmp、df2，半截句子、只有你懂的缩写都行。成稿是给读者的：
-   读者手里只有文本，没有你脑子里的上下文，你省掉的前情都要他自己补。Becker (2007) 说学术写作的头号障碍
-   是“必须一次写对”的完美主义——先把想法倒出来；但倒出来的是工作稿，交付前要另起一版重写给读者。
-   **判断线只有一条：读者能不能只靠文本读懂。** 交出去的论文、摘要、文档、共享代码、邮件都是成稿。
-2. **三种文本三套标准，混用是很多毛病的来源：代码简洁明了，论文详略得当，语言通俗易懂、尽量简洁。**
-   代码要短而准：函数名说“做什么”，作用域越大名字越要能自解释，结构清楚比注释多更重要【经验】。
-   论文不是越短越好，是详略得当：方法细节、关键结果、与已有工作的差别要写透，背景与重复只写一次
-   (Mensh & Kording, 2017)；**尤其是摘要，必须讲明白论文的贡献**，因为多数读者只读摘要 (Schimel, 2012)。
-   语言（邮件、文档、日常写作）求通俗易懂、尽量简洁：具体动词、具体名词、不堆术语
-   (Orwell, 1946; Strunk & White, 2000)。拿代码的“短”去砍论文该写的细节，或拿论文的“详略”去写邮件，都是错位。
-3. **黑话和套话不是高级词汇，是没想清楚的信号。** Orwell (1946) 指出政治与学术语言常被现成短语、
-   死隐喻和空洞套话占据，写作者用它们代替“我到底想说什么”。Pinker (2014) 说清晰不是浅薄；
-   Sword (2012) 对学术文体的抽样也发现：受好评的文本往往用具体动词和清晰叙事，而不是抽象名词与黑话。
-   **检验法：把词换成“谁 + 做了什么 + 结果是什么”；句子要是变空了，原词本来就是空的。**
-   例：“以数据赋能业务闭环”——谁、对什么数据、做了什么、结果是什么？答不出，这句话就没有信息。
-4. **动词是句子的发动机；名词化把动词埋起来，读者要多绕一层。** 中文的典型症状是
-   “进行/开展/实现/具有/作出 + 名词”：“对数据进行了分析”→“我们分析了数据”；
-   “实现了性能的提升”→“性能提升了 X%”。英文的 nominalization 同理：use of X → X uses，
-   provide an explanation → explain (Pinker, 2014; Strunk & White, 2000)。
-   删掉壳动词后主语和动作直接见面，句子立刻短一截。
-5. **句子的信息流决定好不好读：旧信息放句首，新信息放句尾，主语和动词靠近。**
-   Gopen & Swan (1990) 的核心观察：读者按句子结构、而不是按作者意图来理解；把已知信息放句首、
-   要强调的新信息放句尾，让主语与动词靠近，保持“话题—评论”的推进。Pinker (2014) 把同样的原则叫作
-   “经典风格”。中文操作版：先说读者已经知道的（上文的模型、数据、对象），紧接着给动作，把最想让人
-   记住的结论放到句尾；别在主语和动词之间塞二十个字的定语。
-6. **术语第一次出现要解释，形容词和副词删掉一半意思通常不变。** 读者第一次遇到术语是在付费：
-   用一句话说它是什么，给个例子或引用，后文才能放心用缩写 (Glasman-Deal, 2010; Alley, 2018)。
-   形容词和副词常是在代替证据：“非常显著地大幅提升了性能”——多大？比谁？说不出来就删掉形容词、
-   写出数字 (Strunk & White, 2000)。检验法：删掉一个形容词或副词，句子的真假变了吗？没变就删【经验】。
-7. **读出声、隔天再看、让同伴读——三个最便宜也最有效的检查。** 读出声会把绕口暴露出来：
-   一口气念不完、需要回读的句子，读者也读不下去【经验】。隔一夜再看，作者的“自己知道”滤镜变薄，
-   看得见昨天看不见的冗余和跳跃 (Becker, 2007)。让同伴读并复述你的贡献；他复述错了，不是他理解力差，
-   是文本没写清 (Pinker, 2014 的读者视角)。三个动作分别抓句子、结构和信息。
-8. **AI 生成腔有指纹：对称排比、空洞大词、三段式、每段一句升华。** 常见特征：凡事
-   “不仅……而且……”“既……又……”；三条式结构凑不满就硬凑第三条；开头用大词（深度、全面、赋能、范式）
-   包装；段尾来一句“这为……提供了新的可能”。Kobak et al. (2025) 在生物医学文献里发现，
-   ChatGPT 出现后 delve、underscore 这类词的使用频率异常上升——模型爱用、人平时少用的词留下了
-   “超额词汇”指纹。删法见下文的对照表。
-9. **说人话不是口语化，也不是降低严谨度：把复杂的事讲明白是更高的本事。** Pinker (2014) 说清晰不是浅薄；
-   Sword (2012) 说好的学术写作常带个人表达。具体做法：保留必要的术语（它们带来精确性），第一次出现解释它，
-   其余句子用动词和具体名词；删的是不承担信息的装饰词，不是限定条件和证据强度。判断标准不是
-   “像不像口语”，而是“第一次读的读者能不能准确拿到你要他拿的信息”。
+1. **Working drafts and final drafts are two different things: variable names can be short and drafts can be casual while you work, but the text you deliver must be rewritten for the reader.**
+   A working draft is for your eyes only, and its goal is speed: variable names like x, tmp, df2, half-finished sentences, abbreviations only you understand—all fine. A final draft is for the reader: the reader has only the text, not the context in your head, and every piece of setup you leave out they have to supply themselves. Becker (2007) says the number-one obstacle to academic writing is the perfectionism of “having to get it right the first time”—pour the ideas out first; but what you pour out is a working draft, and before delivery you need a separate version rewritten for the reader. **There is only one test: can the reader understand it from the text alone?** Papers, abstracts, documents, shared code, and emails that leave your hands are all final drafts.
 
-## 给建议时怎么用
+2. **Three kinds of text, three standards; mixing them is the source of many flaws: code is clean and clear, a paper is detailed where needed and brief elsewhere, language is plain, easy to understand, and as concise as possible.**
+   Code should be short and exact: function names say “what it does”; the larger the scope, the more self-explanatory the name should be; clear structure matters more than many comments [Experience]. A paper is not better the shorter it is—it should be detailed where needed: method details, key results, and the difference from prior work must be written through, while background and repetition are written once (Mensh & Kording, 2017); **the abstract especially must make the paper's contribution clear**, because most readers read only the abstract (Schimel, 2012). Language (emails, documents, everyday writing) seeks to be plain, easy to understand, and as concise as possible: concrete verbs, concrete nouns, no pileup of jargon (Orwell, 1946; Strunk & White, 2000). Using code's “shortness” to cut details a paper needs, or using a paper's “detailed where needed” to write an email, is a mismatch.
 
-**先分稿：两栏走，不在一份稿子上反复改**
-- 工作稿：变量名、缩写、箭头、半截句子随便用，目的只是把想法倒出来 (Becker, 2007; Silvia, 2018)；代码原型也一样，x、tmp、df2 在 scratch 脚本里没问题【经验】。
-- 成稿：另起一版，从读者角度重写，补回背景、定义、单位和“为什么这么做”【经验】。
-- 判断：只有你读得懂 → 工作稿；读者只靠文本就能懂 → 成稿。审稿人、合作者、用户、三个月后的你，都只读得到成稿【经验】。
-- 两栏放不同文件或分支里；别在提交前的半夜把工作稿里的小名批量替换一下就交【经验】。
+3. **Jargon and clichés are not sophisticated vocabulary; they are a signal of thinking that is not finished.** Orwell (1946) points out that political and academic language is often occupied by ready-made phrases, dead metaphors, and empty clichés, which writers use in place of “what I actually want to say.” Pinker (2014) says clarity is not shallowness; Sword (2012)'s sample of academic prose also finds that well-received texts tend to use concrete verbs and clear narrative rather than abstract nouns and jargon. **The test: replace the word with “who + did what + with what result”; if the sentence becomes empty, the original word was empty to begin with.** Example: “empowering the business with data through a closed loop”—who, on what data, did what, with what result? If you cannot answer, the sentence carries no information.
 
-**三种文本三套标准（把这张表贴在手边）**
+4. **Verbs are the engine of the sentence; nominalization buries the verb and makes the reader take one more detour.** The typical Chinese symptom is a light-verb + noun construction (conduct / carry out / achieve / have / make + noun): “performed an analysis of the data” → “we analyzed the data”; “achieved an improvement in performance” → “performance improved by X%”. English nominalization works the same way: use of X → X uses, provide an explanation → explain (Pinker, 2014; Strunk & White, 2000). Once the shell verb is deleted, subject and action meet directly and the sentence immediately gets shorter.
 
-| 文本 | 标准 | 该做 | 别做 |
+5. **The information flow of the sentence determines how readable it is: old information first, new information last, subject and verb close together.** Gopen & Swan (1990)'s core observation: readers understand by sentence structure, not by author intent; put known information first and the new information you want to emphasize last, keep subject and verb close, and maintain the “topic–comment” progression. Pinker (2014) calls the same principle “the classic style.” The Chinese-language version of this rule: say first what the reader already knows (the model, data, or object in the preceding text), then give the action immediately, and put the conclusion you most want remembered at the end; do not stuff twenty characters of modifiers between subject and verb.
+
+6. **Explain a term the first time it appears, and cutting half the adjectives and adverbs usually leaves the meaning unchanged.** A reader's first encounter with a term is where they pay: say in one sentence what it is, give an example or a citation, and only then can you safely use the abbreviation later (Glasman-Deal, 2010; Alley, 2018). Adjectives and adverbs often stand in for evidence: “very significantly and substantially improved performance”—by how much? Compared with what? If you cannot say, delete the adjectives and write the number (Strunk & White, 2000). Test: delete an adjective or adverb; does the truth of the sentence change? If not, cut it [Experience].
+
+7. **Read it aloud, look at it the next day, have a peer read it—the three cheapest and most effective checks.** Reading aloud exposes what is convoluted: a sentence you cannot get through in one breath or have to reread, the reader cannot get through either [Experience]. Looking at it again after a night thins the author's “I know what I meant” filter, and you see the redundancy and jumps you could not see yesterday (Becker, 2007). Have a peer read it and restate your contribution; if they restate it wrongly, it is not their comprehension that is weak, it is the text that is not clear (Pinker, 2014's reader's perspective). The three moves catch sentences, structure, and information respectively.
+
+8. **AI-generated prose has fingerprints: symmetrical parallelism, empty grand words, the rule of three, a sentence of elevation at the end of every paragraph.** Common features: everything is “not only… but also…,” “both… and…”; a three-part structure padded to three when there are only two; openings wrapped in grand words (deep, comprehensive, empower, paradigm); a closing sentence “this offers new possibilities for….” Kobak et al. (2025) found in the biomedical literature that after ChatGPT appeared the frequency of words such as delve and underscore rose abnormally—words the model loves and people rarely use left an “excess vocabulary” fingerprint. For how to cut them, see the table below.
+
+9. **Plain language is neither colloquialism nor a lowering of rigor: explaining a complex thing clearly is the higher skill.** Pinker (2014) says clarity is not shallowness; Sword (2012) says good academic writing often carries a personal voice. Concretely: keep the terms you need (they bring precision), explain them at first appearance, and use verbs and concrete nouns in the remaining sentences; what you cut is decoration that carries no information, not qualifiers or evidence strength. The criterion is not “does it sound conversational” but “can a first-time reader get exactly the information you meant them to get.”
+
+## How to use it when giving advice
+
+**Split the drafts first: two columns, not repeated edits on one file**
+- Working draft: variable names, abbreviations, arrows, half-finished sentences—anything goes; the only purpose is to pour the ideas out (Becker, 2007; Silvia, 2018). The same goes for code prototypes: x, tmp, df2 are fine in a scratch script [Experience].
+- Final draft: start a separate version, rewrite it from the reader's perspective, and restore background, definitions, units, and “why we did it this way” [Experience].
+- Test: only you can understand it → working draft; the reader can understand it from the text alone → final draft. Reviewers, collaborators, users, and you three months from now will only ever read the final draft [Experience].
+- Put the two columns in different files or branches; do not do a bulk find-and-replace of the short names from the working draft at midnight before submission and hand that in [Experience].
+
+**Three kinds of text, three standards (keep this table within reach)**
+
+| Text | Standard | Do | Don't |
 |---|---|---|---|
-| 代码 | 简洁明了 | 函数名说“做什么”；作用域越大名字越可读；注释解释“为什么” | 不为短牺牲清晰；不写论文式铺垫 |
-| 论文 | 详略得当 | 方法细节、关键结果、与已有工作的差别写透；背景只写一次；**摘要讲明贡献** | 不为简洁砍掉复现所需细节；不做无信息铺垫 |
-| 语言 | 通俗易懂、尽量简洁 | 短句、动词、具体名词；先结论后理由 | 不堆术语；不写“值得注意的是”类填充句 |
+| Code | Clean and clear | Function names say “what it does”; the larger the scope, the more readable the name; comments explain “why” | Do not sacrifice clarity for shortness; no paper-style preamble |
+| Paper | Detailed where needed, brief elsewhere | Write through method details, key results, and differences from prior work; background written once; **the abstract states the contribution** | Do not cut details needed for reproduction for the sake of brevity; no information-free preamble |
+| Language | Plain and as concise as possible | Short sentences, verbs, concrete nouns; conclusion before reasons | Do not pile up jargon; no filler such as “it is worth noting” |
 
-**摘要：必须讲明白论文的贡献**
-- 先回答四问，每问至少一句：解决了什么问题？用什么办法？发现了什么？所以呢？ (Mensh & Kording, 2017; Schimel, 2012)
-- 贡献句具体到动作与对象：“我们提出 X，并在 Y 上验证了 Z”；不要“本文研究了……”“我们进行了深入探讨”这类只报动作的句子【经验】。
-- 每条结果给“方向 + 幅度 + 对照”：在什么指标上、比谁、好多少；数字必须能在正文找到 (Alley, 2018)。
-- 不写“具有重要理论和实践意义”；写清适用条件和边界，反而更可信【经验】。
-- 删形容词测试：删掉摘要里所有形容词副词，若还读得通且更清楚，那些词就是套话 (Strunk & White, 2000)。
-- 让同领域但不熟你工作的人读，请他复述“做了什么、发现了什么、为什么重要”【经验】。
+**The abstract: it must make the paper's contribution clear**
+- Answer four questions first, one sentence each at minimum: What problem was solved? By what method? What was found? So what? (Mensh & Kording, 2017; Schimel, 2012)
+- Contribution sentences should be specific about action and object: “We propose X and show on Y that Z”; avoid sentences that report only the action, such as “This paper studies…” or “We conducted an in-depth exploration” [Experience].
+- Give each result “direction + magnitude + comparison”: on what metric, compared with what, by how much; the numbers must be findable in the body (Alley, 2018).
+- Do not write “has important theoretical and practical significance”; stating the conditions of applicability and the boundaries is more credible [Experience].
+- Delete-adjectives test: delete all adjectives and adverbs from the abstract; if it still reads and reads more clearly, those words were clichés (Strunk & White, 2000).
+- Have someone in the same field who does not know your work read it and restate “what was done, what was found, why it matters” [Experience].
 
-**黑话与套话：识别、替换**
+**Jargon and clichés: spotting and replacing**
 
-| 黑话/套话 | 它在假装说什么 | 换成什么 |
+| Jargon / cliché | What it pretends to say | Replace with |
 |---|---|---|
-| 赋能 / 抓手 / 闭环 / 底层逻辑 / 范式 | 具体是谁、做了什么、改变了什么 | “我们给 X 加了 Y，使 Z 从 A 变成 B” |
-| 全新 / 首创 / 填补空白 | 与已有工作的差别 | 直接写差别：“和 A 相比，我们在 B 上做了 C” |
-| 显著提升 / 效果良好 / 取得了不错的效果 | 方向与幅度 | “在 X 指标上比基线高 N 个百分点” |
-| 深入探讨 / 系统研究 / 全面分析 | 没有信息 | “我们检验了 A 与 B 的关系” |
-| 值得注意的是 / 综上所述 / 总的来说 | 没有信息 | 删掉；真要强调就把那件事放句尾 (Gopen & Swan, 1990) |
-| 众所周知 / 不难发现 | 作者可能没想清 | 给引用或推导；基础到无需证明就删 |
-| 具有重要的理论和实践意义 | 没有信息 | 写具体用途与适用条件 |
-| leverage | 用、借助 | use / build on / apply |
-| delve (into) | 研究、分析 | examine / study / analyze |
-| robust | 在什么扰动下还稳 | “在噪声/换一批数据/缺样本时仍保持 X” |
-| novel | 是新的 | 写清和谁哪里不同，把“新”留给读者判断 |
-| state-of-the-art | 比谁好、好多少 | “在 X 基准上比 Y 高 N”（注明条件） |
-| significantly | 统计显著，还是“很多”？ | 给统计量或效应量；不显著就不说 |
-| underscore / highlight | 强调 | show / confirm；或用具体事实说明 |
+| empower / lever / closed loop / underlying logic / paradigm | who exactly did what and changed what | “We added Y to X, moving Z from A to B” |
+| brand-new / first of its kind / fills a gap | the difference from prior work | State the difference directly: “Compared with A, we did C on B” |
+| significantly improved / works well / achieved good results | direction and magnitude | “N percentage points above baseline on metric X” |
+| in-depth exploration / systematic study / comprehensive analysis | no information | “We tested the relationship between A and B” |
+| it is worth noting / in summary / overall | no information | Delete; if you truly need emphasis, put that thing at the end of the sentence (Gopen & Swan, 1990) |
+| it is well known / it is easy to see | the author may not have thought it through | Give a citation or a derivation; if it is basic enough to need no proof, delete |
+| has important theoretical and practical significance | no information | State the specific use and the conditions of applicability |
+| leverage | use, draw on | use / build on / apply |
+| delve (into) | study, analyze | examine / study / analyze |
+| robust | stable under what perturbation | “still holds X under noise / a new batch of data / missing samples” |
+| novel | it is new | State clearly what differs from what; leave “new” for the reader to judge |
+| state-of-the-art | better than what, by how much | “N above Y on benchmark X” (state the conditions) |
+| significantly | statistically significant, or “a lot”? | Give the statistic or effect size; if not significant, do not say it |
+| underscore / highlight | emphasize | show / confirm; or state the concrete fact |
 
-**名词化改动词**
-- 见到“进行 / 开展 / 实现 / 具有 / 作出 / 加以 + 名词”，先把名词还原成动词：“对……进行了分析”→“分析了……”；“实现了……的提升”→“……提高了……”；“具有……的特点”→ 直接说特点 (Strunk & White, 2000; Orwell, 1946)。
-- 英文：“We performed an analysis of X” → “We analyzed X”；“the utilization of X enables a reduction in Y” → “using X reduces Y” (Pinker, 2014)。
-- 改完检查主语：如果主语是“……性”“……化”“……情况”，多半还要再改【经验】。
+**Turn nominalizations back into verbs**
+- On seeing “conduct / carry out / achieve / have / make / perform + noun,” restore the noun to a verb first: “performed an analysis of…” → “analyzed…”; “achieved an improvement in…” → “…improved…”; “has the characteristic of…” → state the characteristic directly (Strunk & White, 2000; Orwell, 1946).
+- English: “We performed an analysis of X” → “We analyzed X”; “the utilization of X enables a reduction in Y” → “using X reduces Y” (Pinker, 2014).
+- After rewriting, check the subject: if it is a “-ness,” “-tion,” or “situation” word, it probably needs another pass [Experience].
 
-**主谓靠近、旧前新后**
-- 改写四步：① 圈出主语和谓语动词；② 把中间的长定语挪到句尾或拆成第二句；③ 把上文提过的东西提到句首；④ 把最想让人记住的词放到句尾 (Gopen & Swan, 1990; Pinker, 2014)。
-- 例：“对于在强噪声下采集的、来自三家医院的患者数据，我们采用了基于图神经网络的模型进行了清洗。”→“我们用图神经网络清洗了患者数据；这些数据来自三家医院，噪声很强。”【经验】
-- 段落层面：段首句给判断，段尾放落点；下一段开头回扣上一段结尾的概念 (Gopen & Swan, 1990; Mensh & Kording, 2017)。
+**Subject next to verb, old before new**
+- Four rewriting steps: ① circle the subject and the predicate verb; ② move the long modifier between them to the end or split it into a second sentence; ③ move what was mentioned earlier to the front; ④ put the word you most want remembered at the end (Gopen & Swan, 1990; Pinker, 2014).
+- Example: “For the patient data collected under strong noise from three hospitals, we adopted a graph-neural-network-based model to clean it.” → “We cleaned the patient data with a graph neural network; the data came from three hospitals and was very noisy.” [Experience]
+- At the paragraph level: the first sentence gives the judgment, the last sentence places the landing point; the next paragraph opens by picking up the concept that ended the previous one (Gopen & Swan, 1990; Mensh & Kording, 2017).
 
-**术语与形容词**
-- 术语第一次出现：英文全称 + 缩写 + 一句“它是什么”；后文统一用缩写 (Glasman-Deal, 2010; Alley, 2018)。
-- 新符号出现时定义含义、单位、范围【经验】。
-- 删形容词副词：“非常显著地极大提升了”→ “在 X 上提升了 N”；“新颖的、开创性的方法”→ “方法”+ 具体差别 (Strunk & White, 2000)。
-- 每段留一个最重要的数字，其余进图或附表【经验】。
+**Terms and adjectives**
+- At a term's first appearance: full English name + abbreviation + one sentence on “what it is”; use the abbreviation consistently afterwards (Glasman-Deal, 2010; Alley, 2018).
+- When a new symbol appears, define its meaning, unit, and range [Experience].
+- Delete adjectives and adverbs: “very significantly and greatly improved” → “improved by N on X”; “a novel, pioneering method” → “method” + the concrete difference (Strunk & White, 2000).
+- Keep one most important number per paragraph; send the rest to a figure or an appendix table [Experience].
 
-**AI 生成腔：四种指纹与删法**
+**AI-generated prose: four fingerprints and how to cut them**
 
-| 指纹 | 长什么样 | 删法 |
+| Fingerprint | What it looks like | How to cut it |
 |---|---|---|
-| 对称排比 | “不仅……而且……”“既……又……”；两句一样长 | 只留承担信息的那半句，或拆成两句事实句 |
-| 空洞大词 | “深度赋能”“全面提升”“范式重构” | 换成 动作 + 对象 + 数字 (Orwell, 1946) |
-| 三段式 | 凡事“三点”“首先—其次—最后”；两条也凑三条 | 有几条写几条；多出来的那条删 |
-| 升华收尾 | 每段结尾“这为……提供了新的可能” | 整句删；段落以事实或判断收尾 (Gopen & Swan, 1990) |
+| Symmetrical parallelism | “not only… but also…”, “both… and…”; two clauses of equal length | Keep only the half that carries information, or split into two factual sentences |
+| Empty grand words | “deeply empower”, “comprehensively improve”, “paradigm reconstruction” | Replace with action + object + number (Orwell, 1946) |
+| Rule of three | Everything comes in “three points,” “first—second—finally”; padding two into three | Write as many as there are; delete the extra one |
+| Elevating close | “This offers new possibilities for…” at the end of every paragraph | Delete the whole sentence; end the paragraph on a fact or a judgment (Gopen & Swan, 1990) |
 
-- 用模型的底线：让它改语法、压缩冗余、查一致性可以；**不要让模型决定“贡献是什么”**，那是作者的工作；模型生成的句子读着顺，不代表有信息 (Kobak et al., 2025)。
-- 自检：把一段读给同伴听，问他“你记住了哪一句”；答“每句都挺顺，但说不出重点”，就是生成腔【经验】。
+- Bottom line on using models: let them fix grammar, compress redundancy, check consistency—fine; **do not let a model decide “what the contribution is”**, that is the author's job; a model-generated sentence that reads smoothly does not mean it carries information (Kobak et al., 2025).
+- Self-check: read a paragraph to a peer and ask “which sentence do you remember?” If the answer is “every sentence read smoothly, but I cannot say the point,” it is generated prose [Experience].
 
-**三个检查动作**
-- 读出声：卡住、换不过气、需要回读的地方标出来改【经验】。
-- 隔天再看：放一夜；第二天只做一件事——每段删一句、每句删一词 (Strunk & White, 2000; Becker, 2007)。
-- 让同伴读：找不是你这个细分方向的同领域的人，请他复述“做了什么、发现了什么、为什么重要”；复述错的地方就是没讲明白的地方【经验】。
+**Three checks**
+- Read aloud: mark anything where you stumble, run out of breath, or have to reread, and fix it [Experience].
+- Look again the next day: let it sit overnight; the next day do one thing only—cut one sentence per paragraph and one word per sentence (Strunk & White, 2000; Becker, 2007).
+- Have a peer read it: find someone in the same field but not your subfield and ask them to restate “what was done, what was found, why it matters”; wherever they restate it wrongly is where it was not made clear [Experience].
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common claim | How the field sees it | Basis |
 |---|---|---|
-| 工作时的变量名、草稿也要按发表标准写 | 工作稿求快、成稿重写；两栏分开 | (Becker, 2007; Silvia, 2018) |
-| 简洁就是越短越好 | 三种文本三套标准；论文要详略得当，摘要要讲清贡献 | (Mensh & Kording, 2017; Schimel, 2012) |
-| 大词和术语显得专业 | 黑话常是没想清；受好评的学术文本常用具体动词 | (Orwell, 1946; Sword, 2012) |
-| 名词多、句子长才像论文 | 名词化埋掉动词，读者要多绕一层 | (Pinker, 2014; Strunk & White, 2000) |
-| 被动语态一律不能写 | 看信息流，不看语态；旧信息在前、新信息在句尾 | (Gopen & Swan, 1990) |
-| 摘要含蓄一点，正文会说明白 | 摘要必须独立讲明贡献；多数人只读摘要 | (Mensh & Kording, 2017) |
-| 术语读者自己会查 | 第一次出现要解释；读者不会替你补背景 | (Glasman-Deal, 2010; Alley, 2018) |
-| 形容词多显得有气势 | 删掉形容词，句子的意思通常不变 | (Strunk & White, 2000) |
-| “综上所述”能帮读者过渡 | 它没有信息；过渡靠旧信息回指上一句 | (Gopen & Swan, 1990) |
-| AI 润色过读着顺就是好 | 顺不等于有信息；套词和排比是生成腔指纹 | (Kobak et al., 2025) |
-| 说人话就是不用术语 | 清晰不是浅薄；保留必要术语，删掉装饰词 | (Pinker, 2014; Sword, 2012) |
-| 代码里变量名越短越好 | 作用域越大越要可读；名字说“做什么” | 【经验】 |
-| 写不出好句子是天赋不够 | 写作靠日程、重写与修改 | (Silvia, 2018; Becker, 2007) |
+| Variable names and drafts made while working should also follow publication standards | Working drafts aim at speed, final drafts are rewritten; keep the two columns separate | (Becker, 2007; Silvia, 2018) |
+| Concise means the shorter the better | Three kinds of text, three standards; a paper is detailed where needed, and the abstract states the contribution clearly | (Mensh & Kording, 2017; Schimel, 2012) |
+| Grand words and jargon look professional | Jargon often signals unfinished thinking; well-received academic texts use concrete verbs | (Orwell, 1946; Sword, 2012) |
+| Lots of nouns and long sentences are what a paper looks like | Nominalization buries the verb and makes the reader take one more detour | (Pinker, 2014; Strunk & White, 2000) |
+| Passive voice must never be used | Look at information flow, not voice; old information first, new information at the end | (Gopen & Swan, 1990) |
+| Keep the abstract modest; the body will explain it | The abstract must state the contribution independently; most people read only the abstract | (Mensh & Kording, 2017) |
+| Readers will look up terms themselves | Explain at first appearance; the reader will not fill in the background for you | (Glasman-Deal, 2010; Alley, 2018) |
+| Many adjectives make the prose sound commanding | Delete the adjectives and the meaning of the sentence usually does not change | (Strunk & White, 2000) |
+| “In summary” helps the reader transition | It carries no information; transitions come from old information pointing back to the previous sentence | (Gopen & Swan, 1990) |
+| If AI-polished prose reads smoothly, it is good | Smooth does not mean informative; stock phrases and parallelism are fingerprints of generated prose | (Kobak et al., 2025) |
+| Plain language means no jargon at all | Clarity is not shallowness; keep necessary terms, delete decorative words | (Pinker, 2014; Sword, 2012) |
+| Shorter variable names are always better in code | The larger the scope, the more readable the name must be; names say “what it does” | [Experience] |
+| Not writing good sentences means not enough talent | Writing depends on schedule, rewriting, and revision | (Silvia, 2018; Becker, 2007) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **“简洁”到什么程度**：Strunk & White (2000) 的“删掉多余的词”是共识，但“禁用被动语态”“少用短句”等具体规则已被现代文体学修正；中文没有对应的统一规范，可迁移的是原则（动词优先、信息流），具体规则要在自己的领域里试【经验】。
-- **学术写作该不该有个人风格**：Sword (2012) 认为受好评的学术文本常带个人表达；另一派要求学术论文匿名、去个人化。两派各有道理：方法与结果去个人化，讨论与观点文章可以带作者立场【经验】。
-- **清晰与精确的张力**：Pinker (2014) 以清晰为最高标准；但有些术语换成白话就失去精确性。通行折中是“保留术语 + 第一次解释 + 其余用白话”【经验】。
-- **AI 辅助写作的边界**（前沿，初步）：Kobak et al. (2025) 用词频变化显示大模型辅助写作留下可检测的套话指纹；但词频不能判断单篇是否由模型写，也不能证明用模型改语法一定有害。各期刊的披露规范尚在形成【经验】。
+- **How far should “conciseness” go**: Strunk & White (2000)'s “omit needless words” is consensus, but specific rules such as “ban the passive voice” and “use short sentences” have been revised by modern stylistics; Chinese has no corresponding unified standard, and what transfers are the principles (verbs first, information flow), while specific rules have to be tried in your own field [Experience].
+- **Should academic writing have a personal style**: Sword (2012) holds that well-received academic texts often carry a personal voice; the other camp asks for academic papers to be anonymous and depersonalized. Each has a point: methods and results are depersonalized, while discussions and opinion pieces can carry the author's stance [Experience].
+- **The tension between clarity and precision**: Pinker (2014) takes clarity as the highest standard; but some terms lose precision when put into plain words. The common compromise is “keep the term + explain it at first appearance + plain words elsewhere” [Experience].
+- **The boundary of AI-assisted writing** (frontier, preliminary): Kobak et al. (2025) use word-frequency shifts to show that LLM-assisted writing leaves detectable cliché fingerprints; but word frequency cannot determine whether a single paper was written by a model, nor prove that using a model to fix grammar is always harmful. Journal disclosure norms are still forming [Experience].
 
-## 引用边界
+## Citation boundaries
 
-- Orwell (1946)：1946 年的随笔，不是学术写作规范；规则带时代色彩，宜作原则而非教条。
-- Pinker (2014)：面向大众非虚构写作；学术论文的惯例（术语、被动语态）不完全适用。
-- Strunk & White (2000)：20 世纪美国英语传统规范；部分规则（如禁用被动语态）已被现代文体学修正。
-- Gopen & Swan (1990)：基于英语修辞经验，规则是倾向性的，不是绝对语法；中文迁移的是“信息流”原则。
-- Sword (2012)：基于学术文本的抽样与体裁分析；“好”的标准带学科差异。
-- Kobak et al. (2025)：基于生物医学文献的词频分析；不能据此判断单篇论文是否由 LLM 撰写。
-- Becker (2007)：面向社会学/人文学者，个人化随笔式建议。
-- Silvia (2018)：面向心理学/社会科学写作者，部分建议偏个人经验。
-- Glasman-Deal (2010)：面向非英语母语者的教材，例子以理工科为主。
-- Alley (2018)：以工程技术写作为例，覆盖论文、报告、提案等文体。
-- Mensh & Kording (2017)：面向实验/计算科学的论文结构建议，不是格式指南。
-- Schimel (2012)：面向生态/自然科学；“故事”不等于编造叙事。
+- Orwell (1946): a 1946 essay, not an academic writing standard; its rules carry the flavor of their time and are better treated as principles than as dogma.
+- Pinker (2014): aimed at general-interest nonfiction writing; academic paper conventions (terms, passive voice) do not fully apply.
+- Strunk & White (2000): a 20th-century American English traditional norm; some rules (such as banning the passive voice) have been revised by modern stylistics.
+- Gopen & Swan (1990): based on English rhetorical experience; the rules are tendencies, not absolute grammar; what transfers to Chinese is the “information flow” principle.
+- Sword (2012): based on sampling and genre analysis of academic texts; standards of “good” vary by discipline.
+- Kobak et al. (2025): word-frequency analysis of the biomedical literature; it cannot be used to judge whether a single paper was written by an LLM.
+- Becker (2007): aimed at sociologists/humanists; personal, essayistic advice.
+- Silvia (2018): aimed at psychology/social science writers; some advice leans on personal experience.
+- Glasman-Deal (2010): a textbook for non-native English speakers, with examples mainly from STEM.
+- Alley (2018): uses engineering and technical writing as examples; covers papers, reports, proposals, and other genres.
+- Mensh & Kording (2017): paper-structure advice for experimental/computational science, not a formatting guide.
+- Schimel (2012): aimed at ecology/natural sciences; “story” does not mean fabricating narrative.

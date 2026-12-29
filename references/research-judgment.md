@@ -1,137 +1,95 @@
-# 科研判断：术语、对话、方法必要性与第一性原理——四条作者思考的核验
+# Research judgment: Terms, conversations, methodological necessity, and first principles—a verification of four author reflections
 
-回答"这个术语英文该怎么写、能不能直译""我的研究在跟谁对话、怎么判断影响力""这个方法要不要用、是不是为了用而用"
-"怎么从第一性原理挖科学问题、know how 和 know why 怎么分"这类问题。写论文、选方法、找选题、做文献定位时读。
-语言表达见 `plain-language.md`，读文献见 `literature-reading.md`，设计与实验见 `research-design.md`。
+Answers questions such as “How should I write this term in English, and can it be translated literally?”, “Who is my research in conversation with, and how do I judge its impact?”, “Should I use this method, or am I using it for its own sake?”, and “How do I dig a scientific question out from first principles, and how do know-how and know-why differ?”. Read it when writing a paper, choosing a method, picking a topic, or positioning work in the literature. For language and expression see `plain-language.md`; for reading the literature see `literature-reading.md`; for design and experiments see `research-design.md`.
 
-## 四条思考的核验
+## Verification of four reflections
 
-| 你的思考（简述） | 核验结论 | 支持证据 | 需要修正或限定的地方 |
+| Your reflection (brief) | Verdict | Supporting evidence | Where it needs correction or qualification |
 |---|---|---|---|
-| 不要拼凑术语；看 native speaker 怎么描述；注意中英翻译差异，直译可能混淆 | **基本成立，但要改写为"看目标学术社群怎么用"** | 概念会被拉伸 (Sartori, 1970)；翻译存在词层/语法层/语用层的非对等 (Baker, 2018)；学科惯用词块不同 (Hyland, 2008) | "native speaker"不是单一权威；真正要核对的是**目标期刊/会议中成熟作者**的用法（母语与非母语学者都是社群成员）；写作时给原词与操作定义 |
-| 不同圈子术语不一致；科研是对话的过程；要和谁对话、影响力怎样 | **成立；"影响力"要拆开看，不能只看引用** | 话语社群与 CARS 模型 (Swales, 1990)；论文是活动系统中的对话 (Bazerman, 1988)；边界对象与范式差异 (Star & Griesemer, 1989; Kuhn, 1996)；马太效应 (Merton, 1968)；指标偏差 (Hicks et al., 2015; Wang et al., 2017) | 影响力是多维的（问题定义、方法、数据、政策、教学），且受资历、领域与时间窗影响；先画"对话地图"，再看指标 |
-| 用方法前要看必要性：是解决问题必须用，还是无聊的搭配 | **成立，但"必要性"要有判据** | 方法学匹配 (Edmondson & McManus, 2007)；理论贡献要有 what/why/when/how 的变化 (Whetten, 1989)；工具定律 (Kaplan, 1998) | 不能滑向"不用新方法"的保守：方法本身可以是贡献（新测量、新工具、新算法让新问题可答）；判据是问题、基线、机制与增量贡献 |
-| 发掘科学问题的第一性原理；know how 与 know why 很重要 | **方向成立；"第一性原理"需祛魅并操作化；know how / know why 是互补而非二选一** | 机制说明 (Machamer et al., 2000)；knowing how 与 knowing that (Ryle, 2009)；默会知识 (Polanyi, 2009; Nonaka, 1994)；知识类型 (Hulme, 2014) | "第一性原理"不是科研方法文献的标准术语；它不等于不看文献从零推导；第一性原理追问的是假设、约束与机制；know-why 要说得出机制与边界，know-how 要靠做与复现 |
+| Do not patch terms together; see how native speakers describe it; watch Chinese–English translation differences, since literal translation may confuse | **Basically holds, but rewrite it as “look at how the target academic community uses it”** | Concepts get stretched (Sartori, 1970); translation shows non-equivalence at the word, grammatical, and pragmatic levels (Baker, 2018); disciplines have different conventional bundles (Hyland, 2008) | “Native speaker” is not a single authority; what really needs checking is the usage of **established authors in the target journal/conference** (native and non-native scholars are both community members); when writing, give the original term and an operational definition |
+| Terms differ across circles; research is a process of conversation; who am I talking to, and what about impact | **Holds; but “impact” has to be unpacked and cannot be judged by citations alone** | Discourse communities and the CARS model (Swales, 1990); papers as conversation in an activity system (Bazerman, 1988); boundary objects and paradigm differences (Star & Griesemer, 1989; Kuhn, 1996); the Matthew effect (Merton, 1968); metric bias (Hicks et al., 2015; Wang et al., 2017) | Impact is multidimensional (problem definition, method, data, policy, teaching) and is shaped by seniority, field, and time window; draw a “conversation map” first, then look at metrics |
+| Before using a method, check necessity: is it required to solve the problem, or is it a pointless combination | **Holds, but “necessity” needs a criterion** | Methodological fit (Edmondson & McManus, 2007); a theoretical contribution must change what/why/when/how (Whetten, 1989); the law of the instrument (Kaplan, 1998) | Do not slide into the conservatism of “never use new methods”: the method itself can be a contribution (new measurement, new tool, new algorithm makes new questions answerable); the criterion is the question, the baseline, the mechanism, and the incremental contribution |
+| The first principles for digging out scientific questions; know-how and know-why matter | **Direction holds; “first principles” needs demystifying and operationalizing; know-how and know-why are complementary, not either/or** | Mechanistic explanation (Machamer et al., 2000); knowing how and knowing that (Ryle, 2009); tacit knowledge (Polanyi, 2009; Nonaka, 1994); types of knowledge (Hulme, 2014) | “First principles” is not a standard term in the research-methods literature; it does not mean deriving from zero without reading the literature; first-principles questioning asks about assumptions, constraints, and mechanisms; know-why means stating the mechanism and its boundary, know-how comes from doing and reproducing |
 
-## 核心观点
+## Core claims
 
-1. **术语是社群的约定，不是词对词的映射：看目标学术社群中成熟作者在目标体裁里怎么用，而不是按中文直译或拼凑。**
-   概念从一种语境被搬到另一种语境时，外延会被拉大、内涵会被掏空 (Sartori, 1970)；翻译在词层、语法层、
-   语用层都存在非对等，直译可能制造误导或"假朋友" (Baker, 2018)；不同学科有各自的惯用词块与功能分布
-   (Hyland, 2008)，学术写作的"地道"首先是学科社群惯例 (Swales, 1990)。**修正**："native speaker"不是单一
-   权威（有美/英/欧陆、不同学科、英语作为通用语的用法）；更可靠的检验是：目标期刊/会议近 5 年的论文里，
-   成熟作者怎么用这个词、常用搭配是什么、他们给它什么定义。证据强度：概念研究与语料研究；不保证某个词只有
-   一种写法。做法：查 2–3 个目标社群的用法，记录定义句；首次出现给英文原词 + 一句操作定义。
+1. **A term is a community convention, not a word-for-word mapping: look at how established authors in the target academic community use it in the target genre, rather than translating literally from Chinese or patching words together.**
+   When a concept is moved from one context to another, its extension gets stretched and its intension hollowed out (Sartori, 1970); translation shows non-equivalence at the word, grammatical, and pragmatic levels, and literal translation can create misleading terms or “false friends” (Baker, 2018); disciplines each have their own conventional bundles and functional distributions (Hyland, 2008), and what counts as “idiomatic” academic writing is first of all disciplinary community convention (Swales, 1990). **Correction**: “native speaker” is not a single authority (American/British/Continental, different disciplines, English as a lingua franca); the more reliable test is: in papers from the target journal/conference over the last 5 years, how do established authors use the term, what collocations are common, what definition do they give it. Evidence strength: conceptual research and corpus research; no guarantee that a term has only one spelling. Practice: check usage in 2–3 target communities, copy down definition sentences; at first appearance give the original English term + a one-sentence operational definition.
 
-2. **不同圈子的术语不必一致；科研是对话——先找到"和谁对话、回应谁、改变了哪条对话"，再谈影响力。**
-   学术论文不是对世界事实的清单，而是围绕研究问题在话语社群中占据一个位置：Swales (1990) 的 CARS 模型把
-   引言拆成"建立领域—指出缺口—占据缺口"；Bazerman (1988) 说明实验论文这一体裁如何在读者、机构与期刊惯例
-   中演化；Kuhn (1996) 指出不同范式共同体连"什么问题算问题、什么词指什么"都会不同；Star & Griesemer (1989)
-   的边界对象说明不同社群可以共用一个对象，却各自保留不同解释。**影响力也是对话的一部分**：马太效应让
-   声望带来不成比例的可见度 (Merton, 1968)；引用数、影响因子等指标受领域与时间窗影响，短期指标还会低估
-   新颖工作 (Hicks et al., 2015; Wang et al., 2017)。做法：写"对话地图"（见下）；评价一篇工作问"它在哪个
-   争论里、改变了谁的做法或判断"，引用数字只作辅助。
+2. **Terms need not agree across circles; research is a conversation—first find “who you are talking to, whom you are answering, which conversation you changed,” then talk about impact.**
+   An academic paper is not a list of facts about the world but a position occupied in a discourse community around a research question: Swales (1990)'s CARS model splits the introduction into “establishing a territory—establishing a niche—occupying the niche”; Bazerman (1988) shows how the genre of the experimental paper evolved among readers, institutions, and journal conventions; Kuhn (1996) points out that different paradigm communities differ even on “what counts as a question” and “what a word refers to”; Star & Griesemer (1989)'s boundary objects show that different communities can share one object while each keeps a different interpretation. **Impact is also part of the conversation**: the Matthew effect lets reputation bring disproportionate visibility (Merton, 1968); citation counts, impact factors, and other metrics are affected by field and time window, and short-term metrics also underestimate novel work (Hicks et al., 2015; Wang et al., 2017). Practice: write a “conversation map” (see below); when evaluating a piece of work ask “which debate is it in, whose practice or judgment did it change,” and treat citation numbers as auxiliary only.
 
-3. **用方法之前先问必要性：方法由问题决定，不是问题由方法决定；但方法本身也可以是贡献。**
-   Edmondson & McManus (2007) 的"方法学匹配"要求研究问题、已有研究、研究设计与理论贡献四者内在一致；
-   Whetten (1989) 说理论贡献看"变化"——相对已有理论，新在哪些因素（what）、为什么（why）、在什么条件下
-   （when/where）、如何起作用（how）；Kaplan (1998) 的"工具定律"警告：手里只有锤子的人会觉得一切都需要敲打。
-   所以看到"新方法 + 新数据集 + 新模块"要先问：**去掉这些，问题还成立吗？简单基线能不能回答？** 但不要走到
-   另一极端：新的测量、仪器、算法可以打开新问题，方法贡献本身成立——前提是能说清它让哪些原来答不了的问题
-   变得可答。证据强度：概念框架与实践共识；不同领域规范不同（机器学习会议偏好方法新颖，社会科学更看重问题
-   与因果识别）。做法：方法必要性五问（见下）。
+3. **Ask about necessity before using a method: the problem decides the method, not the method the problem; but the method itself can also be a contribution.**
+   Edmondson & McManus (2007)'s “methodological fit” requires the research question, prior research, research design, and theoretical contribution to be internally consistent; Whetten (1989) says theoretical contribution is judged by “change”—relative to existing theory, which factors are new (what), why they matter (why), under what conditions (when/where), and how they work (how); Kaplan (1998)'s “law of the instrument” warns that a person who has only a hammer feels everything needs pounding. So when you see “new method + new dataset + new module,” ask first: **without these, does the question still stand? Can a simple baseline answer it?** But do not go to the other extreme: new measurements, instruments, and algorithms can open up new questions, and a methodological contribution stands on its own—provided you can say which previously unanswerable questions it makes answerable. Evidence strength: conceptual frameworks and practitioner consensus; norms differ by field (machine learning conferences favor methodological novelty, social science cares more about questions and causal identification). Practice: the five questions on methodological necessity (see below).
 
-4. **"第一性原理"不是从零推导，而是回到不可再拆的假设、约束与机制；它和前人文献是互补的。**
-   在科研方法文献里，"第一性原理"不是标准术语（物理学里 first-principles / ab initio 指从基本方程出发的
-   计算）；其可操作内核是**机制说明**：找出由哪些实体与活动产生了要解释的现象 (Machamer et al., 2000)，
-   再追问"什么必须为真才能让它发生？哪些假设可以被检验？" 这需要知道领域已有的提问方式，而不是无视文献
-   (Kuhn, 1996)；提问与工具的选择本身就是方法的一部分 (Kaplan, 1998)。证据强度：哲学与概念性论证；缺少
-   "第一性原理训练提升科研产出"的直接实证。做法：把问题写成"现象 → 机制 → 必要条件 → 可证伪预测"，
-   列出 3 条你认为不可违背的假设，逐条问"真的吗？有没有反例？"
+4. **“First principles” is not derivation from zero but a return to assumptions, constraints, and mechanisms that cannot be broken down further; it is complementary to prior literature.**
+   In the research-methods literature, “first principles” is not a standard term (in physics, first-principles / ab initio means computation from fundamental equations); its operational core is **mechanistic explanation**: identify which entities and activities produce the phenomenon to be explained (Machamer et al., 2000), then ask “what must be true for this to happen? Which assumptions can be tested?” This requires knowing how the field already poses questions, not ignoring the literature (Kuhn, 1996); the choice of questions and tools is itself part of the method (Kaplan, 1998). Evidence strength: philosophical and conceptual argument; direct empirical evidence that “first-principles training improves research output” is lacking. Practice: write the problem as “phenomenon → mechanism → necessary conditions → falsifiable prediction,” list 3 assumptions you regard as inviolable, and ask of each “is it really true? Is there a counterexample?”
 
-5. **know how（知道怎么做）和 know why（知道为什么）都要：前者靠做与复现，后者靠机制与边界；能用语言说清的
-   只是其中一部分。** Ryle (2009) 区分 knowing how 与 knowing that：做事的能力不能还原为一组命题事实；
-   Polanyi (2009) 说我们知道的比能说出来的多（默会知识）；Nonaka (1994) 说明隐性知识需要在实践中通过互动
-   转化；Hulme (2014) 把知识分成 know-who / what / why / how / when，指出从"知道"到"做到"需要多种知识配合；
-   Machamer et al. (2000) 则说明"知道为什么"的核心是能给出机制而不是只报相关。**用法**：写论文与评审时，
-   把 know-why 说清楚（机制、假设、边界）；做研究时，know-how 靠动手、复现、师傅带与刻意练习，不能只靠
-   读论文。**边界**：不要把"说不清"当成默会知识的挡箭牌——能把关键 know-how 写进流程、检查表、代码与
-   复现材料，就尽量显性化。
+5. **You need both know-how (knowing how to do it) and know-why (knowing why it works): the former comes from doing and reproducing, the latter from mechanism and boundary; only part of either can be put into words.** Ryle (2009) distinguishes knowing how from knowing that: the ability to do something cannot be reduced to a set of propositional facts; Polanyi (2009) says we know more than we can tell (tacit knowledge); Nonaka (1994) says tacit knowledge has to be converted through interaction in practice; Hulme (2014) splits knowledge into know-who / what / why / how / when and points out that going from “knowing” to “doing” requires several kinds of knowledge working together; Machamer et al. (2000) show that the core of “knowing why” is being able to give a mechanism rather than report a correlation. **Usage**: when writing papers and reviewing, state know-why clearly (mechanism, assumptions, boundary); when doing research, know-how comes from hands-on work, reproducing a paper, apprenticeship, and deliberate practice—not from reading papers alone. **Boundary**: do not use “I cannot explain it” as a shield for tacit knowledge—as far as key know-how can be written into procedures, checklists, code, and reproduction materials, make it explicit.
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-**用户问某个术语怎么用 / 能不能直译**
-- 先在目标期刊/会议近 5 年论文中检索该词（含英文与常见搭配），抄下 2–3 句定义句与用法【经验】。
-- 给"原词 + 一句操作定义"；说明它和相邻概念的区别；不要用中文直译造新词 (Baker, 2018)。
-- 不同圈子含义不同就分开写：每个社群给一句自己的用法，别强行统一 (Kuhn, 1996; Star & Griesemer, 1989)。
-- 概念外延不要无限拉大：说清适用范围与层级 (Sartori, 1970)；不要用术语数量代替论证 (Sword, 2012)。
+**When the user asks how to use a term / whether it can be translated literally**
+- Search for the term (both its English form and common collocations) in papers from the target journal/conference over the last 5 years, and copy down 2–3 definition sentences and usages [Experience].
+- Give “original term + one-sentence operational definition”; explain how it differs from adjacent concepts; do not coin new words by literal translation from Chinese (Baker, 2018).
+- If different circles mean different things, write them separately: give each community its own one-sentence usage, do not force them into one (Kuhn, 1996; Star & Griesemer, 1989).
+- Do not stretch a concept's extension without limit: state the scope and level of application (Sartori, 1970); do not substitute the number of terms for argument (Sword, 2012).
 
-**用户问"我的研究有什么意义 / 在和谁对话 / 影响力怎样"**
-- 画对话地图：3–5 篇直接前作（你在回应谁）、2–3 个相邻领域（谁能用你的结果）、1–2 个反对或竞争解释；
-  最后一栏写"我的贡献改变了哪条对话的哪一句" (Swales, 1990; Bazerman, 1988)。
-- 影响类别别混：问题定义、理论、方法、数据、工具、政策、教学；每一类单独举证据【经验】。
-- 不用单一指标代替判断：引用数与影响因子受资历、领域与时间窗影响 (Merton, 1968; Hicks et al., 2015;
-  Wang et al., 2017)；让同行说出"这篇改变了你什么"比多一个数字更有信息量【经验】。
+**When the user asks “what is the significance of my research / who am I in conversation with / what is my impact”**
+- Draw a conversation map: 3–5 direct predecessors (whom you are answering), 2–3 adjacent fields (who could use your results), 1–2 opposing or competing explanations; the last column says “which sentence of which conversation my contribution changed” (Swales, 1990; Bazerman, 1988).
+- Do not mix impact categories: problem definition, theory, method, data, tools, policy, teaching; give evidence for each separately [Experience].
+- Do not substitute a single metric for judgment: citation counts and impact factors are shaped by seniority, field, and time window (Merton, 1968; Hicks et al., 2015; Wang et al., 2017); having a peer say “this changed what I do” is more informative than one more number [Experience].
 
-**用户问"要不要用这个方法 / 是不是为了用而用"**
-- 方法必要性五问：① 问题是什么（不用这个方法能否回答）？② 最强简单基线是什么，新方法多了什么？
-  ③ 机制上为什么它该有效（不是换名字）？④ 相对已有工作，多回答了什么（what/why/when/how）？
-  ⑤ 若方法本身是贡献，它让哪些原来答不了的问题可答？(Edmondson & McManus, 2007; Whetten, 1989)
-- "无聊搭配"的信号：问题不变，只换模型名/加模块/换数据集；没有机制假设；没有比最强基线多回答一个问题；
-  只跑通实验，说不清为什么有效【经验】。
-- 先跑最简版本、再做消融与基线；方法部分写清"为什么不用更简单的方法"【经验】。
+**When the user asks “should I use this method / am I using it for its own sake”**
+- Five questions on methodological necessity: ① What is the question (can it be answered without this method)? ② What is the strongest simple baseline, and what does the new method add? ③ Why should it work, mechanistically (not just a new name)? ④ Compared with prior work, what more does it answer (what/why/when/how)? ⑤ If the method itself is the contribution, which previously unanswerable questions does it make answerable? (Edmondson & McManus, 2007; Whetten, 1989)
+- Signals of a “pointless combination”: the question does not change, only the model name / an added module / a swapped dataset; no mechanistic hypothesis; answers no additional question beyond the strongest baseline; only the experiment runs, with no explanation of why it works [Experience].
+- Run the simplest version first, then ablations and baselines; in the methods section, state “why not a simpler method” [Experience].
 
-**用户问"怎么挖第一性原理 / know how 与 know why 怎么练"**
-- 三层追问：现象（观察到什么）→ 机制（哪些实体、活动产生它）→ 必要条件（什么必须为真）(Machamer et al., 2000)。
-- 列 3 条"不可违背"的假设，逐条找反例或边界条件；把可证伪的预测写出来（见 `research-design.md`）。
-- know-why：写"机制一句话 + 证据 + 失效条件"；know-how：跟做、复现一篇最接近的论文、记实验日志与检查表，
-  把默会经验显性化 (Ryle, 2009; Polanyi, 2009; Nonaka, 1994; Hulme, 2014)。
+**When the user asks “how do I dig down to first principles / how do I train know-how and know-why”**
+- Three-level questioning: phenomenon (what is observed) → mechanism (which entities and activities produce it) → necessary conditions (what must be true) (Machamer et al., 2000).
+- List 3 “inviolable” assumptions, and look for a counterexample or boundary condition for each; write out the falsifiable predictions (see `research-design.md`).
+- know-why: write “the mechanism in one sentence + evidence + failure conditions”; know-how: follow along, reproduce a closest paper, keep an experiment log and checklists, and make tacit experience explicit (Ryle, 2009; Polanyi, 2009; Nonaka, 1994; Hulme, 2014).
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common claim | How the field sees it | Basis |
 |---|---|---|
-| 中文直译成英文就是术语，意思差不多 | 词层、语法层、语用层都可能有非对等；直译易生假朋友 | (Baker, 2018; Sartori, 1970) |
-| 用 native speaker 的说法就是唯一正确答案 | 要看目标学术社群与体裁惯例；母语者也有多个社群 | (Hyland, 2008; Swales, 1990) |
-| 术语新旧/中英不一致没关系，读者能猜到 | 不同圈子常不共享同一含义；首次出现要给原词与定义 | (Star & Griesemer, 1989; Kuhn, 1996) |
-| 论文写的是事实，和"跟谁对话"无关 | 论文是在社群与活动系统中定位、回应与争取认同 | (Swales, 1990; Bazerman, 1988) |
-| 引用多/影响因子高就是影响力大 | 指标受马太效应、领域与时间窗影响，会低估新颖工作 | (Merton, 1968; Hicks et al., 2015; Wang et al., 2017) |
-| 方法越新、组合越多，贡献越大 | 方法要匹配问题；无聊搭配换名词不回答新问题 | (Edmondson & McManus, 2007; Whetten, 1989) |
-| 简单方法能做就没创新，必须上最复杂的 | 方法本身可以是贡献，但要看它是否让新问题可答 | (Edmondson & McManus, 2007) |
-| 第一性原理 = 不看文献、从零推导 | 科学是共同体范式内的积累；第一性原理是追问假设与机制 | (Kuhn, 1996; Machamer et al., 2000) |
-| 知道怎么做就够了，为什么以后再补 | know-how 与 know-why 互补；缺 why 难迁移与改进 | (Ryle, 2009; Machamer et al., 2000; Hulme, 2014) |
-| 说不清就是默会知识，不用写 | 默会知识确实存在，但关键做法应尽量显性化、可复现 | (Polanyi, 2009; Nonaka, 1994) |
+| A literal Chinese-to-English translation is a term, and the meaning is about the same | Non-equivalence can occur at the word, grammatical, and pragmatic levels; literal translation easily produces false friends | (Baker, 2018; Sartori, 1970) |
+| Whatever a native speaker says is the one right answer | Look at the target academic community and genre conventions; native speakers also belong to several communities | (Hyland, 2008; Swales, 1990) |
+| It does not matter if terms are old or new, or differ between Chinese and English; readers can guess | Different circles often do not share the same meaning; at first appearance give the original term and a definition | (Star & Griesemer, 1989; Kuhn, 1996) |
+| A paper reports facts and has nothing to do with “who you are talking to” | A paper positions itself, responds, and seeks assent within a community and an activity system | (Swales, 1990; Bazerman, 1988) |
+| Many citations / a high impact factor means great impact | Metrics are affected by the Matthew effect, field, and time window, and underestimate novel work | (Merton, 1968; Hicks et al., 2015; Wang et al., 2017) |
+| The newer the method and the more combinations, the bigger the contribution | The method must fit the question; a pointless combination swaps nouns without answering a new question | (Edmondson & McManus, 2007; Whetten, 1989) |
+| If a simple method can do it, there is no innovation; you must use the most complex one | The method itself can be a contribution, but only if it makes new questions answerable | (Edmondson & McManus, 2007) |
+| First principles = ignore the literature and derive from zero | Science accumulates within community paradigms; first principles means questioning assumptions and mechanisms | (Kuhn, 1996; Machamer et al., 2000) |
+| Knowing how to do it is enough; the why can come later | know-how and know-why are complementary; without why it is hard to transfer or improve | (Ryle, 2009; Machamer et al., 2000; Hulme, 2014) |
+| If I cannot explain it, it is tacit knowledge and need not be written down | Tacit knowledge does exist, but key practices should be made as explicit and reproducible as possible | (Polanyi, 2009; Nonaka, 1994) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **"母语者标准"有争论**：英语作为通用语（English as a lingua franca）的研究指出，国际期刊作者多数并非
-  英语母语者；"像母语者一样"不如"像目标社群一样"可操作【开放问题；文献表未收 ELF 专属文献】。
-- **影响力怎么评**：引用指标、Altmetrics、同行评议与案例叙述各有偏差；莱顿宣言主张专家判断与多指标组合，
-  但对具体评估场景仍有争议 (Hicks et al., 2015)。
-- **方法新颖 vs 问题重要**：机器学习等领域会议偏重方法新颖性，社会科学更重视问题与识别；跨领域评审常有
-  标准冲突【经验，领域规范差异】。
-- **"第一性原理"的边界**：作为工程师/创业语境的口号与科学哲学的机制说明并不完全同义；把它当"从零推导"
-  会滑向重复造轮子 (Kuhn, 1996)。机制解释本身在哲学上也有不同流派 (Machamer et al., 2000)。
-- **默会知识能否显性化**：Polanyi (2009) 强调其难以言传；Nonaka (1994) 认为组织可通过社会化与外化部分
-  转化；对"外化到什么程度"没有定论。
+- **The “native speaker standard” is contested**: research on English as a lingua franca points out that most authors in international journals are not native English speakers; “like the target community” is more workable than “like a native speaker” [Open question; the reference list contains no dedicated ELF literature].
+- **How to evaluate impact**: citation metrics, altmetrics, peer review, and case narratives each have their biases; the Leiden Manifesto argues for expert judgment combined with multiple indicators, but how to apply it in specific evaluation settings is still contested (Hicks et al., 2015).
+- **Methodological novelty vs. important questions**: conferences in fields such as machine learning favor methodological novelty, while social science cares more about questions and identification; cross-disciplinary review often runs into conflicting standards [Experience; differences in field norms].
+- **The boundary of “first principles”**: as a slogan in engineering/startup contexts it is not fully synonymous with mechanistic explanation in the philosophy of science; treating it as “derivation from zero” slides into reinventing the wheel (Kuhn, 1996). Mechanistic explanation itself has different schools in philosophy (Machamer et al., 2000).
+- **Can tacit knowledge be made explicit**: Polanyi (2009) stresses that it is hard to put into words; Nonaka (1994) holds that organizations can partially convert it through socialization and externalization; there is no settled answer on “how far externalization can go.”
 
-## 引用边界
+## Citation boundaries
 
-- Sartori (1970)：比较政治学的概念方法论，不是翻译研究；"概念拉伸"针对概念外延，不直接给术语译法。
-- Baker (2018)：翻译教材（第 3 版），面向翻译实践；不提供某个学术术语的标准译名。
-- Hyland (2008)：语料统计描述学科词块差异；不是写作规范，"不用某词块就错"不成立。
-- Swales (1990)：体裁分析专著；CARS 模型后来有修订与批评；未核全文。
-- Bazerman (1988)：科学史/修辞学专著，案例以物理学为主；非量化研究。
-- Star & Griesemer (1989)：自然历史博物馆个案；"边界对象"后来用法宽泛，不能当精确操作定义。
-- Kuhn (1996)：1962 初版、1970 第二版；此条按 1996 年芝大版注册；"范式"概念有争议。
-- Merton (1968)：1968 年的社会学分析；不否定所有引用指标，只说明声望的累积优势。
-- Hicks et al. (2015)：立场性宣言；不是系统实证，也不反对量化。
-- Wang et al. (2017)：特定文献计量数据与"新颖性"操作定义；不能直接外推到所有领域。
-- Edmondson & McManus (2007)：管理学田野研究框架；未核全文。
-- Whetten (1989)：编辑评论/方法论短文；未核全文；贡献大小仍需领域判断。
-- Kaplan (1998)：1964 年初版（Chandler），此条为 1998 年 Transaction 重印版；工具定律是比喻。
-- Ryle (2009)：1949 年初版；此条为 60 周年 Routledge 版；哲学论证，非科研训练实证。
-- Polanyi (2009)：1966 年初版（Doubleday），此条为 2009 年芝大重印本；不能拿它替"说不清"辩护。
-- Nonaka (1994)：组织管理理论模型；SECI 模型存在批评，非科研训练实证。
-- Machamer et al. (2000)：科学哲学论文，例子来自生物科学；不提供实验操作手册。
-- Hulme (2014)：应用生态学社论；知识分类是作者综合，不是标准定义。
+- Sartori (1970): conceptual methodology in comparative politics, not translation studies; “conceptual stretching” concerns a concept's extension and does not directly give term translations.
+- Baker (2018): a translation textbook (3rd edition), aimed at translation practice; it does not provide standard translations for any academic term.
+- Hyland (2008): corpus statistics describing disciplinary differences in lexical bundles; not a writing standard, so “using a certain bundle is wrong” does not follow.
+- Swales (1990): a monograph on genre analysis; the CARS model has since been revised and criticized; full text not checked.
+- Bazerman (1988): a monograph in history of science/rhetoric, with cases mainly from physics; not a quantitative study.
+- Star & Griesemer (1989): a case study of a natural history museum; “boundary object” has since been used loosely and cannot serve as a precise operational definition.
+- Kuhn (1996): first edition 1962, second edition 1970; this entry is registered to the 1996 Chicago edition; the concept of “paradigm” is contested.
+- Merton (1968): a 1968 sociological analysis; it does not deny all citation metrics, only points to the cumulative advantage of reputation.
+- Hicks et al. (2015): a position statement; not systematic empirical work, and not opposed to quantification.
+- Wang et al. (2017): specific bibliometric data and an operational definition of “novelty”; cannot be extrapolated directly to all fields.
+- Edmondson & McManus (2007): a framework for field research in management; full text not checked.
+- Whetten (1989): an editorial/methodological essay; full text not checked; the size of a contribution still needs field judgment.
+- Kaplan (1998): first edition 1964 (Chandler), this entry is the 1998 Transaction reprint; the law of the instrument is a metaphor.
+- Ryle (2009): first edition 1949; this entry is the 60th-anniversary Routledge edition; philosophical argument, not empirical evidence on research training.
+- Polanyi (2009): first edition 1966 (Doubleday), this entry is the 2009 University of Chicago reprint; it cannot be used to defend “I cannot explain it.”
+- Nonaka (1994): an organizational management theoretical model; the SECI model has been criticized; not empirical evidence on research training.
+- Machamer et al. (2000): a philosophy of science paper, with examples from the biological sciences; it does not provide an experimental protocol.
+- Hulme (2014): an applied ecology editorial; the typology of knowledge is the author's synthesis, not a standard definition.

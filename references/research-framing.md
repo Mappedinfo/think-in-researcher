@@ -1,153 +1,112 @@
-# 研究问题的表述：把「我在做 X」收敛成一个可回答、可评价的研究问题
+# Research framing: Turning “I am working on X” into an answerable, evaluable research question
 
-回答"我的研究问题该怎么写""开题 / 研究计划怎么搭""引言为什么总被说没逻辑""想法还不清楚怎么办"这类问题。
-用户要写开题、proposal、引言、摘要，或卡在"不知道要研究什么"时读。选题与品味在 `choosing-problems.md`，
-引言之后的章节写法在 `paper-writing.md`，问题定了之后怎么设计研究在 `research-design.md`。
+Answers questions such as “How should I write my research question?”, “How do I structure a thesis proposal / research plan?”, “Why is my introduction always called illogical?”, and “What do I do when my idea is still vague?”.
+Read it when writing a thesis proposal, a proposal, an introduction, or an abstract, or when stuck at “I don't know what to study.” Topic choice and taste are in `choosing-problems.md`; writing the sections after the introduction is in `paper-writing.md`; designing the study once the question is set is in `research-design.md`.
 
-## 核心观点
+## Core claims
 
-1. **研究从问题开始，不从系统、方法或数据开始。** Booth et al. (2016) 把研究的第一步写成"找到一个问题
-   （problem），再把它表述为可回答的研究问题（research question）"；Whitesides (2004) 让写作者先回答四个
-   问题：问题是什么、为什么重要、解决方案是什么、证据是什么。它推翻的常识是"我在做一个平台 / 系统 /
-   模型，做完了自然有研究"——系统是手段，问题是入口。遇到"我在做 X，帮我写引言"，先追问：X 回答了哪个
-   问题、凭什么判定答上了。证据强度：实践者经验（经典写作指南的共识，不是实证结论）。
+1. **Research starts from a question, not from a system, method, or dataset.** Booth et al. (2016) write the first step as “find a problem, then formulate it as an answerable research question”; Whitesides (2004) asks writers to answer four questions first: What is the problem? Why is it important? What is the solution? What is the evidence? The common belief it overturns is “I am building a platform/system/model, and research will follow once it is done”—the system is a means, the question is the entry point. When someone says “I am working on X, help me write the introduction,” ask first: which question does X answer, and on what grounds would you judge that it has been answered? Evidence strength: practitioner experience (consensus of classic writing guides, not an empirical finding).
 
-2. **一个研究问题要过得去「那又怎样」这一关。** Booth et al. (2016) 的检验很朴素：回答了这个问题，改变了
-   谁的什么判断。过不去的问题往往只是"我想知道"或"这个还没人做过"——稀缺性不等于价值。把"没人做过"
-   当理由，评审下一个问题就是"为什么值得做"。
+2. **A research question has to pass the “so what” test.** Booth et al. (2016)'s test is simple: if this question is answered, whose judgment about what changes? Questions that fail are often just “I want to know” or “nobody has done this yet”—scarcity is not value. If you offer “nobody has done it” as the reason, the reviewer's next question is “why is it worth doing.”
 
-3. **好问题能用一句话主张说出来；说不出来就是还没想清。** Mensh & Kording (2017) 说，若不能用一句话说清
-   论文的贡献，说明研究还没想清楚；Whitesides (2004) 的四问，以及"问题—洞见—结果"三句话
-   (Peyton Jones, 2016)，是同一件事的三种问法。Schimel (2012) 把它叫"故事线"：先定问题—结果—意义这条
-   主线，再写句子。
-   **一句话主张的句式：在【场景】下，【做法】比【基线】在【指标】上【更好 / 更稳 / 更省】，因为【机制】。**
+3. **A good question can be stated as a one-sentence claim; if you cannot state it, you have not thought it through.** Mensh & Kording (2017) say that if you cannot state the paper's contribution in one sentence, the research is not thought through; Whitesides (2004)'s four questions and the three sentences “problem–insight–result” (Peyton Jones, 2016) are three ways of asking the same thing. Schimel (2012) calls it the “storyline”: fix the problem–result–significance throughline first, then write sentences.
+   **Template for the one-sentence claim: In [setting], [approach] is [better / more stable / cheaper] than [baseline] on [metric], because [mechanism].**
 
-4. **研究问题必须能被证伪，并且说得出边界。** 不能用任何结果反驳的问题（"如何提升用户满意度"）不是研究
-   问题。可检验的问题至少写明三样：对象与条件、比较对象（基线 / 对照）、判定标准（指标或观察）。
-   Booth et al. (2016) 的论证模型"主张—理由—证据—限定"里，"限定"是问题的一部分，不是讨论时才补的
-   补丁。这是研究设计的基本要求，机制与操作见 `research-design.md`。
+4. **A research question must be falsifiable and able to state its boundaries.** A question that no result could refute (“How can we improve user satisfaction?”) is not a research question. A testable question states at least three things: the object and conditions, the comparison (baseline/control), and the criterion (metric or observation).
+   In Booth et al. (2016)'s argument model “claim–reason–evidence–qualification,” the qualification is part of the question, not a patch added at discussion time. This is a basic requirement of research design; for the mechanism and practice, see `research-design.md`.
 
-5. **引言是收窄的漏斗，不是文献综述。** Glasman-Deal (2010) 指出论文每一节有固定的修辞功能：引言建立
-   "缺失"与"目标"，方法说明可信度，结果只报告发现，讨论解释意义与局限。引言最常见的失败是铺陈了
-   领域全貌，却没写出那个"缺失"（gap）和"所以我们做这个"；先写引言和结论、再写方法，贡献反而是倒推
-   出来的 (Peyton Jones, 2016)。四步：领域与共识（一两段）→ 已知里缺的那一块 → 我们做什么、贡献是
-   什么 → 为什么重要。
+5. **The introduction is a narrowing funnel, not a literature review.** Glasman-Deal (2010) points out that each section has a fixed rhetorical function: the introduction establishes the “gap” and the “goal,” the methods establish credibility, the results report findings only, the discussion explains significance and limitations. The most common failure of an introduction is laying out the whole field without stating that gap and “so this is what we do”; writing the introduction and conclusion first, then the methods, makes the contribution fall out backwards (Peyton Jones, 2016). Four steps: field and consensus (one or two paragraphs) → the missing piece in what is known → what we do and what the contribution is → why it matters.
 
-6. **proposal 的评审看「想法—路径—产出」是否闭合。** Botham et al. (2017) 的规则是先讲清领域缺口和
-   "为什么现在必须做"，再让目标、假设、实验路径、风险应对与评价标准互相对齐。评审不会替你补逻辑：
-   目标要能追到路径，路径要能追到评价，评价要能追到缺口。常见病是目标写三条互不相干、方法写一堆
-   技术，最后没有一条说清"做出什么算成功"。
+6. **A proposal is evaluated on whether idea–path–output closes.** Botham et al. (2017)'s rule is to state the field's gap and “why it must be done now” first, then align goals, hypotheses, experimental path, risk mitigation, and evaluation criteria with one another. Reviewers will not fill in the logic for you: goals must trace to a path, the path to evaluation, and evaluation to the gap. The common disease is three unrelated goals, a pile of techniques in the methods, and not one sentence saying what would count as success.
 
-7. **从兴趣到问题的收敛在纸上做，一步一稿。** Booth et al. (2016) 的做法是把模糊的兴趣收敛成可检验的
-   研究设计；Nielsen (2004) 建议把同一个问题改写成多种表述来找突破口。它推翻的常识是"想清楚了再
-   动笔"——写清楚和想清楚是同一件事，纸面上的失败比实验台上的失败便宜。
+7. **Narrowing from an interest to a question happens on paper, one draft per step.** Booth et al. (2016)'s practice is to narrow a vague interest into a testable research design; Nielsen (2004) suggests rewriting the same question in several formulations to find a way in. The common belief it overturns is “think it through before you write”—writing it clearly and thinking it through are the same act, and failure on paper is cheaper than failure at the bench.
 
-8. **研究问题的措辞会决定后面的设计。** "能不能做 X"逼你设可行性判据；"X 为什么有效"逼你找机制和对照；
-   "X 在什么条件下失效"逼你做边界实验。【经验】选哪种问法，取决于你手里有什么资源、领域现在缺的
-   是可行性证据还是机制证据。措辞一定，变量、对照、指标都跟着定——这就是为什么值得为措辞改三遍。
+8. **The wording of the research question decides the design that follows.** “Can we do X” forces you to set feasibility criteria; “why does X work” forces you to find a mechanism and controls; “under what conditions does X fail” forces you to run boundary experiments. [Experience] Which question form to choose depends on the resources you hold and on whether the field currently lacks feasibility evidence or mechanism evidence. Once the wording is fixed, variables, controls, and metrics are fixed with it—which is why the wording is worth revising three times.
 
-9. **问题不清楚时，允许先把问题改写小一号。** Schwartz (2008) 说真正研究时的"愚蠢感"来自"知道自己
-   不知道什么"，是从解题转向发现问题的正常标志；Steinhardt (2018) 建议把任务拆成 20 分钟到 2 小时的
-   小块，按"单位时间内最快降低不确定性"排序。【经验】手上有几个候选问题、报不出哪个能做时，就按这条
-   选一个先探。
+9. **When the question is unclear, it is fine to scale it down first.** Schwartz (2008) says that the “feeling stupid” of real research comes from knowing what you do not know, and is a normal sign of moving from solving problems to finding them; Steinhardt (2018) suggests splitting tasks into 20-minute to 2-hour blocks, sorted by “fastest reduction in uncertainty per unit time.” [Experience] When you hold several candidate questions and cannot tell which is doable, pick one by this rule and probe it first.
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-### 30 秒五格：先填空，再往下写
+### The 30-second five-slot pitch: fill the slots first, then write
 
-| 格 | 问自己 |
+| Slot | Ask yourself |
 |---|---|
-| 背景 | 在什么场景、什么真实问题里？别人做到哪？缺口是什么？ |
-| 输入 | 你给我什么（数据 / 任务 / 假设 / 已有观察）？ |
-| 方法 | 你做了什么（思路 / 模型 / 实验设计）？ |
-| 输出 | 你产出什么（一个模型？一套流程？一个数据集？一条结论？） |
-| 评价 | 怎么算好——用什么指标、跟谁比、在什么条件下？ |
+| Background | In what setting, in what real problem? How far have others got? What is the gap? |
+| Input | What are you giving me (data / task / hypothesis / existing observations)? |
+| Method | What did you do (idea / model / experimental design)? |
+| Output | What do you produce (a model? a pipeline? a dataset? a conclusion?) |
+| Evaluation | What counts as good—with what metric, compared with whom, under what conditions? |
 
-模板句式：
+Template sentence:
 
-> 在【背景】里，我们有【问题】。给定【输入】，我们提出【方法】，输出【产出】，用【评价方式】衡量它。
+> In [background], we have [problem]. Given [input], we propose [method], output [output], and measure it with [evaluation].
 
-用法：每次写论文、提案、组会开头，先填这五格；**哪一格填不出来，说明还没想清楚**，这一格就是下一件
-要解决的事。它与 Botham et al. (2017) 的对齐要求、Whitesides (2004) 的四问、"问题—洞见—结果"三句话
-(Peyton Jones, 2016) 同构——填得出的五格，就是一段 30 秒能独立讲清"我们做了什么"的话。
-填不出来时的处方：【经验】背景格空 → 回文献找缺口（`literature-reading.md`）；输入 / 方法格空 → 先做
-最小验证（`research-design.md`）；输出格空 → 问"做完之后别人能拿走什么"；评价格空 → 回去确认问题和基线。
+**How to use it**: whenever you write a paper or proposal, or open a group meeting, fill in these five slots first; **the slot you cannot fill shows what you have not thought through**, and that slot is the next thing to solve. It is isomorphic to the alignment requirement in Botham et al. (2017), the four questions in Whitesides (2004), and the three sentences “problem–insight–result” (Peyton Jones, 2016)—five fillable slots are a 30-second statement of “what we did” that stands on its own.
+Prescription when a slot is empty: [Experience] background empty → go back to the literature for the gap (`literature-reading.md`); input/method empty → run a minimal validation first (`research-design.md`); output empty → ask “what can others take away once this is done”; evaluation empty → go back and confirm the question and the baseline.
 
-### 把宽泛兴趣收敛成具体问题
+### Narrowing a broad interest into a concrete question
 
-- 第一遍，只写"领域 + 一个让你不舒服的事实"：现有方法在什么场景掉链子、哪个结果和常识不符【经验】。
-  没有矛盾就没有问题；"我很感兴趣"是兴趣，不是问题。
-- 第二遍，补"那又怎样"：答上来，谁会被说服、改变什么做法 (Booth et al., 2016)；答不上来就换一个事实。
-- 第三遍，补"凭什么现在能做"：新的数据、方法、工具或观察 (Botham et al., 2017)。这一句决定 proposal
-  的紧迫性。
-- 第四遍，补"怎么算答完"：比较对象、指标、成立条件【经验】。写不出判据，问题还停在愿望。
-- 四遍都过不去就退回第一遍，别硬往下一阶段推；每次只保留一个主候选，其余记在备选里【经验】。
+- First pass: write only “field + one fact that bothers you”—where current methods fail in what setting, which result conflicts with common sense [Experience]. No contradiction, no question; “I am very interested” is an interest, not a question.
+- Second pass: add “so what”: answer it—who would be persuaded, and what practice would change (Booth et al., 2016); if you cannot answer, switch to another fact.
+- Third pass: add “why can it be done now”: new data, methods, tools, or observations (Botham et al., 2017). This sentence decides the proposal's urgency.
+- Fourth pass: add “what counts as answered”: comparison, metric, conditions under which it holds [Experience]. Without a criterion, the question is still a wish.
+- If it fails any of the four passes, go back to the first; do not push it to the next stage by force; keep one main candidate at a time and note the rest as backups [Experience].
 
-### 写研究问题（RQ）
+### Writing the research question (RQ)
 
-- 句式一（比较）：在【条件】下，【方法 A】相对【基线 B】在【指标】上是否更好、好多少？
-- 句式二（机制）：【现象】是否由【机制】导致？在什么条件下成立？
-- 句式三（边界）：【方法】在什么【条件 / 分布】下失效，判据是什么？
-- 好坏自查【经验】：能不能被数据反驳？有没有比较对象？指标是否可测？在你能投入的时间和资源内能否
-  完成？"能不能做一个 X 系统"是工程问题，改成"X 在什么条件下比 Y 省 Z"才是研究问题。
-- 用一句话把它讲给外行听（见 `plain-language.md`）；讲不出来，往往是术语在替你掩盖没想清楚的地方。
+- Form 1 (comparison): Under [conditions], is [method A] better than [baseline B] on [metric], and by how much?
+- Form 2 (mechanism): Is [phenomenon] caused by [mechanism]? Under what conditions does it hold?
+- Form 3 (boundary): Under what [conditions / distributions] does [method] fail, and what is the criterion?
+- Self-check for a good question [Experience]: Can data refute it? Is there a comparison? Is the metric measurable? Can it be completed within the time and resources you can invest? “Can we build an X system” is an engineering question; “under what conditions does X save Z compared with Y” is a research question.
+- Tell it to a layperson in one sentence (see `plain-language.md`); if you cannot, jargon is often covering for something you have not thought through.
 
-### 写 proposal / 开题
+### Writing a proposal
 
-- 结构（通用）【经验】：问题与缺口 → 目标（一到三条，可检验）→ 假设 / 研究问题 → 方法路径（每条目标
-  对一条路径）→ 评价标准与预期产出 → 风险与替代方案 → 时间表。
-- 每一项都回指缺口 (Botham et al., 2017)；写完检查"想法—路径—产出"是否闭合。
-- 风险要写"如果 A 不成立就改做 B"的具体替代，不是泛泛的"会努力解决"【经验】。
-- 先写摘要和结论，再写方法 (Peyton Jones, 2016)；摘要按五格写，把贡献讲明白（见 `paper-writing.md`）。
+- Structure (general) [Experience]: problem and gap → goals (one to three, testable) → hypotheses / research questions → method path (one path per goal) → evaluation criteria and expected outputs → risks and alternatives → timeline.
+- Every item points back to the gap (Botham et al., 2017); after writing, check whether “idea–path–output” closes.
+- Risks need concrete alternatives like “if A does not hold, switch to B,” not a vague “we will work hard to solve it” [Experience].
+- Write the abstract and conclusion first, then the methods (Peyton Jones, 2016); write the abstract with the five slots and make the contribution clear (see `paper-writing.md`).
 
-### 写引言
+### Writing the introduction
 
-- 四步漏斗：领域与共识 → 缺口 → 我们的做法与贡献 → 意义 (Glasman-Deal, 2010; Schimel, 2012)。
-- 缺口要具体：是证据不足、方法不行，还是边界没探过；不要写"研究还不够深入"【经验】。
-- 相关工作每段都服务于缺口，不是文献清单（见 `literature-reading.md`）。
-- 先写一句主张，再看每段是否都在为它让路 (Mensh & Kording, 2017; Zhang, 2014)。
+- Four-step funnel: field and consensus → gap → our approach and contribution → significance (Glasman-Deal, 2010; Schimel, 2012).
+- The gap must be specific: insufficient evidence, inadequate methods, or unexplored boundaries; do not write “research is not deep enough” [Experience].
+- Every paragraph of related work serves the gap; it is not a literature list (see `literature-reading.md`).
+- Write the claim in one sentence first, then check whether every paragraph makes way for it (Mensh & Kording, 2017; Zhang, 2014).
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common claim | How the field sees it | Basis |
 |---|---|---|
-| 我在做一个系统 / 平台，做完自然有研究问题 | 系统是手段，问题才是入口 | (Booth et al., 2016; Whitesides, 2004) |
-| 这个方向没人做过，所以值得做 | 稀缺不等于价值；要过"那又怎样" | (Booth et al., 2016) |
-| 想法越新越大越好 | 说不清缺口、路径、评价的"大"不是研究问题 | (Botham et al., 2017) |
-| 研究问题要写得宽，后面好收 | 宽问题没有判据；可回答的问题一定带条件和边界 | (Booth et al., 2016) |
-| 引言就是把领域背景介绍一遍 | 引言要建立缺口与目标，不是百科 | (Glasman-Deal, 2010; Schimel, 2012) |
-| 等想清楚了再动笔 | 写清楚和想清楚是一回事；纸面失败比实验失败便宜 | (Booth et al., 2016; Nielsen, 2004) |
-| 方法写得新、技术堆得多，proposal 就强 | 评审看想法—路径—产出是否闭合 | (Botham et al., 2017) |
-| 一句话讲不清可以留到正文展开 | 一句话讲不清 = 还没想清 | (Mensh & Kording, 2017) |
-| 研究问题只能用"如何…"来问 | 比较 / 机制 / 边界三种问法更可测；"如何"句常缺判据 | 【经验】 |
-| 论文写完再补引言就行 | 贡献是倒推的；先写引言结论再写方法 | (Peyton Jones, 2016) |
+| I am building a system/platform; a research question will follow once it is done | The system is a means; the question is the entry point | (Booth et al., 2016; Whitesides, 2004) |
+| Nobody has worked in this direction, so it is worth doing | Scarcity is not value; it has to pass the “so what” test | (Booth et al., 2016) |
+| The newer and bigger the idea, the better | A “big” idea that cannot state the gap, path, and evaluation is not a research question | (Botham et al., 2017) |
+| Write the research question broadly so there is room to narrow later | A broad question has no criterion; an answerable question always carries conditions and boundaries | (Booth et al., 2016) |
+| The introduction is a tour of the field's background | The introduction establishes the gap and the goal; it is not an encyclopedia | (Glasman-Deal, 2010; Schimel, 2012) |
+| Wait until you have thought it through before writing | Writing it clearly and thinking it through are the same thing; failure on paper is cheaper than failure in the lab | (Booth et al., 2016; Nielsen, 2004) |
+| A proposal is strong if the methods are new and the techniques pile up | Reviewers look at whether idea–path–output closes | (Botham et al., 2017) |
+| If one sentence cannot explain it, leave it to the body of the paper | Not explainable in one sentence = not yet thought through | (Mensh & Kording, 2017) |
+| A research question can only be asked as “How…?” | The comparison / mechanism / boundary forms are more testable; “How” questions often lack a criterion | [Experience] |
+| It is fine to add the introduction after the paper is written | The contribution is derived backwards; write the introduction and conclusion before the methods | (Peyton Jones, 2016) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **问题导向还是方法导向**：Steinhardt (2018) 主张按"降低不确定性"排序，Nielsen (2004) 区分"解题者"与
-  "出题者"。两者不是实证之争，是实践者经验上的偏好差异【经验】。可给的建议：早期偏方法，中期偏问题，
-  但任何时候都要能用问题的语言描述方法工作。
-- **要不要先写 proposal 再动手**：Botham et al. (2017) 的对齐要求用于对外申请；Steinhardt (2018) 的快速
-  探路用于立项前找问题，两者并不矛盾。写不出五格时，先做小实验降低不确定性，再回来填。
-- **AI 辅助写 proposal 的边界**：用模型压缩篇幅、改句式可以；主张、缺口、评价标准必须来自研究者本人
-  【经验】。目前没有针对 proposal 写作的实证研究可引——这是空白，不要编"研究表明"。
-- **"重要性"怎么判定**：Hamming (1986) 说要多问领域里最重要的问题；这条对低年级研究生可能过重——
-  【经验】先做能被采用的小贡献，再往大问题挪。
+- **Question-driven or method-driven?**: Steinhardt (2018) argues for sorting by “reducing uncertainty,” Nielsen (2004) distinguishes “problem solvers” from “problem finders.” This is not an empirical dispute but a difference in practitioner preference [Experience]. Practical advice: method-oriented early, question-oriented in the middle, but at any point you should be able to describe method work in the language of a question.
+- **Should you write a proposal before starting?**: Botham et al. (2017)'s alignment requirements serve external applications; Steinhardt (2018)'s quick scouting serves finding a question before committing, and the two do not conflict. If you cannot fill the five slots, run a small experiment to reduce uncertainty, then come back and fill them.
+- **The boundary for AI-assisted proposal writing**: using a model to compress length or fix sentence structure is fine; the claim, gap, and evaluation criteria must come from the researcher [Experience]. There is no empirical research on proposal writing to cite—this is a gap; do not make up “studies show.”
+- **How to judge “importance”**: Hamming (1986) says to ask what the most important questions in the field are; this may be too heavy for junior graduate students—[Experience] do small contributions that can be adopted first, then move to bigger questions.
 
-## 引用边界
+## Citation boundaries
 
-- Booth et al. (2016)：面向人文社科与通用研究写作；实验科学的具体设计操作要配合方法学文献。
-- Whitesides (2004)：作者个人经验，以化学 / 材料领域为例；四问是写作起点，不是选题方法。
-- Botham et al. (2017)：面向美国生物医学职业发展基金（K 系列）；"想法—路径—产出"可迁移，具体规范
-  按资助机构调整——不要当成任何基金都适用的评分表。
-- Mensh & Kording (2017)：论文结构建议，不是期刊格式指南；"一篇一事"是写作组织原则，不否认一个项目
-  可以产出多篇论文。
-- Glasman-Deal (2010)：面向非英语母语者的教材，例子以理工科为主；各节的"功能"是修辞描述，不是固定模板。
-- Schimel (2012)：生态 / 自然科学取向；"故事"不等于编造叙事，主线必须由数据支持。
-- Peyton Jones 2016：面向计算机科学论文的演讲；"先写引言和结论"是顺序建议，不是要求引言一次定稿。
-- Zhang (2014)：Ten Simple Rules 系列的经验性建议，非系统评价。
-- Steinhardt (2018)：作者自述框架，非实证研究；20 分钟到 2 小时的任务块是他自己的实践。
-- Nielsen (2004)：2004 年博客长文，原站当前不可访问（据 Wayback 存档）；"解题者 / 出题者"是作者分类，
-  不是实证类型学。
-- Schwartz (2008)：一页随笔，用来鼓励学生，不是方法论；不要引成"研究发现"。
-- Hamming (1986)：1986 年演讲文字稿，面向计算机 / 数学研究者；经验之谈，非实证研究。
+- Booth et al. (2016): for humanities, social sciences, and general research writing; specific design practice in experimental science needs methodological literature alongside.
+- Whitesides (2004): the author's personal experience, with examples from chemistry/materials; the four questions are a starting point for writing, not a method for choosing topics.
+- Botham et al. (2017): aimed at U.S. biomedical career-development grants (K series); “idea–path–output” transfers, but adapt the specifics to the funder—do not treat it as a scoring rubric for every grant.
+- Mensh & Kording (2017): paper-structure advice, not a journal formatting guide; “one paper, one thing” is a principle of writing organization, not a denial that one project can produce several papers.
+- Glasman-Deal (2010): a textbook for non-native English speakers with examples mainly from STEM; the “function” of each section is a rhetorical description, not a fixed template.
+- Schimel (2012): oriented toward ecology/natural sciences; “story” does not mean fabricating narrative—the throughline must be supported by data.
+- Peyton Jones (2016): a talk aimed at computer science papers; “write the introduction and conclusion first” is a sequencing suggestion, not a demand that the introduction be final in one pass.
+- Zhang (2014): experience-based advice in the Ten Simple Rules series, not a systematic review.
+- Steinhardt (2018): the author's self-described framework, not empirical research; the 20-minute to 2-hour task blocks are his own practice.
+- Nielsen (2004): a long 2004 blog post, the original site currently inaccessible (per the Wayback archive); “problem solver / problem finder” is the author's classification, not an empirical typology.
+- Schwartz (2008): a one-page essay meant to encourage students, not methodology; do not cite it as a “research finding.”
+- Hamming (1986): the transcript of a 1986 talk aimed at computer science/mathematics researchers; experience-based talk, not empirical research.

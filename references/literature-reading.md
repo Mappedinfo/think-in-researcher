@@ -1,120 +1,86 @@
-# 读文献与综述：怎么读、读什么、怎么把一堆论文变成一个论证
+# Literature reading and reviews: How to read, what to read, and how to turn a pile of papers into an argument
 
-回答"这篇论文要不要读""怎么读得快又读得懂""文献笔记怎么记""综述怎么写、为什么总写成一篇一段""怎么找到关键文献"这类问题。
-刚开始一个方向、要做 literature review 或 related work、判断一篇论文值不值得精读时读。
-选题与品味在 `choosing-problems.md`，综述的成文与修改在 `paper-writing.md`。
+Answers questions such as “Should I read this paper?”, “How can I read fast and still understand?”, “How should I take literature notes?”, “How do I write a review, and why does mine keep turning into one paragraph per paper?”, and “How do I find the key papers?” Read it when starting a new direction, writing a literature review or related work, or deciding whether a paper deserves a close read. Topic choice and taste are in `choosing-problems.md`; drafting and revising a review are in `paper-writing.md`.
 
-## 核心观点
+## Core claims
 
-1. **读文献是策略，不是义务：先有具体问题，再决定读什么、读多深。** Adler & Van Doren (1972) 把阅读分成
-   基础、检视（inspectional）、分析（analytical）、主题（syntopical）四层：检视阅读先判断"这本书在谈什么、
-   怎么组织"，分析阅读才与作者对话、提炼论证。Keshav (2007) 的三遍读法把同样的筛选逻辑搬到论文上；
-   Pautasso (2013) 强调综述要围绕一个明确问题。推论：**没有问题的"广泛阅读"只会积累摘抄，不会积累判断。**
-   （实践共识：几篇都是经验性指南，不是实证研究）
+1. **Reading the literature is a strategy, not an obligation: have a specific question first, then decide what to read and how deeply.** Adler & Van Doren (1972) divide reading into four levels—elementary, inspectional, analytical, and syntopical: inspectional reading first judges “what the book is about and how it is organized,” while analytical reading engages the author and extracts the argument. Keshav (2007)'s three-pass approach moves the same screening logic to papers; Pautasso (2013) stresses that a review must center on a defined question. Corollary: **questionless “broad reading” accumulates excerpts, not judgment.** (Practitioner consensus: these are all experience-based guides, not empirical studies.)
 
-2. **三遍读法：第一遍判断相关性，第二遍看清证据，第三遍才逐行推演——绝大多数论文只需要读第一遍。**
-   Keshav (2007) 的第一遍读标题、摘要、引言、结论和图表，回答"这篇讲什么、和我有关吗"；第二遍读方法与
-   证据，弄清主张如何成立；第三遍只留给少数真正需要吃透的论文。Adler & Van Doren (1972) 的检视阅读是同一
-   原则：先花少量时间判断值不值得细读。**时间要花在能改变你研究判断的论文上。**（实践共识）
+2. **Three-pass approach: the first pass judges relevance, the second examines the evidence, and only the third works through line by line—most papers need only the first pass.** Keshav (2007)'s first pass reads the title, abstract, introduction, conclusion, and figures and tables, answering “What is this about, and is it relevant to me?”; the second reads methods and evidence to see how the claim holds; the third is reserved for the few papers that truly must be mastered. Adler & Van Doren (1972)'s inspectional reading is the same principle: spend a little time first to judge whether close reading is worth it. **Spend time on papers that can change your research judgment.** (Practitioner consensus.)
 
-3. **读论文是读论证，不是读结论：拆出它的问题、主张、理由、证据和限定，再决定信不信。** Booth et al. (2016)
-   用"主张—理由—证据—限定"的模型描述论证，读论文时可以反向拆；Keshav (2007) 第二遍读的正是"主张如何成立"。
-   Adler & Van Doren (1972) 提醒要问"它在解决什么问题、说得对吗、与我何干"。**能复述作者的论证结构，
-   比记住结论更接近读懂。**（实践共识）
+3. **Reading a paper is reading an argument, not reading conclusions: take apart its problem, claim, reasons, evidence, and qualification, then decide whether to believe it.** Booth et al. (2016) describe an argument with the “claim–reason–evidence–qualification” model, which you can run in reverse when reading; Keshav (2007)'s second pass is precisely “how the claim holds.” Adler & Van Doren (1972) remind us to ask “What problem is it solving? Is it right? What does it have to do with me?” **Being able to restate the author's argument structure is closer to understanding than remembering the conclusion.** (Practitioner consensus.)
 
-4. **综述是带论点的文章，不是摘要合集：先搭结构，按问题/概念组织，而不是一篇论文一段。** Pautasso (2013)
-   明确指出综述不是文献摘要的堆叠，要围绕明确问题按主题或方法脉络组织，指出共识、分歧与空白，先搭结构再写。
-   Webster & Watson (2002) 给了一个可执行的骨架：先定义核心概念并分类，再用概念矩阵（concept matrix）
-   把文献放进去，空白自然显现。Bem (1995) 则要求围绕一个正在争论的理论问题，先讲共识与分歧，再说明
-   "为什么现在需要这篇综述"。**按论文组织的综述，写出来必然是罗列。**（实践共识）
+4. **A review is an article with an argument, not a collection of abstracts: build the structure first and organize by question/concept, not one paragraph per paper.** Pautasso (2013) states plainly that a review is not a stack of summaries; it must be organized around a defined question along thematic or methodological lines, identify consensus, disagreements, and gaps, and have its structure set before writing. Webster & Watson (2002) offer an executable skeleton: define and classify the core concepts, then place the literature into a concept matrix, and the gaps become visible. Bem (1995) asks a review to center on a contested theoretical question, begin with consensus and disagreement, and then explain “why this review is needed now.” **A review organized by paper is guaranteed to come out as a list.** (Practitioner consensus.)
 
-5. **好的文献阅读产出是三样东西：共识、分歧、空白；不是"他们做了什么"的清单。** Pautasso (2013) 把
-   指出共识、分歧与空白列为综述的核心任务；Bem (1995) 同样以共识与分歧开篇。机制：只有这三样东西能
-   告诉你下一步该做什么；单篇摘要回答不了"那又怎样"。**读完一个方向，先用三句话写出共识、分歧和缺口；
-   写不出来，说明还没读到位。**（实践共识）
+5. **Good literature reading produces three things: consensus, disagreement, and gaps—not a list of “what they did.”** Pautasso (2013) lists identifying consensus, disagreements, and gaps as the core task of a review; Bem (1995) likewise opens with consensus and disagreement. Mechanism: only these three tell you what to do next; a single-paper summary cannot answer “so what.” **After reading a direction, first write consensus, disagreement, and gap in three sentences; if you cannot, you have not read far enough.** (Practitioner consensus.)
 
-6. **读文献要围绕问题记笔记：概念矩阵比摘抄好用。** Webster & Watson (2002) 的概念矩阵（行是概念/问题，
-   列是文献，格子写这篇对该概念的立场与证据）既是综述结构，也是笔记结构。Adler & Van Doren (1972) 的
-   主题阅读也是先立问题、再跨书比较。**摘抄原文的问题在于：写作时你只能按论文原样搬，没法按你的论点调用。**
-   （实践共识；具体怎么记是【经验】）
+6. **Take literature notes around your question: a concept matrix works better than excerpting.** Webster & Watson (2002)'s concept matrix (rows are concepts/questions, columns are papers, cells record the paper's position on and evidence for that concept) is both a review structure and a note structure. Adler & Van Doren (1972)'s syntopical reading also establishes the question first and then compares across books. **The problem with excerpting is that when writing you can only transfer the paper as it stands and cannot call it up under your own argument.** (Practitioner consensus; the specifics of how to take notes are [Experience].)
 
-7. **找关键文献靠两条路：向前追参考文献、向后追引用，再用综述和概念地图补齐；读到不再出现新论点为止。**
-   【经验】没有现成文献专门讲引文追溯，但这是研究者通行做法：从一篇好综述或奠基论文出发，向前看它
-   引了谁（祖先）、用引文数据库看谁引了它（后代）、再按概念矩阵标出还没读到的分支。**判断"读够了"的
-   标准是论点饱和，不是篇数。**（【经验】，不是实证结论）
+7. **Find key papers by two routes: backward through references and forward through citations, then fill in with reviews and concept maps; stop when new arguments stop appearing.** [Experience] No ready-made literature is devoted to citation tracing, but it is standard practice among researchers: start from a good review or a foundational paper, look backward at whom it cites (ancestors), use a citation database to see who cites it (descendants), and mark branches not yet read on the concept matrix. **The standard for “enough reading” is argument saturation, not paper count.** ([Experience], not an empirical conclusion.)
 
-8. **读什么有优先级：先综述与奠基工作，再最新进展；高引和最新都只是线索，不是必读理由。** 【经验】
-   先读一篇好综述能拿到地图和术语表，再读奠基论文理解问题是怎么被提出来的，最后扫最新论文看进展。
-   Adler & Van Doren (1972) 的"与我何干"和 Pautasso (2013) 的"围绕明确问题"指向同一件事：
-   **相关性由你的问题决定，不由引用数决定。**（【经验】+ 实践共识）
+8. **What to read has a priority order: reviews and foundational work first, then the latest progress; high citations and recency are leads, not reasons they must be read.** [Experience] Reading one good review first gives you a map and a glossary; then read foundational papers to understand how the problem was posed; finally scan the latest papers for progress. Adler & Van Doren (1972)'s “What does it have to do with me?” and Pautasso (2013)'s “around a defined question” point to the same thing: **relevance is determined by your question, not by citation count.** ([Experience] + practitioner consensus.)
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-**筛论文：先决定读不读**
-- 用第一遍读法：标题、摘要、引言、结论、图表，判断"讲什么、和我有关吗"(Keshav, 2007)；读摘要时先看它
-  声称解决什么问题、证据是什么，再看和你的问题差在哪【经验】。
-- 读之前先问三句：它在谈什么？说得对吗？与我何干？(Adler & Van Doren, 1972)。答不出来就放下。
-- 从一篇高质量综述或奠基论文开始，用它的参考文献和引用链滚雪球，比在数据库里盲搜更高效【经验】。
-- 给每篇打标签：不读 / 略读（读第一遍）/ 精读（读第二遍以上）【经验】。
+**Screening papers: decide first whether to read**
+- Use the first pass: title, abstract, introduction, conclusion, figures and tables, to judge “what it is about and whether it concerns me” (Keshav, 2007); when reading the abstract, first see what problem it claims to solve and what the evidence is, then where it differs from your question [Experience].
+- Before reading, ask three questions: What is it about? Is it right? What does it have to do with me? (Adler & Van Doren, 1972). If you cannot answer, put it down.
+- Start from a high-quality review or foundational paper and snowball through its references and citation chain; this is more efficient than blind searching in a database [Experience].
+- Tag each paper: do not read / skim (first pass) / close read (second pass or more) [Experience].
 
-**精读一篇关键论文**
-- 第二遍读方法与证据：数据从哪来、对照是什么、样本多大、怎么分析、结论有没有超出证据 (Keshav, 2007)。
-- 把论证拆成 主张—理由—证据—限定 (Booth et al., 2016)；在旁边写"我信哪一条、为什么、哪一条存疑"【经验】。
-- 只有必须复现、必须写进综述核心、或要审的论文才做第三遍逐行推演 (Keshav, 2007)。
-- 记下作者的"未回答的问题"和"作者自己承认的局限"——这往往是你的选题来源【经验】。
+**Close-reading a key paper**
+- In the second pass, read methods and evidence: where the data came from, what the controls are, how large the sample is, how it was analyzed, and whether the conclusion goes beyond the evidence (Keshav, 2007).
+- Take the argument apart into claim–reason–evidence–qualification (Booth et al., 2016); in the margin write “which parts I believe, why, and which parts I doubt” [Experience].
+- Do the third pass, line by line, only for papers you must reproduce, must put at the core of a review, or must review (Keshav, 2007).
+- Note the authors' “unanswered questions” and “limitations the authors themselves admit”—these are often sources for your own topic [Experience].
 
-**记文献笔记**
-- 用概念矩阵：行 = 你的问题/概念/方法，列 = 论文，每格写立场 + 证据 + 局限 (Webster & Watson, 2002)【经验】。
-- 每篇只写三句：它解决什么问题；凭什么说解决了；对我的问题意味着什么【经验】。
-- 用自己的话写，不整段摘抄；需要引用时记页码，方便回查【经验】。
-- 维护一份"共识 / 分歧 / 空白"清单，每读一篇就更新 (Pautasso, 2013; Bem, 1995)【经验】。
+**Taking literature notes**
+- Use a concept matrix: rows = your questions/concepts/methods, columns = papers, each cell = position + evidence + limitation (Webster & Watson, 2002) [Experience].
+- Write only three sentences per paper: what problem it solves; on what grounds it claims to have solved it; what it means for my question [Experience].
+- Write in your own words, do not excerpt whole paragraphs; when you need to quote, record the page number for later lookup [Experience].
+- Maintain a “consensus / disagreement / gap” list and update it with every paper you read (Pautasso, 2013; Bem, 1995) [Experience].
 
-**写综述**
-- 先定问题和读者：这篇综述要回答什么问题、给谁看、为什么现在写 (Pautasso, 2013; Bem, 1995)。
-- 搭结构：按主题、方法或时间脉络分节，每节一个论点；先写提纲和每节的主题句，再填文献 (Pautasso, 2013)。
-- 先做概念矩阵再动笔：定义核心概念、分类、把文献放格子里，空白就是你的论点 (Webster & Watson, 2002)。
-- 按"共识—分歧—为什么现在需要—空白"组织导言与结论 (Bem, 1995; Pautasso, 2013)。
-- 让每篇文献为主题服务：一段只服务一个论点，避免"Smith 研究了甲。Jones 研究了乙。"式的罗列 (Pautasso, 2013)。
-- 初稿写完后查两件事：有没有论点句？有没有指出空白和下一步？【经验】
+**Writing a review**
+- Define the question and the reader first: what question does this review answer, for whom, and why write it now (Pautasso, 2013; Bem, 1995).
+- Build the structure: divide sections by theme, method, or chronology, with one argument per section; write the outline and each section's topic sentence before filling in the literature (Pautasso, 2013).
+- Build the concept matrix before drafting: define and classify the core concepts, put the literature in the cells, and the gaps are your argument (Webster & Watson, 2002).
+- Organize the introduction and conclusion as “consensus–disagreement–why now–gap” (Bem, 1995; Pautasso, 2013).
+- Make every paper serve the theme: each paragraph serves one argument; avoid the list style of “Smith studied A. Jones studied B.” (Pautasso, 2013).
+- After the first draft, check two things: is there a thesis sentence? Does it point out the gap and the next step? [Experience]
 
-**判断证据强度、避免被综述带偏**
-- 综述、博客、高引论文都是二级证据；关键数字回原始论文核对【经验】。
-- 区分作者的主张与数据支持的程度：有没有对照、样本量、区间估计、重复 (Booth et al., 2016)【经验】。
-- 读到"某研究表明"时先找原始出处，找不到就降级为"有报告称"【经验】。
+**Judging evidence strength and avoiding being misled by reviews**
+- Reviews, blogs, and highly cited papers are all secondary evidence; check key numbers against the original paper [Experience].
+- Distinguish the authors' claim from the degree to which the data support it: are there controls, what is the sample size, are there interval estimates, was it replicated (Booth et al., 2016) [Experience].
+- When you read “a study shows,” first find the original source; if you cannot, downgrade it to “it has been reported” [Experience].
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common claim | How the field sees it | Basis |
 |---|---|---|
-| 读文献就得从第一篇开始逐字读完 | 先检视/读第一遍判断相关性；大多数论文只值得读第一遍 | (Adler & Van Doren, 1972; Keshav, 2007) |
-| 综述就是把每篇论文总结一遍 | 综述是围绕问题的论证；一篇一段是失败写法 | (Pautasso, 2013; Bem, 1995) |
-| 高引、最新的论文一定要读 | 相关性由你的问题决定；高引只是线索 | (Adler & Van Doren, 1972; Pautasso, 2013) |
-| 读论文就是记结论 | 要拆论证：问题、主张、证据、限定 | (Booth et al., 2016; Keshav, 2007) |
-| 笔记越详细越好，摘抄原文最保险 | 按概念矩阵记自己的话，写作时才能按论点调用 | (Webster & Watson, 2002)【经验】 |
-| 综述按时间顺序从早写到晚就行 | 按概念/主题组织才能显出空白 | (Webster & Watson, 2002; Pautasso, 2013) |
-| 找到几篇高引论文就够了 | 还要向前追祖先、向后追后代，直到论点饱和 | 【经验】 |
-| 读不懂说明我水平不行 | 先检视再分析；读不懂常常是因为没先问它在谈什么 | (Adler & Van Doren, 1972) |
-| 综述要"全面"，就该把所有文献都写进去 | 综述是论证，不是穷举；选与论点相关的证据 | (Bem, 1995; Pautasso, 2013) |
+| Reading the literature means reading every paper word for word from the first one | Inspect/first-pass to judge relevance; most papers deserve only the first pass | (Adler & Van Doren, 1972; Keshav, 2007) |
+| A review is summarizing each paper once | A review is an argument around a question; one paragraph per paper is a failed format | (Pautasso, 2013; Bem, 1995) |
+| Highly cited and recent papers must be read | Relevance is determined by your question; high citations are only a lead | (Adler & Van Doren, 1972; Pautasso, 2013) |
+| Reading a paper means recording its conclusions | Take the argument apart: problem, claim, evidence, qualification | (Booth et al., 2016; Keshav, 2007) |
+| The more detailed the notes the better; excerpting the original is safest | Take notes in your own words in a concept matrix so you can call them up by argument when writing | (Webster & Watson, 2002) [Experience] |
+| A review can just go chronologically from early to late | Organizing by concept/theme is what makes gaps visible | (Webster & Watson, 2002; Pautasso, 2013) |
+| Finding a few highly cited papers is enough | Also trace backward to ancestors and forward to descendants until argument saturation | [Experience] |
+| Not understanding means I am not good enough | Inspect before analyzing; not understanding often comes from not first asking what it is about | (Adler & Van Doren, 1972) |
+| A review must be “comprehensive,” so include all the literature | A review is an argument, not an enumeration; select evidence relevant to the argument | (Bem, 1995; Pautasso, 2013) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **读多少篇才算够**：没有统一标准，也不该用篇数衡量。实践中的判据是"论点饱和"——再读新的论文不再增加
-  新的共识/分歧/空白【经验】。做系统综述的领域另有 PRISMA 之类的检索与筛选规范，本 skill 不展开【经验】。
-- **三遍读法是否所有领域通用**：Keshav (2007) 面向计算机系统论文；数学/理论论文可能第一遍就要跟着推导走，
-  长实验论文的第二遍则要拆更多细节。把它当策略框架，不当地步【经验】。
-- **概念中心还是问题中心**：Webster & Watson (2002) 主张先建概念结构，Bem (1995) 主张围绕一个理论争论组织；
-  前者适合概念繁多的领域做地图，后者适合理论分歧明确的领域做论证。可以先用矩阵找结构，再用问题串成论证【经验】。
-- **综述越写越长的压力**：Pautasso (2013) 反对堆叠，而不少期刊的综述邀请仍偏向"全覆盖"。取舍：先问读者要
-  论证还是索引；本 skill 的立场是论证优先 (Bem, 1995; Pautasso, 2013)。
-- **AI 辅助读文献与写综述**（前沿，初步）：自动摘要和文献问答能加速筛选，但摘要会丢失限定条件与证据强度；
-  关键论文要回原文，综述的论点必须自己形成【经验】。
+- **How many papers are enough**: there is no uniform standard, nor should paper count be the measure. The working criterion is “argument saturation”—new papers no longer add new consensus/disagreement/gaps [Experience]. Fields that do systematic reviews have search and screening standards such as PRISMA; this skill does not cover them [Experience].
+- **Is the three-pass approach universal across fields?**: Keshav (2007) is aimed at computer systems papers; a math/theory paper may require following the derivation in the first pass, and a long experimental paper requires more detail in the second. Treat it as a strategic framework, not a step-by-step rule [Experience].
+- **Concept-centered or question-centered**: Webster & Watson (2002) argue for building a conceptual structure first; Bem (1995) argues for organizing around a theoretical debate; the former suits fields with many concepts to map, the latter fields with clear theoretical disagreement to argue. You can use a matrix to find structure first, then string it into an argument with questions [Experience].
+- **Pressure to make reviews longer**: Pautasso (2013) opposes stacking, while many journals' review invitations still favor “full coverage.” Trade-off: ask first whether the reader wants an argument or an index; this skill's position is argument first (Bem, 1995; Pautasso, 2013).
+- **AI-assisted literature reading and review writing** (frontier, preliminary): automatic summaries and literature Q&A speed up screening, but summaries lose qualifications and evidence strength; key papers must be checked against the original, and the review's argument must be formed by you [Experience].
 
-## 引用边界
+## Citation boundaries
 
-- Keshav (2007)：三遍读法面向计算机系统论文；不涉及文献综述的组织方法，直接搬到其他领域要调整。
-- Adler & Van Doren (1972)：原书面向一般阅读与经典著作，不是科研文献管理手册；年份按 1972 年修订版。
-- Pautasso (2013)：Ten Simple Rules 系列的经验性指南，不是系统综述方法学；具体期刊规范不同。
-- Webster & Watson (2002)：面向信息系统领域；概念中心的综述方法不适用于所有学科。
-- Bem (1995)：面向《Psychological Bulletin》的写作指南；其他期刊的综述规范不同。
-- Booth et al. (2016)：面向人文社科与通用研究写作；实验科学的具体操作需配合方法学文献。
-- 本篇标【经验】处（引文追溯、读多少算够、笔记模板等）是实践者共识，没有对应的实证文献支撑，不要包装成"研究表明"。
+- Keshav (2007): the three-pass approach is aimed at computer systems papers; it does not cover how to organize a literature review and needs adjustment if moved directly to other fields.
+- Adler & Van Doren (1972): the book is aimed at general reading and classic works, not at managing research literature; the year refers to the 1972 revised edition.
+- Pautasso (2013): an experience-based guide in the Ten Simple Rules series, not systematic review methodology; specific journal norms vary.
+- Webster & Watson (2002): aimed at the information systems field; a concept-centered review method does not suit every discipline.
+- Bem (1995): a writing guide for Psychological Bulletin; other journals have different review norms.
+- Booth et al. (2016): aimed at humanities/social sciences and general research writing; experimental operations need methodological literature alongside.
+- The places marked [Experience] in this file (citation tracing, how much is enough, note templates, etc.) are practitioner consensus with no empirical literature behind them; do not dress them up as “research shows.”

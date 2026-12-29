@@ -1,124 +1,97 @@
-# 图表与汇报：让读者用最短时间看见结果，让听众带走一句话
+# Figures and talks: Let readers see results in the shortest time, and let the audience take away one sentence
 
-回答「图该怎么画」「用什么图型」「表怎么排」「组会、答辩、学术报告怎么讲」「海报怎么贴」这类问题。
-出图、做幻灯片、准备海报时读。论文的文字组织见 `paper-writing.md`，语言风格见 `plain-language.md`。
+Answers questions such as “How should I draw this figure?”, “Which chart type should I use?”, “How should I lay out a table?”, “How do I give a group meeting, thesis defense, or academic talk?”, and “How do I design a poster?”.
+Read it when making figures, slides, or posters. Organizing the text of a paper is in `paper-writing.md`; language style is in `plain-language.md`.
 
-## 核心观点
+## Core claims
 
-1. **图和表不是装饰，是读者最先看、也最常单独看的部分；它们必须能脱离正文独立读懂。** Rougier et al. (2014)
-   的出发点：图是为了让读者在最短时间看见数据。操作化：每条轴有标签和单位，每个系列能对上名字，
-   图注第一句就是这张图的结论；不看正文也能懂。Alley (2018) 讲清文字与图的分工：文字说“看出什么”，
-   图给证据。（证据强度：Ten Simple Rules 与写作教材一致的实践共识。）
+1. **Figures and tables are not decoration; they are what readers look at first and most often on their own, and they must be readable without the main text.** Rougier et al. (2014)'s starting point: a figure exists so the reader can see the data in the shortest time. Operationalized: every axis has a label and unit, every series can be matched to a name, and the first sentence of the caption is the figure's conclusion—understandable without the main text. Alley (2018) makes the division of labor between text and figure clear: the text says “what to see,” the figure gives the evidence. (Evidence strength: practitioner consensus shared by the Ten Simple Rules series and writing textbooks.)
 
-2. **好图的标准是数据墨水比：每一滴墨水都在呈现数据，而不是装饰。** Tufte (2001) 主张少用装饰性网格、
-   阴影和 3D 效果，让墨水都用来呈现数据；小多图、散点图与直接标注比花哨图表更能显示结构。
-   Rougier et al. (2014) 同样要求去掉无信息的装饰、保证字号与颜色可读。检验法：删掉一个元素，信息没少，
-   就删掉它。边界：Tufte 反对极简坐标轴的极端主张有争议，起点是“干净”，不是“什么都没有”。
+2. **The criterion for a good figure is the data-ink ratio: every drop of ink presents data, not decoration.** Tufte (2001) argues for using fewer decorative grids, shadows, and 3D effects, so that ink serves the data; small multiples, scatter plots, and direct labeling reveal structure better than fancy charts. Rougier et al. (2014) likewise require removing decoration that carries no information and keeping font size and color readable. Test: delete an element; if no information is lost, delete it. Boundary: Tufte's extreme stance on minimal axes is contested; the starting point is “clean,” not “nothing at all.”
 
-3. **先问“要让读者看见什么关系”，再选图型：分布用点/箱线，关系用散点，趋势用线，比较用位置。**
-   Rougier et al. (2014) 给的就是这套映射。Weissgerber et al. (2015) 补上关键一条：只画均值柱加误差线
-   会掩盖数据分布和离群值，**小样本应直接展示个体数据点**（散点、箱线、小提琴或点图），并说明样本量与
-   统计方法。所以均值柱状图不是默认选项，是“大样本、只关心汇总”时的选项。
+3. **Ask first “what relationship should the reader see,” then choose the chart type: distribution → points/box plots, relationship → scatter, trend → line, comparison → position.** Rougier et al. (2014) give exactly this mapping. Weissgerber et al. (2015) add the key point: bar charts of means with error bars alone hide the data distribution and outliers, and **small samples should show the individual data points directly** (scatter, box, violin, or dot plot), with the sample size and statistical method stated. So the mean bar chart is not the default; it is the option for “large samples where only the summary matters.”
 
-4. **可读性按最不利的阅读条件设计：缩小、灰度打印、色盲读者、会场最后一排。** Rougier et al. (2014)
-   要求字号与颜色可读；用色兼顾色盲，别只靠红绿区分，关键区别同时用形状或线型编码【经验】。
-   幻灯片尤其要防“作者屏幕上清楚、会场里看不清”：字号按投影距离定，一页的信息量与字号成反比【经验】。
-   Alley (2018) 提醒图表要避免歧义——图例、刻度、单位缺一个，图就可能被读错。
+4. **Design readability for the worst reading conditions: shrinking, grayscale printing, color-blind readers, the last row of the hall.** Rougier et al. (2014) require font size and color to be readable; use color with color-blindness in mind, do not rely on red–green alone, and encode key distinctions with shape or line style as well [Experience]. Slides especially must guard against “clear on the author's screen, invisible in the hall”: set font size by projection distance; the amount of information on a page is inversely proportional to the font size [Experience]. Alley (2018) reminds us that figures and tables must avoid ambiguity—miss a legend, tick, or unit, and the figure may be misread.
 
-5. **一页幻灯片只讲一件事，听众带走一句话；报告不是把论文念一遍。** Bourne (2007) 的十条围绕这一点：
-   控制语速与时间，每页只讲一件事，用图不用字，提前演练并准备被提问。Mensh & Kording (2017) 的
-   “一篇论文只讲一件事”同理：一个报告只讲一件事。检验法：讲完问听众“你记住了什么”，
-   如果每人记住的不一样，说明你没给出那一句话【经验】。
+5. **One slide, one point; the audience takes away one sentence; a talk is not reading the paper aloud.** Bourne (2007)'s ten rules revolve around this: control pace and time, one point per slide, use figures not words, rehearse in advance and prepare to be questioned. Mensh & Kording (2017)'s “one paper, one thing” applies the same way: one talk, one thing. Test: after the talk, ask the audience “what do you remember?” If each person remembers something different, you did not give them that one sentence [Experience].
 
-6. **报告的顺序服从“听众为什么要在意”：先给问题和结论，再给证据，不按研究的时间线。** 研究者的默认顺序
-   是“我做了什么→怎么做的→结果”，但听众的注意力在开头。先讲清问题是什么、我们发现了什么，再展开方法
-   (Peyton Jones, 2016)；他给的三句话是“问题—洞见—结果”。先用 30 秒五格——背景、输入、方法、输出、
-   评价——把报告串一遍，哪一格讲不清，就是报告会卡住的地方【经验】。Schimel (2012) 的“问题—结果—意义”
-   故事线同样适用于讲稿。
+6. **The order of a talk follows “why the audience should care”: give the question and conclusion first, then the evidence—not the research timeline.** The researcher's default order is “what I did → how I did it → results,” but the audience's attention is at the beginning. State what the question is and what we found first, then expand the method (Peyton Jones, 2016); his three sentences are “problem–insight–result.” Run the talk through the 30-second five slots—background, input, method, output, evaluation; whichever slot you cannot state clearly is where the talk will stall [Experience]. Schimel (2012)'s “problem–result–significance” storyline applies to the script as well.
 
-7. **海报是“30 秒内能被读懂的研究摘要”：一个核心信息、清晰的标题与图、留白。** Erren & Bourne (2007)
-   要求按“目的—方法—结果—结论”布局，留白比塞满更有说服力。推论：海报不是把论文每节缩印上去；
-   人站在一两米外，先看到标题和一张主图，它们决定他停不停下来。内容装不下就删，不要缩字号【经验】。
+7. **A poster is “a research abstract readable in 30 seconds”: one core message, a clear title and figure, white space.** Erren & Bourne (2007) require the layout “objective—methods—results—conclusion,” and white space is more persuasive than filling every inch. Corollary: a poster is not each section of the paper shrunk onto one page; a person standing one or two meters away sees the title and one main figure first, and those decide whether they stop. If the content does not fit, cut it; do not shrink the font [Experience].
 
-8. **图要按论证顺序排：先有“每张图让读者相信什么”的清单，再画图。** 每张主图对应正文的一个主张；
-   正文按图出现的顺序讲，读者翻到图时能对上号 (Rougier et al., 2014; Alley, 2018)。审稿人和读者常常
-   先扫图表再读正文；图表顺序乱、图注不自足，正文写得再好也吃亏【经验】。所以图没定，结果部分别定稿。
+8. **Order figures by the argument: first make a list of “what each figure should make the reader believe,” then draw.** Each main figure corresponds to one claim in the text; the text follows the order in which the figures appear, so the reader can match them up when turning to a figure (Rougier et al., 2014; Alley, 2018). Reviewers and readers often scan the figures and tables before reading the text; if the order is chaotic and captions are not self-contained, good writing still loses [Experience]. So while the figures are unsettled, do not finalize the results section.
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-**画图：从 claim 到图**
-- 先写一句“这张图要让读者看到什么”，再选图型 (Rougier et al., 2014)。一个图只承担一个主张【经验】。
-- 原始观测/小样本：直接画点（抖动散点、箱线、小提琴、点图），不用只有均值±标准误的柱状图；写明 n 与统计方法 (Weissgerber et al., 2015)。
-- 去装饰：网格、边框、3D、阴影、渐变逐项删，直到再删就丢信息 (Tufte, 2001)。
-- 直接标注：名字写在曲线或点旁边，少用需要来回查的图例 (Tufte, 2001)。
-- 多组对比用小多图，同一尺度、同一配色 (Tufte, 2001)。
-- 三查：缩到单栏宽、转灰度、眯眼远看，信息还读得出来吗？红绿配色在色盲模拟下还分得开吗？ (Rougier et al., 2014)
-- 图注四点：画的是什么、怎么来的（n、误差棒含义）、结论一句、必要的统计 (Rougier et al., 2014; Weissgerber et al., 2015)。
-- 坐标轴：柱状图从零起，折线图不用截断轴制造趋势【经验】；误差棒注明是标准差、标准误还是置信区间【经验】。
-- 可复现：图由脚本从原始数据生成，改图只改代码 (Sandve et al., 2013)。
+**Drawing figures: from claim to figure**
+- Write one sentence: “what should this figure let the reader see,” then choose the chart type (Rougier et al., 2014). One figure carries one claim [Experience].
+- Raw observations/small samples: plot the points directly (jittered scatter, box, violin, dot plot), not a bar chart of mean ± standard error alone; state n and the statistical method (Weissgerber et al., 2015).
+- Remove decoration: delete grids, borders, 3D, shadows, and gradients item by item until deleting another would lose information (Tufte, 2001).
+- Direct labeling: put names next to the curve or point; use legends that require back-and-forth lookup sparingly (Tufte, 2001).
+- Compare multiple groups with small multiples, on the same scale and with the same palette (Tufte, 2001).
+- Three checks: shrink to single-column width, convert to grayscale, squint from afar—can the information still be read? Do red–green pairs remain distinguishable under a color-blindness simulation? (Rougier et al., 2014)
+- Caption in four points: what is drawn, how it was produced (n, meaning of error bars), the conclusion in one sentence, and the necessary statistics (Rougier et al., 2014; Weissgerber et al., 2015).
+- Axes: bar charts start at zero; line charts do not use truncated axes to manufacture a trend [Experience]; error bars state whether they are standard deviation, standard error, or confidence interval [Experience].
+- Reproducible: figures are generated by scripts from raw data; to change a figure, change only the code (Sandve et al., 2013).
 
-**表**
-- 图给人看模式，表给人查精确值；同一份数据不要图和表各来一遍【经验】。
-- 三线表、少竖线；列标题带单位；小数位数统一，只保留有意义的位数【经验】。
-- 表题/表注第一句也写结论，不写“表 1 实验数据” (Alley, 2018)。
+**Tables**
+- Figures show patterns; tables let people look up exact values; do not present the same data once as a figure and once as a table [Experience].
+- Three-line tables, few vertical rules; column headings carry units; decimal places consistent, keeping only meaningful digits [Experience].
+- The first sentence of the table title/note also states the conclusion, not “Table 1: Experimental data” (Alley, 2018).
 
-**幻灯片：组会、答辩、学术报告**
-- 每页一个观点：标题写结论（“方法 B 在 X 上比基线快 2 倍”），不写标签（“结果”）(Bourne, 2007; Mensh & Kording, 2017)。
-- 用图不用字：讲稿在嘴上，不在屏幕上 (Bourne, 2007)。
-- 开场两页把五格讲完：问题、为什么重要、我们做了什么、发现了什么 (Peyton Jones, 2016)。
-- 演练并计时；准备 1 分钟、5 分钟、15 分钟三个版本；每页想好一个可能被问的问题 (Bourne, 2007)。
-- 备份页：方法细节与额外结果放最后，被问到再翻【经验】。
-- 被问住：不知道就说不知道，记下来会后补；不要和提问者争【经验】。
-- 组会 vs 答辩：组会讲进展，目标是要反馈；答辩讲已完成的工作，目标是证明它成立【经验】。
+**Slides: group meetings, thesis defenses, academic talks**
+- One point per slide: the title states the conclusion (“Method B is 2× faster than the baseline on X”), not a label (“Results”) (Bourne, 2007; Mensh & Kording, 2017).
+- Figures, not words: the script is in your mouth, not on the screen (Bourne, 2007).
+- The first two slides cover the five slots: the problem, why it matters, what we did, what we found (Peyton Jones, 2016).
+- Rehearse and time yourself; prepare 1-minute, 5-minute, and 15-minute versions; for each slide, think of one question you might be asked (Bourne, 2007).
+- Backup slides: put method details and extra results at the end and turn to them if asked [Experience].
+- Stumped: say you do not know, write it down and follow up after the talk; do not argue with the questioner [Experience].
+- Group meeting vs thesis defense: a group meeting reports progress and aims for feedback; a defense presents completed work and aims to show that it holds [Experience].
 
-**海报**
-- 一个核心信息；标题写结论；一张主图；布局按“目的—方法—结果—结论” (Erren & Bourne, 2007)。
-- 留白：装不下就删，不缩字号 (Erren & Bourne, 2007)。
-- 准备 30 秒与 2 分钟两个口头版本；全文二维码是补充不是主体【经验】。
+**Posters**
+- One core message; the title states the conclusion; one main figure; layout “objective—methods—results—conclusion” (Erren & Bourne, 2007).
+- White space: if it does not fit, cut it; do not shrink the font (Erren & Bourne, 2007).
+- Prepare 30-second and 2-minute spoken versions; a QR code to the full text is a supplement, not the main body [Experience].
 
-**讲故事的顺序（开场到结尾）**
-- 开场（1–2 页）：问题是什么、为什么重要、我们的结论是什么 (Peyton Jones, 2016; Schimel, 2012)。
-- 背景（1–2 页）：别人做到哪、缺口在哪；只讲到能引出你的问题 (Glasman-Deal, 2010)。
-- 方法（1–2 页）：核心洞见用一张图讲清；细节放备份页 (Peyton Jones, 2016)。
-- 结果（主体）：按证据链一页一个 claim，图在前文字在后 (Bourne, 2007; Mensh & Kording, 2017)。
-- 结尾：意义、局限、下一步；回到开场的问题，首尾呼应【经验】。
+**The storytelling order (opening to close)**
+- Opening (1–2 slides): what the problem is, why it matters, what our conclusion is (Peyton Jones, 2016; Schimel, 2012).
+- Background (1–2 slides): how far others have got, where the gap is; stop where it leads into your question (Glasman-Deal, 2010).
+- Method (1–2 slides): explain the core insight with one figure; put details on backup slides (Peyton Jones, 2016).
+- Results (the body): one claim per slide along the evidence chain, figure first and text after (Bourne, 2007; Mensh & Kording, 2017).
+- Closing: significance, limitations, next steps; return to the opening question so the ends meet [Experience].
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common claim | How the field sees it | Basis |
 |---|---|---|
-| 图越花哨越能吸引注意 | 每一滴墨水都该呈现数据；装饰删掉信息不减 | (Tufte, 2001; Rougier et al., 2014) |
-| 均值柱状图+误差线是标准画法 | 小样本会掩盖分布和离群值，应展示个体数据点 | (Weissgerber et al., 2015) |
-| 图读者自己会看，不用解释 | 图要脱离正文独立读懂，图注首句是结论 | (Rougier et al., 2014; Alley, 2018) |
-| 报告就把论文各节念一遍 | 报告围绕听众带走的一条信息；用图不用字 | (Bourne, 2007) |
-| PPT 上字越多越保险 | 每页只讲一件事，讲稿在嘴上 | (Bourne, 2007) |
-| 按做研究的时间顺序讲最自然 | 先给问题和结论，再给证据 | (Peyton Jones, 2016) |
-| 海报就是把论文缩印成一张 | 海报是 30 秒版本：一个核心信息、清晰标题与图、留白 | (Erren & Bourne, 2007) |
-| 讲得越多显得工作量越大 | 删掉与主线无关的细节；听众只带走一条信息 | (Peyton Jones, 2016; Bourne, 2007) |
-| 红绿对比最清楚 | 红绿对色盲不友好；区别不要只靠颜色 | (Rougier et al., 2014) |
-| 没做完的工作不能上组会 | 组会的目的就是拿反馈；没做完正好问方向 | 【经验】 |
-| 图注写“图 1: 实验结果”就行 | 图注要自足：画了什么、怎么来的、结论 | (Rougier et al., 2014) |
+| The fancier the figure, the more attention it draws | Every drop of ink should present data; deleting decoration loses no information | (Tufte, 2001; Rougier et al., 2014) |
+| Mean bar chart + error bars is the standard way | With small samples it hides the distribution and outliers; show the individual data points | (Weissgerber et al., 2015) |
+| Readers will figure the figure out on their own; no explanation needed | Figures must be readable without the main text, and the caption's first sentence is the conclusion | (Rougier et al., 2014; Alley, 2018) |
+| A talk is reading each section of the paper aloud | A talk centers on the one message the audience takes away; figures, not words | (Bourne, 2007) |
+| More text on the slide is safer | One point per slide; the script is in your mouth | (Bourne, 2007) |
+| Telling it in the chronological order of the research is most natural | Give the question and conclusion first, then the evidence | (Peyton Jones, 2016) |
+| A poster is the paper shrunk onto one page | A poster is a 30-second version: one core message, clear title and figure, white space | (Erren & Bourne, 2007) |
+| Covering more shows more work | Cut details unrelated to the throughline; the audience takes away one message | (Peyton Jones, 2016; Bourne, 2007) |
+| Red–green contrast is clearest | Red–green is unfriendly to color-blind readers; do not rely on color alone | (Rougier et al., 2014) |
+| Unfinished work cannot go to a group meeting | The point of a group meeting is feedback; unfinished work is exactly when to ask about direction | [Experience] |
+| A caption of “Figure 1: Experimental results” is enough | Captions must be self-contained: what is drawn, how it was produced, the conclusion | (Rougier et al., 2014) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **Tufte 的极简主义过不过头**（有争议）：Tufte (2001) 主张极简坐标轴与高数据墨水比；批评者认为过度极简
-  牺牲第一眼的可理解性；现代实践倾向“干净但不牺牲标签与坐标” (Rougier et al., 2014)。
-- **均值柱状图该不该禁**（有争议）：Weissgerber et al. (2015) 主张小样本直接展示个体数据点；大样本汇总
-  或版面有限时，汇总统计图表仍有位置。区别在样本量与读者要回答的问题。
-- **报告该不该套模板**（实践争议）：Bourne (2007) 的经验规则适合大多数报告；听众是同一小圈子（组会）时
-  可以省略背景、直接进结果【经验】。
-- **可复现图表与交互图**（前沿）：可复现的图表管线（脚本/环境/数据）在计算领域已成习惯 (Sandve et al., 2013)，
-  但期刊与会议的统一要求尚未形成【经验】；交互式可视化不在 Rougier et al. (2014) 的覆盖范围。
+- **Is Tufte's minimalism too much?** (contested): Tufte (2001) argues for minimal axes and a high data-ink ratio; critics hold that over-minimalism sacrifices first-glance comprehensibility; modern practice leans toward “clean without sacrificing labels and axes” (Rougier et al., 2014).
+- **Should mean bar charts be banned?** (contested): Weissgerber et al. (2015) argue for showing individual data points directly with small samples; with large samples or limited space, summary-statistic charts still have a place. The difference lies in the sample size and the question the reader needs to answer.
+- **Should talks follow a template?** (practical dispute): Bourne (2007)'s rules of thumb fit most talks; when the audience is the same small circle (a group meeting), background can be skipped and the talk can go straight to results [Experience].
+- **Reproducible figures and interactive figures** (frontier): reproducible figure pipelines (scripts/environment/data) are already customary in computing (Sandve et al., 2013), but unified journal and conference requirements have not yet formed [Experience]; interactive visualization is outside Rougier et al. (2014)'s scope.
 
-## 引用边界
+## Citation boundaries
 
-- Tufte (2001)：经典视觉设计著作；部分极端主张（如极简坐标轴）有争议；不涉及交互式可视化。
-- Rougier et al. (2014)：面向科研图表的经验性 Ten Simple Rules；不含交互式可视化。
-- Weissgerber et al. (2015)：基于生物医学期刊的图表审查，面向小样本实验；大样本汇总值仍有位置。
-- Erren & Bourne (2007)：经验性 Ten Simple Rules；不同会议的尺寸规范不同。
-- Bourne (2007)：经验性 Ten Simple Rules。
-- Alley (2018)：以工程技术写作为例；覆盖论文、报告、提案等文体。
-- Mensh & Kording (2017)：面向实验/计算科学的论文结构建议，不是幻灯片规范。
-- Peyton Jones（2016 年）：面向计算机科学论文的演讲。
-- Schimel (2012)：面向生态/自然科学；“故事”不等于编造叙事。
-- Sandve et al. (2013)：面向计算科学，侧重技术实践；不覆盖实验记录的全部。
+- Tufte (2001): a classic visual-design work; some extreme claims (such as minimal axes) are contested; does not cover interactive visualization.
+- Rougier et al. (2014): experience-based Ten Simple Rules for scientific figures; does not cover interactive visualization.
+- Weissgerber et al. (2015): a figure audit of biomedical journals, aimed at small-sample experiments; summary values still have a place for large samples.
+- Erren & Bourne (2007): experience-based Ten Simple Rules; size rules differ by conference.
+- Bourne (2007): experience-based Ten Simple Rules.
+- Alley (2018): uses engineering and technical writing as examples; covers papers, reports, proposals, and other genres.
+- Mensh & Kording (2017): paper-structure advice for experimental/computational science, not a slide standard.
+- Peyton Jones (2016): a talk aimed at computer science papers.
+- Schimel (2012): aimed at ecology/natural sciences; “story” does not mean fabricating narrative.
+- Sandve et al. (2013): aimed at computational science, focused on technical practice; does not cover all experimental records.

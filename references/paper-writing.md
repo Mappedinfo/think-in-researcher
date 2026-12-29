@@ -1,156 +1,117 @@
-# 论文写作：把一项工作写成一篇读者能读懂、能接受的论文
+# Paper writing: Turning a study into a paper readers can understand and accept
 
-回答「论文怎么搭结构」「摘要、引言、方法与结果各写什么」「句子太绕怎么办」「写不动怎么办」这类问题。
-写论文或改学生的稿子时读。语言的通俗化与黑话清理见 `plain-language.md`；图与报告见 `figures-and-talks.md`；
-写作日程与拖延见 `research-life.md`。
+Answers questions such as “How should a paper be structured?”, “What goes in the abstract, introduction, methods, and results?”, “What if my sentences are too convoluted?”, and “What if I cannot get writing done?” Read it when writing a paper or revising a student's draft. For plain language and clearing jargon, see `plain-language.md`; for figures and talks, see `figures-and-talks.md`; for writing schedules and procrastination, see `research-life.md`.
 
-## 核心观点
+## Core claims
 
-1. **论文不是研究过程的流水账，而是论证一个主张的文本；先定主张，再定结构。** Mensh & Kording (2017)
-   的“一篇论文只讲一件事”：按“背景—问题—方法—结果—意义”组织一条主线，每段只承担一个功能。
-   Whitesides (2004) 要求动笔前先回答四个问题：问题是什么、为什么重要、解决方案是什么、证据是什么。
-   Schimel (2012) 先定“问题—结果—意义”的故事线，再写句子。推论很硬：**一句话说不清贡献，
-   问题不在文笔，在研究还没想清楚。**（证据强度：多本写作指南一致的实践共识。）
+1. **A paper is not a running log of the research process but a text arguing one claim; fix the claim first, then the structure.** Mensh & Kording (2017)'s “one paper tells one story”: organize one throughline as “background–problem–method–result–significance,” with each paragraph serving one function. Whitesides (2004) asks writers to answer four questions before starting: What is the problem? Why is it important? What is the solution? What is the evidence? Schimel (2012) fixes the “problem–result–significance” storyline before writing sentences. The corollary is hard: **if you cannot state the contribution in one sentence, the problem is not your prose; the research is not thought through.** (Evidence strength: practitioner consensus across several writing guides.)
 
-2. **实验论文的默认骨架是 IMRaD（引言—方法—结果—讨论），但真正要记住的是每一节的修辞功能。**
-   Glasman-Deal (2010) 把论文拆成功能：引言建立“缺失”与目标，方法说明可信度，结果只报告发现，
-   讨论解释意义与局限。Alley (2018) 补上第一步：先分析读者、目的与场合，再决定详略与结构。
-   读者带着对该节的预期来读，写不对功能他就找不到东西：引言不是背景综述，方法不是实验日记，
-   结果不是数据清单，讨论不是结果复述。
+2. **The default skeleton for an experimental paper is IMRaD (introduction–methods–results–discussion), but what really matters is the rhetorical function of each section.** Glasman-Deal (2010) breaks the paper into functions: the introduction establishes a “gap” and a goal, the methods establish credibility, the results report findings only, and the discussion explains significance and limitations. Alley (2018) adds the first step: analyze the reader, purpose, and occasion before deciding detail and structure. Readers come with expectations for each section; if you write the wrong function, they cannot find what they need: the introduction is not a background review, the methods are not an experiment diary, the results are not a data list, and the discussion is not a restatement of results.
 
-3. **摘要是一篇论文里读得最多、写的人最不肯花时间的部分：它必须独立讲清做了什么、发现了什么、所以呢。**
-   四格各要有话：缺口、做法、关键结果、意义或适用条件；每句都要有信息 (Mensh & Kording, 2017)。
-   Schimel (2012) 把摘要与标题看作故事线的最浓缩表达。最常见的毛病是只报动作不报发现——
-   “本文研究了……”读完不知道结论是什么。
+3. **The abstract is the most-read part of a paper and the part writers least want to spend time on: it must independently say what was done, what was found, and so what.** Each of four slots needs content: gap, approach, key result, significance or conditions of applicability; every sentence must carry information (Mensh & Kording, 2017). Schimel (2012) treats the abstract and title as the most compressed expression of the storyline. The most common flaw is reporting actions without findings—“This paper studies…” leaves the reader not knowing the conclusion.
 
-4. **段落是论证单元：段首句就是这一段的判断，后面每句都服务于它。** Mensh & Kording (2017) 建议
-   每段第一句点出该段要点；Gopen & Swan (1990) 的“话题—评论”结构说明，段首的位置告诉读者这一段在谈什么。
-   检验法：只读每段第一句，应该能读出全文骨架；读不出来，段落结构要改。
+4. **A paragraph is a unit of argument: its first sentence is the paragraph's judgment, and every sentence after it serves that judgment.** Mensh & Kording (2017) recommend that the first sentence of each paragraph state its point; Gopen & Swan (1990)'s “topic–comment” structure shows that the opening position tells the reader what the paragraph is about. Test: read only the first sentence of each paragraph; you should be able to read the skeleton of the whole paper. If you cannot, the paragraph structure needs to change.
 
-5. **句子要让读者省力：旧信息在前、新信息在后，主语和动词靠近，最想让人记住的信息放句尾。**
-   Gopen & Swan (1990) 的出发点是读者按句子结构、而不是按作者意图理解：把已知信息放句首、
-   要强调的新信息放句尾，让主语与动词靠近。Pinker (2014) 把这叫作“经典风格”，并指出名词化是学术腔的
-   主要来源。具体替换见 `plain-language.md`。
+5. **Sentences should save the reader effort: old information first, new information last, subject close to verb, and the information you most want remembered at the end.** Gopen & Swan (1990) start from the reader understanding by sentence structure rather than by author intent: put known information first, emphasized new information last, and keep subject and verb close. Pinker (2014) calls this the “classic style” and points out that nominalization is the main source of academese. For specific replacements, see `plain-language.md`.
 
-6. **写得多不如删得狠：初稿是给自己想的，第二稿才是给读者读的。** Strunk & White (2000) 把
-   “省略不必要的词”当作清晰的第一要务：删冗词、用主动语态、把相关的话放在一起。Becker (2007) 指出
-   学术写作的障碍多半不是技巧，而是“必须一次写对”的完美主义——先把想法倒出来，再改。
+6. **Cutting hard beats writing more: the first draft is for thinking to yourself; the second draft is for the reader.** Strunk & White (2000) make “omit needless words” the first rule of clarity: cut redundant words, use the active voice, and put related words together. Becker (2007) points out that the obstacles to academic writing are mostly not technique but the perfectionism of “it must be right the first time”—pour the ideas out first, then revise.
 
-7. **结构先于句子：先搭提纲与故事线，再写段落，最后抛光。** 先写引言和结论、再写方法，从“问题—洞见—结果”
-   三句话出发 (Peyton Jones, 2016)；Glasman-Deal (2010) 要求先写每节的功能句再填细节。
-   改结构的成本远低于改句子，别在一个站不住的结构上打磨句子。
+7. **Structure before sentences: build the outline and storyline first, then write paragraphs, then polish.** Write the introduction and conclusion before the methods, starting from the three sentences “problem–insight–result” (Peyton Jones, 2016); Glasman-Deal (2010) asks you to write each section's function sentence before filling in details. Changing structure costs far less than changing sentences; do not polish sentences on top of a structure that does not stand.
 
-8. **写作是按日程发生的，不是等灵感来了才写。** Silvia (2018) 的核心处方：固定写作时间、
-   用写作小组与记录维持产出，把“找时间写”换成“排时间写”；Becker (2007) 同调：把写作当日常手艺。
-   没写完的论文比写坏的多。（证据强度：实践者经验。）
+8. **Writing happens on a schedule; it does not wait for inspiration.** Silvia (2018)'s core prescription: fixed writing times, writing groups and records to sustain output, and replacing “finding time to write” with “scheduling time to write”; Becker (2007) agrees: treat writing as a daily craft. More papers go unfinished than get written badly. (Evidence strength: practitioner experience.)
 
-9. **论文是写给忙碌同行的：读者不知道你昨天干了什么，只读得到你写下的字。** Whitesides (2004)
-   说结构应让读者尽快抓住贡献，而不是按时间记录工作流程。Peyton Jones 在 2016 年的演讲里把目标说成
-   “让读者接受一个想法”：用具体例子解释核心洞见，删掉与主线无关的细节。所以每一处背景、定义、符号，
-   都假设读者第一次读到。
+9. **A paper is written for busy colleagues: the reader does not know what you did yesterday, only what you wrote.** Whitesides (2004) says the structure should let the reader grasp the contribution as quickly as possible, not record the workflow chronologically. In his 2016 talk, Peyton Jones states the goal as “get the reader to accept an idea”: explain the core insight with a concrete example, and cut details unrelated to the throughline. So assume every piece of background, definition, and notation is being read for the first time.
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-**从零写一篇论文：先定贡献，再搭骨架**
-- 动笔前写三句话：问题是什么、洞见是什么、结果是什么 (Peyton Jones, 2016)；四问版本是「问题、为什么重要、
-  解法、证据」(Whitesides, 2004)。写不出来就先别写正文，回去补研究【经验】。
-- 用“问题—结果—意义”写一段故事线，和导师/合作者对一遍再展开 (Schimel, 2012)。
-- 先写标题、摘要、引言、结论，再写方法与结果 (Peyton Jones, 2016)；每节先写功能句再填细节 (Glasman-Deal, 2010)。
-- 图先于结果：主图定了，结果部分的叙述顺序就定了【经验】（见 `figures-and-talks.md`）。
-- 方法节按“可复现”标准写：数据来源、软件版本、关键参数、随机种子、评价方式写全 (Sandve et al., 2013;
-  Pineau et al., 2021)。这既是为审稿人，也是为几个月后的自己【经验】。
+**Writing a paper from scratch: fix the contribution, then build the skeleton**
+- Before drafting, write three sentences: what is the problem, what is the insight, what is the result (Peyton Jones, 2016); the four-question version is “problem, why it matters, solution, evidence” (Whitesides, 2004). If you cannot, do not write the body yet—go back and do more research [Experience].
+- Write a one-paragraph storyline with “problem–result–significance,” check it with your advisor/collaborators, then expand (Schimel, 2012).
+- Write the title, abstract, introduction, and conclusion first, then the methods and results (Peyton Jones, 2016); for each section, write the function sentence first, then fill in details (Glasman-Deal, 2010).
+- Figures before results: once the main figure is set, the narrative order of the results section is set [Experience] (see `figures-and-talks.md`).
+- Write the methods section to a “reproducible” standard: data sources, software versions, key parameters, random seeds, and evaluation methods all stated (Sandve et al., 2013; Pineau et al., 2021). This is for reviewers and for yourself a few months later [Experience].
 
-**摘要：独立讲清贡献**
-- 四格各要一句：缺口（1–2 句）→ 我们做了什么（1 句）→ 关键结果（2–3 句，带方向和幅度）→ 意义或适用条件
-  （1–2 句）(Mensh & Kording, 2017; Schimel, 2012)。
-- 每条结果给“方向 + 幅度 + 对照”：在什么指标上、比谁、好多少；数字必须来自正文 (Alley, 2018)。
-- 删掉只报动作不报发现的句子：“本文研究了……”“我们探讨了……”要么写出发现，要么删 (Zhang, 2014)。
-- 把摘要单独拿给同领域但不熟你工作的人读，请他复述“做了什么、发现了什么、为什么重要”；
-  复述错的地方就是没写清的地方【经验】。
-- 摘要最后写、反复改；摘要定稿后回头对齐引言末段与结论 (Mensh & Kording, 2017)。
+**The abstract: state the contribution independently**
+- One sentence for each of four slots: gap (1–2 sentences) → what we did (1 sentence) → key results (2–3 sentences, with direction and magnitude) → significance or conditions of applicability (1–2 sentences) (Mensh & Kording, 2017; Schimel, 2012).
+- Give each result “direction + magnitude + comparison”: on what metric, compared with what, by how much; numbers must come from the body (Alley, 2018).
+- Delete sentences that report actions without findings: “This paper studies…” or “We explored…” should either state the finding or be cut (Zhang, 2014).
+- Give the abstract alone to someone in the field who does not know your work and ask them to restate “what was done, what was found, why it matters”; where they restate it wrongly is where it is not clear [Experience].
+- Write the abstract last and revise it repeatedly; once it is final, go back and align the last paragraph of the introduction and the conclusion with it (Mensh & Kording, 2017).
 
-**引言：从领域收到缺口，再收到本文**
-- 四步：领域背景 → 已有工作 → 缺口 → 本文目标与贡献 (Glasman-Deal, 2010)。
-- 背景每段问一次“那又怎样”；答不出就删 (Booth et al., 2016)。
-- 末段给贡献清单：每条贡献对应正文哪一节、哪张图，让审稿人核对得上【经验】。
-- “本文结构如下”可以写一句，但别拿它替代贡献句【经验】。
+**The introduction: narrow from the field to the gap, then to this paper**
+- Four steps: field background → prior work → gap → this paper's goal and contribution (Glasman-Deal, 2010).
+- Ask “so what” of every background paragraph; if you cannot answer, cut it (Booth et al., 2016).
+- End with a contribution list: each contribution points to the section and figure in the body so reviewers can check it [Experience].
+- A sentence of “The paper is organized as follows” is fine, but do not let it replace the contribution sentence [Experience].
 
-**方法与结果**
-- 方法写“输入—步骤—评价”，不写时间线；目的是让读者相信并复现 (Whitesides, 2004; Glasman-Deal, 2010)。
-- 结果只报告发现，解释留给讨论 (Glasman-Deal, 2010)；每小节首句先给这一节的判断 (Mensh & Kording, 2017)。
-- 文字说“看出什么”，图给证据；同一信息不要在图、表、正文里各说一遍 (Alley, 2018)。
-- 每个数字都能追到原始数据或日志；报告不确定性与样本量 (Kass et al., 2016)。
+**Methods and results**
+- Write the methods as “input–steps–evaluation,” not a timeline; the goal is to make readers believe and reproduce (Whitesides, 2004; Glasman-Deal, 2010).
+- Results report findings only; interpretation belongs in the discussion (Glasman-Deal, 2010); the first sentence of each subsection gives that subsection's judgment (Mensh & Kording, 2017).
+- Text says “what to see,” figures give the evidence; do not say the same thing in a figure, a table, and the text (Alley, 2018).
+- Every number can be traced to raw data or logs; report uncertainty and sample size (Kass et al., 2016).
 
-**讨论与结论**
-- 顺序：重述主要发现（1 段）→ 解释为什么 → 与已有工作比较（一致/不一致）→ 局限 → 意义与下一步
-  (Glasman-Deal, 2010; Mensh & Kording, 2017)。
-- 局限要具体到条件和后果：“在 X 条件下不成立，因为 Y”；不写“时间有限”这类套话【经验】。
-- 结论回答引言提出的问题；首尾不呼应，审稿人会追问【经验】。
+**Discussion and conclusion**
+- Order: restate the main finding (1 paragraph) → explain why → compare with prior work (consistent/inconsistent) → limitations → significance and next steps (Glasman-Deal, 2010; Mensh & Kording, 2017).
+- Make limitations specific to conditions and consequences: “It fails under X because Y”; do not write stock phrases like “time was limited” [Experience].
+- The conclusion answers the question the introduction posed; if the opening and closing do not echo each other, reviewers will press [Experience].
 
-**句子与段落：让读者省力**
-- 改句三步：找到主语和动词 → 把它们拉到一起 → 旧信息放句首、新信息放句尾 (Gopen & Swan, 1990; Pinker, 2014)。
-- 每段第一句是这一段的判断，最后一句是落点；段与段之间用旧信息衔接 (Gopen & Swan, 1990)。
-- 把名词化的动词还原（“进行了分析”→“分析了”），删掉不承担信息的形容词副词
-  (Strunk & White, 2000; Pinker, 2014)。
-- 自查：只读每段第一句，应能读出全文骨架 (Mensh & Kording, 2017)。
+**Sentences and paragraphs: save the reader effort**
+- Three steps to revise a sentence: find the subject and verb → bring them together → old information first, new information last (Gopen & Swan, 1990; Pinker, 2014).
+- The first sentence of each paragraph is its judgment; the last is its landing point; connect paragraphs with old information (Gopen & Swan, 1990).
+- Restore nominalized verbs (“conducted an analysis” → “analyzed”) and cut adjectives and adverbs that carry no information (Strunk & White, 2000; Pinker, 2014).
+- Self-check: read only the first sentence of each paragraph; you should see the skeleton of the paper (Mensh & Kording, 2017).
 
-**修改与删字**
-- 顺序：先改结构 → 再改段落 → 再改句子 → 最后改词；别在错的结构上抛光句子 (Peyton Jones, 2016; Schimel, 2012)。
-- 初稿写完放一夜再看；第二稿只做一件事：每段删一句、每句删一词 (Becker, 2007; Strunk & White, 2000)。
-- 逐段问“删掉这段，读者会丢掉什么”；答不出就删——这是“删掉与主线无关细节”的用法 (Peyton Jones, 2016)。
-- 找一位不同方向的读者读摘要与引言，把卡住的地方标出来【经验】。
+**Revising and cutting words**
+- Order: structure first → then paragraphs → then sentences → then words; do not polish sentences on the wrong structure (Peyton Jones, 2016; Schimel, 2012).
+- Let the first draft sit overnight before reading it; for the second draft do one thing only: cut one sentence per paragraph and one word per sentence (Becker, 2007; Strunk & White, 2000).
+- Ask of each paragraph “If I cut this paragraph, what would the reader lose?” If you cannot answer, cut it—this is how you “cut details unrelated to the throughline” (Peyton Jones, 2016).
+- Find a reader from a different area to read the abstract and introduction and mark where they get stuck [Experience].
 
-**写不动、拖延**
-- 把“找时间写”改成“排时间写”：固定时段、固定地点、写作小组、记录字数或时长 (Silvia, 2018)。
-- 放下“必须一次写对”：初稿可以烂，烂初稿才改得出好稿 (Becker, 2007)。
-- 段落写不动就先写 bullet 提纲，整节写不动就换一节写【经验】。
+**Not writing, procrastination**
+- Replace “finding time to write” with “scheduling time to write”: fixed time, fixed place, a writing group, and tracking words or hours (Silvia, 2018).
+- Drop “it must be right the first time”: a bad first draft is fine; only a bad first draft can become a good paper (Becker, 2007).
+- If a paragraph will not come, write a bullet outline first; if a section will not come, switch to another section [Experience].
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common claim | How the field sees it | Basis |
 |---|---|---|
-| 论文按做实验的时间顺序写 | 论文按论证顺序写；方法节不是实验日记 | (Whitesides, 2004) |
-| 摘要最后凑几句就行 | 摘要要独立讲清贡献，是读者与审稿人的第一入口 | (Mensh & Kording, 2017; Schimel, 2012) |
-| 背景写得越多越显功底 | 引言到缺口为止，每段服务于“为什么需要这篇” | (Glasman-Deal, 2010) |
-| 结果里顺带解释一下意义 | 结果只报告发现，解释留给讨论 | (Glasman-Deal, 2010) |
-| 写得好 = 句子华丽 | 清晰是省读者力气：旧信息在前、新信息在句尾 | (Gopen & Swan, 1990; Pinker, 2014) |
-| 先把每句写到完美再往下写 | 先写出来再改；“必须一次写对”是写作障碍的根源 | (Becker, 2007) |
-| 英文论文的长难句显得专业 | 删冗词、用主动语态和具体词 | (Strunk & White, 2000; Sword, 2012) |
-| 没有灵感或整块时间就写不了 | 写作靠日程，不靠灵感 | (Silvia, 2018) |
-| 讨论把结论重复一遍就行 | 讨论要解释、比较、给局限与适用条件 | (Glasman-Deal, 2010; Mensh & Kording, 2017) |
-| “首次”“填补空白”这类词能加分 | 审稿人看具体差别与证据，夸张反而被盯住 | (Alley, 2018; Sword, 2012) |
-| 初稿写成什么样就交什么样 | 初稿是工作稿，交付前要为读者重写 | (Becker, 2007) |
+| The paper is written in the chronological order of the experiments | The paper is written in the order of the argument; the methods section is not an experiment diary | (Whitesides, 2004) |
+| A few sentences tacked on at the end will do for the abstract | The abstract must state the contribution independently; it is the reader's and reviewer's first entry point | (Mensh & Kording, 2017; Schimel, 2012) |
+| More background shows more scholarship | The introduction stops at the gap; every paragraph serves “why this paper is needed” | (Glasman-Deal, 2010) |
+| It is fine to explain the significance in passing in the results | Results report findings only; interpretation belongs in the discussion | (Glasman-Deal, 2010) |
+| Good writing = ornate sentences | Clarity means saving the reader effort: old information first, new information last | (Gopen & Swan, 1990; Pinker, 2014) |
+| Make every sentence perfect before moving on | Write it down first, then revise; “it must be right the first time” is the root of writing blocks | (Becker, 2007) |
+| Long, complex sentences in English papers look professional | Cut redundant words; use active voice and concrete words | (Strunk & White, 2000; Sword, 2012) |
+| You cannot write without inspiration or a big block of time | Writing runs on a schedule, not inspiration | (Silvia, 2018) |
+| The discussion just repeats the conclusion | The discussion should explain, compare, and state limitations and conditions of applicability | (Glasman-Deal, 2010; Mensh & Kording, 2017) |
+| Words like “first” and “fills a gap” add points | Reviewers look for specific differences and evidence; exaggeration draws scrutiny | (Alley, 2018; Sword, 2012) |
+| Submit the first draft as it comes out | The first draft is a working draft; rewrite it for the reader before delivery | (Becker, 2007) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **“故事”会不会滑向包装**（有争议）：Schimel (2012) 主张用故事线组织论文；反对意见担心 storytelling
-  鼓励把结果讲得比证据更顺。折中：故事线是组织手段，只讲证据支持的那条线，不编叙事【经验】。
-- **IMRaD 是不是唯一正确结构**（有争议）：实验论文默认 IMRaD；理论、系统、综述与人文学科各有结构。
-  Glasman-Deal (2010) 的“按节的功能写”比记 IMRaD 字母顺序更通用。
-- **写作是天赋还是可训练技能**：实践者文献一致认为写作靠日程与修改 (Silvia, 2018; Becker, 2007)，
-  但实证研究少，属于经验共识。
-- **被动语态**（传统规范已修正）：Strunk & White (2000) 传统上倾向主动语态；现代文体学认为被动在方法节
-  有合理位置。判断标准是信息流 (Gopen & Swan, 1990)，不是语态本身。
-- **AI 辅助写作**（前沿，初步）：用模型改语法、压缩冗余是低风险用法；让模型代写贡献与论证会引入套话
-  (Kobak et al., 2025)，学术规范尚未统一【经验】。详见 `plain-language.md`。
+- **Does “story” slide into packaging?** (contested): Schimel (2012) argues for organizing a paper with a storyline; critics worry that storytelling encourages telling results as smoother than the evidence. Compromise: the storyline is an organizing device; tell only the line the evidence supports, and do not invent narrative [Experience].
+- **Is IMRaD the only correct structure?** (contested): experimental papers default to IMRaD; theoretical, systems, review, and humanities work each have their own structures. Glasman-Deal (2010)'s “write by the function of each section” is more general than memorizing the IMRaD letter order.
+- **Is writing a talent or a trainable skill?**: practitioner literature agrees that writing depends on schedule and revision (Silvia, 2018; Becker, 2007), but there is little empirical research; this is experience-based consensus.
+- **Passive voice** (the traditional rule has been revised): Strunk & White (2000) traditionally favor the active voice; modern stylistics holds that the passive has a legitimate place in the methods section. The criterion is information flow (Gopen & Swan, 1990), not voice itself.
+- **AI-assisted writing** (frontier, preliminary): using a model to fix grammar and compress redundancy is low-risk; letting a model draft the contribution and argument introduces boilerplate (Kobak et al., 2025), and academic norms are not yet unified [Experience]. See `plain-language.md` for detail.
 
-## 引用边界
+## Citation boundaries
 
-- Gopen & Swan (1990)：基于英语修辞经验，规则是倾向性的，不是绝对语法；中文迁移的是“信息流”原则，
-  具体句法手段不同。
-- Strunk & White (2000)：20 世纪美国英语传统规范；部分规则（如禁用被动语态）已被现代文体学修正。
-- Mensh & Kording (2017)：面向实验/计算科学的论文结构建议，不是期刊格式指南。
-- Glasman-Deal (2010)：面向非英语母语者的教材，例子以理工科为主；各节功能通用，分节方式随期刊而变。
-- Schimel (2012)：面向生态/自然科学；“故事”不等于编造叙事。
-- Whitesides (2004)：个人经验，以化学/材料领域为例。
-- Peyton Jones（2016 年）：面向计算机科学论文的演讲；具体格式因领域而异。
-- Alley (2018)：以工程技术写作为例，覆盖论文、报告、提案等多种文体。
-- Sword (2012)：基于学术文本的抽样与体裁分析；“好”的标准带学科差异。
-- Becker (2007)：面向社会学/人文学者，个人化随笔式建议。
-- Silvia (2018)：面向心理学/社会科学写作者，部分建议偏个人经验。
-- Zhang (2014)：Ten Simple Rules 系列的经验性建议，非系统评价。
-- Booth et al. (2016)：面向人文社科与通用研究写作；实验操作需配合方法学文献。
-- Sandve et al. (2013)：面向计算科学，侧重技术实践；不覆盖实验记录的全部。
-- Pineau et al. (2021)：机器学习会议的报告与调查，结论以 ML 实验为主。
-- Kass et al. (2016)：Ten Simple Rules 系列，面向统计实践。
-- Kobak et al. (2025)：基于生物医学文献的词频分析；不能据此判断单篇论文是否由 LLM 撰写。
+- Gopen & Swan (1990): based on English rhetorical experience; the rules are tendencies, not absolute grammar; what transfers to Chinese is the “information flow” principle, while the specific syntactic devices differ.
+- Strunk & White (2000): a 20th-century American English traditional norm; some rules (such as banning the passive) have been revised by modern stylistics.
+- Mensh & Kording (2017): paper-structure advice for experimental/computational science, not a journal formatting guide.
+- Glasman-Deal (2010): a textbook for non-native English speakers with examples mainly from STEM; the functions of sections are general, but the division of sections varies by journal.
+- Schimel (2012): aimed at ecology/natural sciences; “story” does not mean fabricating narrative.
+- Whitesides (2004): personal experience, with examples from chemistry/materials.
+- Peyton Jones (2016): a talk aimed at computer science papers; specific formats vary by field.
+- Alley (2018): uses engineering and technical writing as examples and covers papers, reports, proposals, and other genres.
+- Sword (2012): based on sampling and genre analysis of academic texts; standards of “good” vary by discipline.
+- Becker (2007): aimed at sociologists/humanists; personal, essayistic advice.
+- Silvia (2018): aimed at psychology/social science writers; some advice leans on personal experience.
+- Zhang (2014): experience-based advice in the Ten Simple Rules series, not a systematic review.
+- Booth et al. (2016): aimed at humanities/social sciences and general research writing; experimental operations need methodological literature alongside.
+- Sandve et al. (2013): aimed at computational science, focused on technical practice; does not cover the whole of experimental record-keeping.
+- Pineau et al. (2021): a report and survey from a machine learning conference; conclusions are based mainly on ML experiments.
+- Kass et al. (2016): in the Ten Simple Rules series, aimed at statistical practice.
+- Kobak et al. (2025): a word-frequency analysis of biomedical literature; it cannot be used to judge whether an individual paper was written by an LLM.

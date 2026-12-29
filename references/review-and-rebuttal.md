@@ -1,155 +1,109 @@
-# 审稿与回复：怎么审别人的稿、怎么回审稿意见、被拒之后怎么办
+# Reviewing and responding: How to review others' papers, how to respond to reviewer comments, and what to do after a rejection
 
-回答"审稿意见怎么回""被拒了怎么办""怎么审别人的稿""投哪里""要不要申诉"这类问题。
-回复信与逐条回应的做法在这里；稿子本身怎么改、段落怎么组织见 `paper-writing.md`，实验与数据是否可信见
-`research-design.md` 与 `experiment-practice.md`。本主题引的多是 Ten Simple Rules 与综述，判断属实践共识，
-证据强度逐条标注。
+Answers questions such as “How should I respond to reviewer comments?”, “What do I do after a rejection?”, “How do I review someone else's paper?”, “Where should I submit?”, and “Should I appeal?”.
+The response letter and point-by-point reply live here; how to revise the manuscript itself and organize paragraphs is in `paper-writing.md`; whether the experiments and data are credible is in `research-design.md` and `experiment-practice.md`. This topic draws mostly on the Ten Simple Rules series and reviews; its judgments are practitioner consensus, with evidence strength marked item by item.
 
-## 核心观点
+## Core claims
 
-1. **审稿是同行之间的改进对话，不是判决。** Bourne & Korngreen (2006) 把审稿定义为帮助编辑和作者改进论文：
-   先读摘要判断贡献，再看方法是否支撑结论、证据是否充分、表述是否清楚，并给出可操作的修改建议。
-   Noble (2017) 给回复者的定位与此对称：逐条回应、先感谢、说清改了什么或为什么这样改。把审稿当"必须过关
-   的考试"，回复就变成辩护；当成"两位同行花时间读了你的稿"，回复才是对话。证据强度：实践共识（Ten Simple
-   Rules 系列是经验性指南，不是实证研究）。
+1. **Reviewing is a conversation between peers about improving a paper, not a verdict.** Bourne & Korngreen (2006) define review as helping the editor and the author improve the paper: first read the abstract to judge the contribution, then check whether the methods support the conclusions, whether the evidence is sufficient, and whether the writing is clear, and give actionable revision suggestions. Noble (2017)'s positioning for the responder is symmetric: respond point by point, thank first, and state clearly what changed or why it did not. If you treat review as “an exam you must pass,” your response becomes a defense; if you treat it as “two peers spent their time reading your paper,” the response becomes a conversation. Evidence strength: practitioner consensus (the Ten Simple Rules series is experience-based guidance, not empirical research).
 
-2. **审稿意见反映的是"读者读到的论文"，不是"你写出来的论文"；被误读，先改稿。** 读者按句子结构理解，
-   不按作者意图理解 (Gopen & Swan, 1990)。一位审稿人把结论读反，说明摘要、引言或图注给了误读的空间，
-   下一批读者也大概率会读错；回复信里解释一句有用，把正文改到不会被误读才解决。摘要与引言要能独立
-   说清贡献 (Mensh & Kording, 2017)。证据强度：阅读研究上的推论 + 【经验】。
+2. **A review reflects the paper the reader read, not the paper you wrote; if you are misread, fix the manuscript first.** Readers understand by sentence structure, not by author intent (Gopen & Swan, 1990). If one reviewer reads your conclusion backwards, your abstract, introduction, or figure caption left room for misreading, and the next batch of readers will likely misread it too; one explanatory sentence in the response letter helps, but only revising the main text so it cannot be misread solves it. The abstract and introduction must state the contribution independently (Mensh & Kording, 2017). Evidence strength: an inference from reading research + [Experience].
 
-3. **同行评审有系统性偏差，但评审问的核心问题很清楚：论文回答了它提的问题吗、证据够吗、读者读得懂吗。**
-   Lee et al. (2013) 的综述列出作者—审稿人关系、性别、机构声望、创新性偏好等偏差来源，偏差大小随领域与
-   评审形式而异。Rahman & DeBlasio (2026) 把审稿判据收成这三个问题；Bourne & Korngreen (2006) 的流程
-   （摘要判断贡献 → 方法是否支撑结论 → 证据是否充分 → 表述是否清楚）是同一套。投稿前按这三问自查，
-   等于预先做了一遍审稿。证据强度：偏差部分为实证综述，三问为实践共识。
+3. **Peer review has systematic biases, but the core questions a review asks are clear: does the paper answer the question it posed, is the evidence sufficient, and can the reader understand it.** Lee et al. (2013)'s review lists sources of bias such as author–reviewer relationships, gender, institutional prestige, and novelty preference, with the size of bias varying by field and review format. Rahman & DeBlasio (2026) compress the review criteria into these three questions; Bourne & Korngreen (2006)'s sequence (read the abstract to judge the contribution → do the methods support the conclusions → is the evidence sufficient → is the writing clear) is the same set. Checking yourself against these three questions before submission is doing a review in advance. Evidence strength: empirical review for the bias part, practitioner consensus for the three questions.
 
-4. **回复审稿意见（response to reviewers）的标准动作是对照表：逐条编号、复述关切、说明改动或理由、标出位置。**
-   Noble (2017) 的要点可以串成这条流水线；每一条都要有回应，"没有改"也要给出理由。编辑和审稿人通常是
-   按条核对，对照表让他们最省力地确认全部意见都已处理。回复信开头可放一页总述，先说最重要的三处修改，
-   其余按条展开【经验】。证据强度：实践共识。
+4. **The standard move in a response to reviewers is a point-by-point table: number each comment, restate the concern, state the change or the reason, and give the location.** Noble (2017)'s points chain into this pipeline; every comment must get a response, and “we did not change it” also needs a reason. Editors and reviewers usually check item by item, and the table makes it easiest for them to confirm that every comment has been handled. The response letter can open with a one-page summary stating the three most important changes first, then expand item by item [Experience]. Evidence strength: practitioner consensus.
 
-5. **审稿意见里最重的通常是证据链，不是措辞：分析自由度、样本与统计、可复现性。** Simmons et al. (2011)
-   演示了未披露的灵活性（何时停收数据、排除哪些样本、控制哪些变量、报告哪些因变量）足以让"显著结果"
-   变成选择的结果；Kass et al. (2016) 主张从设计出发、区分验证性与探索性分析、报告不确定性；Nosek et al.
-   (2018) 的预注册与 Sandve et al. (2013) 的复现习惯能让这类质疑在投出去之前就消失。被问到这类问题，
-   正解是补分析、报清楚或把结论限定在证据之内，而不是改措辞。证据强度：方法学共识 + 实验演示。
+5. **The heaviest part of a review is usually the evidence chain, not wording: analytic degrees of freedom, sample and statistics, reproducibility.** Simmons et al. (2011) demonstrate that undisclosed flexibility (when to stop collecting data, which samples to exclude, which variables to control, which dependent variables to report) is enough to turn a “significant result” into a product of selection; Kass et al. (2016) argue for starting from the design, distinguishing confirmatory from exploratory analysis, and reporting uncertainty; Nosek et al. (2018)'s preregistration and Sandve et al. (2013)'s reproduction habits can make such objections disappear before submission. When asked about such issues, the right response is to add analyses, report clearly, or qualify the conclusion to fit the evidence—not to reword. Evidence strength: methodological consensus + experimental demonstration.
 
-6. **选期刊/会议在写作之前：目标读者决定你解释什么、省什么。** 论文是写给忙碌同行的，结构要让读者尽快
-   抓住贡献 (Whitesides, 2004; Mensh & Kording, 2017)；Zhang (2014) 把"明确目标读者与核心贡献"列为写作
-   的第一步。先回答"这个问题是谁的、他们平时读什么"，再决定投哪里、怎么写。证据强度：实践共识。
+6. **Choosing a journal/conference comes before writing: the target reader decides what you explain and what you leave out.** A paper is written for busy peers, and the structure should let the reader grasp the contribution as quickly as possible (Whitesides, 2004; Mensh & Kording, 2017); Zhang (2014) lists “identify the target reader and the core contribution” as the first step of writing. Answer “whose question is this, and what do they usually read” before deciding where to submit and how to write. Evidence strength: practitioner consensus.
 
-7. **被拒是分布里的常见结果：它给的是对论文的反馈，不是对人和工作的判决。** 审稿带偏差 (Lee et al., 2013)，
-   同一篇稿子在不同审稿人手里结果不同【经验】；读博与研究本身有随机性与低谷 (Karpathy, 2016)。被拒之后
-   先分清"范围不合 / 质量不足 / 运气与偏见"三件事，再决定改稿还是换刊；审稿意见是免费的专家审读，
-   下一家期刊的读者很可能也会问同样的问题。证据强度：偏差综述 + 经验判断。
+7. **Rejection is a common outcome in the distribution: it is feedback on the paper, not a verdict on the person or the work.** Review is biased (Lee et al., 2013), and the same manuscript gets different outcomes with different reviewers [Experience]; a PhD and research itself have randomness and low points (Karpathy, 2016). After a rejection, first separate “out of scope / insufficient quality / luck and bias,” then decide whether to revise or change venues; reviewer comments are free expert reading, and the next journal's readers will likely ask the same questions. Evidence strength: bias review + experience-based judgment.
 
-8. **申诉（appeal）只在事实性或程序性错误时值得做；多数情况下改完再投更划算。** 审稿人把事实读错、
-   评审违反明示程序、编辑处理有明显错误，才值得走申诉渠道；纯学术分歧通常在下一家解决。这一条没有
-   正典文献支撑，属领域里通行的经验【经验】。
+8. **Appeals are worth making only for factual or procedural errors; in most cases revising and resubmitting is the better deal.** Only when a reviewer misreads facts, the review violates stated procedure, or the editor's handling is clearly wrong is the appeal channel worth using; purely academic disagreements are usually settled at the next venue. This item has no canonical literature behind it and is common practice in the field [Experience].
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-以下每条，带文献的是文献里的做法；标【经验】的是领域通行做法，没有单独文献。
+In each item below, entries with a citation are practices from the literature; those marked [Experience] are common practice in the field without a separate source.
 
-**收到审稿意见：先分类，再回信**
-- 第一遍只读不改，把刺痛的话和有用的信息分开；隔一天再处理【经验】。
-- 把每一条分成三类：必须改（证据、分析、结论边界）；可商榷（用新证据回应）；误读（指向稿件里该写清楚
-  的地方）【经验】。
-- 做一张"意见—回应—修改位置"三列表：每行写感谢、同意或不同意、理由，以及页/行 (Noble, 2017)。
-- 回复信开头一页总述：最重要的三处修改是什么、其余意见如何归类，后面逐条展开【经验】。
-- 正文改动要看得见：用修订模式或标色，让"已改"能在稿子里找到 (Noble, 2017)。
-- 不同意时，先承认对方关心的问题，再给新证据、新分析或明确的理由，语气礼貌 (Noble, 2017)；不要写
-  "审稿人显然没读懂"【经验】。
-- 两条意见互相冲突：把冲突列出来，说明你的取舍和依据，请编辑裁决【经验】。
-- 要求补实验：先判断它是否改变结论；改变结论就补，不改变就说明为什么并加一个小检查；做不了的说明
-  数据、时间或伦理限制，并把结论限定在现有证据内【经验】。
-- 每一条意见都要在回复信里出现，哪怕只写一句"已在第 X 节修改" (Noble, 2017)。
+**Receiving reviewer comments: classify first, then reply**
+- On the first pass, read without changing anything; separate the stinging remarks from the useful information; wait a day before acting [Experience].
+- Sort each comment into one of three classes: must fix (evidence, analysis, scope of the conclusion); open to discussion (answer with new evidence); misreading (points to somewhere the manuscript should state things more clearly) [Experience].
+- Build a three-column “comment–response–location of change” table: each row gives thanks, agreement or disagreement, the reason, and the page/line (Noble, 2017).
+- Open the response letter with a one-page summary: what the three most important changes are, how the remaining comments are grouped, then expand item by item [Experience].
+- Make changes visible in the text: use track changes or highlighting so “changed” can be found in the manuscript (Noble, 2017).
+- When you disagree, first acknowledge the concern the reviewer raises, then give new evidence, a new analysis, or a clear reason, in a polite tone (Noble, 2017); do not write “the reviewer clearly did not understand” [Experience].
+- When two comments conflict, lay out the conflict, state your choice and its basis, and ask the editor to adjudicate [Experience].
+- Asked to run more experiments: first judge whether it would change the conclusion; if it would, run it; if not, explain why and add a small check; if it cannot be done, state the data, time, or ethical constraints and limit the conclusion to the existing evidence [Experience].
+- Every comment must appear in the response letter, even if only with “revised in Section X” (Noble, 2017).
 
-**审别人的稿：按三个问题走，给可操作的建议**
-- 读的顺序借三遍读法：先读摘要、引言、结论判断贡献 (Keshav, 2007)；再看方法与证据是否支撑结论
-  (Bourne & Korngreen, 2006)；最后才逐行核细节。
-- 三个问题：论文回答了它提出的问题吗？证据够吗？目标读者读得懂吗？(Rahman & DeBlasio, 2026)。
-- 查证据链：对照与消融是否齐全、统计是否只报 p 值、有没有未披露的分析灵活性 (Simmons et al., 2011;
-  Kass et al., 2016)；数据与代码能否拿到 (Sandve et al., 2013)；假设与分析计划是否事先定好 (Nosek et al., 2018)。
-- 写意见：一段总体判断（接受 / 小修 / 大修 / 拒），再编号列"主要问题"（每条带位置和可操作建议），
-  最后列"次要问题" (Bourne & Korngreen, 2006; Rahman & DeBlasio, 2026)。对事不对人，避免情绪化语言。
-- 该给的肯定要给：指出优点与贡献，帮编辑判断 (Bourne & Korngreen, 2006)。
-- 常问自己：我要求的是"更好的研究"，还是"更像我会做的研究"；后者不是拒稿理由【经验】。
-- 保密与利益冲突：不转引未发表稿件，不评与自己有竞争或合作关系的稿子【经验】。
+**Reviewing someone else's paper: follow the three questions and give actionable advice**
+- Borrow the three-pass approach for reading order: read the abstract, introduction, and conclusion first to judge the contribution (Keshav, 2007); then check whether the methods and evidence support the conclusions (Bourne & Korngreen, 2006); only then check details line by line.
+- Three questions: Does the paper answer the question it posed? Is the evidence sufficient? Can the target reader understand it? (Rahman & DeBlasio, 2026).
+- Check the evidence chain: are controls and ablations complete, does the statistics report only p values, is there undisclosed analytic flexibility (Simmons et al., 2011; Kass et al., 2016); are data and code available (Sandve et al., 2013); were hypotheses and the analysis plan fixed in advance (Nosek et al., 2018).
+- Writing the review: one paragraph of overall judgment (accept / minor revision / major revision / reject), then a numbered “major issues” list (each with a location and an actionable suggestion), and finally “minor issues” (Bourne & Korngreen, 2006; Rahman & DeBlasio, 2026). Address the work, not the person; avoid emotional language.
+- Give credit where it is due: point out strengths and contributions to help the editor decide (Bourne & Korngreen, 2006).
+- Ask yourself often: am I asking for “better research” or for “research more like what I would do”? The latter is not a reason to reject [Experience].
+- Confidentiality and conflicts of interest: do not quote unpublished manuscripts, and do not review work that competes or collaborates with your own [Experience].
 
-**被拒之后：先分类，再决定改稿还是换刊**
-- 看清是编辑直接拒（desk reject，范围或格式不合）还是外审后拒稿；前者换刊，后者读意见【经验】。
-- 给自己的情绪留 24–48 小时，别在当天写申诉信或回信【经验】。
-- 列一张"下一家也会问的问题"清单：上一轮里反复出现的意见，就是必须改的；逐条回应的办法 (Noble, 2017)
-  在再投时同样适用。
-- 改稿按"能改变审稿人判断"的顺序排：证据与分析在前，措辞与格式在后；把"按降低不确定性的速度排序"
-  借用来安排修改也可以 (Steinhardt, 2018)。
-- 换刊按新读者的默认知识重写摘要与引言 (Mensh & Kording, 2017; Whitesides, 2004)；格式照新刊要求。
-- 视角：一次被拒是带噪的评审结果 (Lee et al., 2013)，不是能力鉴定；读博与研究的低谷是常态 (Karpathy, 2016)；
-  "我不懂、我很笨"的难受不等于不适合 (Schwartz, 2008)。
-- 不要一稿多投；被拒前同时投两家是学术不端【经验】。
+**After a rejection: classify first, then decide whether to revise or change venues**
+- Distinguish a desk reject (out of scope or wrong format) from a rejection after external review; with the former, change venues; with the latter, read the comments [Experience].
+- Give your emotions 24–48 hours; do not write an appeal or a reply the same day [Experience].
+- Make a list of “questions the next venue will also ask”: comments that recurred in the last round are the ones you must fix; the point-by-point response method (Noble, 2017) applies just as well when resubmitting.
+- Order revisions by what can change a reviewer's judgment: evidence and analysis first, wording and formatting later; you can also borrow “sort by how fast they reduce uncertainty” to schedule the revisions (Steinhardt, 2018).
+- When changing venues, rewrite the abstract and introduction for the new readers' default knowledge (Mensh & Kording, 2017; Whitesides, 2004); follow the new venue's format.
+- Perspective: a rejection is a noisy review outcome (Lee et al., 2013), not an assessment of ability; low points in a PhD and in research are normal (Karpathy, 2016); the distress of “I don't understand, I'm stupid” does not mean you are unsuited (Schwartz, 2008).
+- Do not submit to two venues at once; simultaneous submission before a rejection is academic misconduct [Experience].
 
-**选期刊/会议**
-- 先定贡献类型：新方法、新发现、新资源（数据/工具）、综述；不同类型对口的地方不同【经验】。
-- 读目标刊/会最近一两年的同题论文：篇幅、图数、方法深度、显著性门槛；看它收不收你这类的稿【经验】。
-- 算清代价：审稿周期、录用率、开放获取（open access）费用、预印本（preprint）与重复发表政策【经验】。
-- 问导师、师兄师姐和近两年发过的人 (desJardins, 1994)。
-- 会议重时效和可讲性，期刊重完整和严谨；先投会议再扩期刊，要看两边的政策【经验】。
+**Choosing a journal/conference**
+- Fix the contribution type first: new method, new finding, new resource (data/tool), review; different types fit different venues [Experience].
+- Read papers on the same topic in the target journal/conference from the last one or two years: length, number of figures, methodological depth, significance threshold; see whether it takes your kind of paper [Experience].
+- Work out the costs: review turnaround, acceptance rate, open access fees, preprint and duplicate-publication policies [Experience].
+- Ask your advisor, senior labmates, and people who have published there in the last two years (desJardins, 1994).
+- Conferences value timeliness and presentability, journals value completeness and rigor; submitting to a conference first and then extending to a journal depends on both policies [Experience].
 
-**申诉与再投**
-- 值得申诉的情形：审稿人把事实读错、评审违反明示程序、编辑处理有明显错误【经验】。
-- 申诉信一页以内：只列事实与证据，逐条说明，不攻击审稿人，提出具体请求（重审 / 换审稿人）【经验】。
-- 再投时按新刊重写；上一轮的正确修改保留，但不要把审稿意见当成必须全照做的清单【经验】。
-- 若新刊允许，投稿信里可简述上一轮做过哪些修改、意见如何处理【经验】。
+**Appeals and resubmission**
+- When an appeal is warranted: a reviewer misreads facts, the review violates stated procedure, or the editor's handling is clearly wrong [Experience].
+- Keep the appeal letter to one page: facts and evidence only, explained point by point, no attacks on reviewers, and a specific request (re-review / a different reviewer) [Experience].
+- When resubmitting, rewrite for the new venue; keep the correct revisions from the last round, but do not treat reviewer comments as a checklist you must follow in full [Experience].
+- If the new venue allows, the cover letter can briefly state what was changed in the last round and how the comments were handled [Experience].
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common claim | How the field sees it | Basis |
 |---|---|---|
-| 审稿人是来挑刺的 | 审稿的功能是帮编辑和作者改进论文；好意见对事、具体、可操作 | (Bourne & Korngreen, 2006) |
-| 审稿意见要全部照做 | 逐条回应不等于逐条照做；不同意的给证据和礼貌的论证 | (Noble, 2017) |
-| 审稿人读错了是审稿人水平差 | 读者按你写出的内容理解；被误读说明稿件有歧义，先改稿 | (Gopen & Swan, 1990; Mensh & Kording, 2017) |
-| 评审反正有偏见，写清楚也没用 | 偏差存在；写得清楚能压缩误读与误判的空间，也让编辑有据可依 | (Lee et al., 2013) |
-| 审稿就是查格式和拼写 | 核心是三个问题：回答了问题吗、证据够吗、读者读得懂吗 | (Rahman & DeBlasio, 2026; Bourne & Korngreen, 2006) |
-| 被拒说明工作不行 | 评审带偏差、有随机性；先分清范围、质量与运气 | (Lee et al., 2013; Karpathy, 2016) |
-| 申诉总能翻案 | 事实或程序问题才值得申诉；纯学术分歧改完再投 | 【经验】 |
-| 审稿意见都是个人偏好 | 意见要区分事实、证据与偏好；"如果是我会…"不是拒稿理由 | 【经验】 |
-| 回复信越长越有诚意 | 逐条、简短、指向修改位置，编辑和审稿人核对得最快 | (Noble, 2017) |
-| 审稿人让补实验就全补 | 先判断是否改变结论；做不了的说明限制并限定结论 | 【经验】 |
-| 先投出去再说，投哪里不重要 | 目标读者决定怎么写；选刊选会在写作之前 | (Zhang, 2014; Whitesides, 2004) |
-| 统计显著就说明结论稳 | 区分验证性与探索性分析，报告不确定性，别只报 p 值 | (Kass et al., 2016; Simmons et al., 2011) |
+| Reviewers are out to nitpick | The function of review is to help the editor and the author improve the paper; good comments are about the work, specific, and actionable | (Bourne & Korngreen, 2006) |
+| Every comment must be followed to the letter | Responding point by point is not the same as complying point by point; when you disagree, give evidence and a polite argument | (Noble, 2017) |
+| A reviewer who misreads is a bad reviewer | Readers understand what you wrote; being misread means the manuscript is ambiguous—fix the manuscript first | (Gopen & Swan, 1990; Mensh & Kording, 2017) |
+| Review is biased anyway, so writing clearly is pointless | Bias exists; clear writing shrinks the room for misreading and misjudgment and gives the editor a basis to act on | (Lee et al., 2013) |
+| Review is checking format and spelling | The core is three questions: does it answer the question, is the evidence sufficient, can the reader understand it | (Rahman & DeBlasio, 2026; Bourne & Korngreen, 2006) |
+| A rejection means the work is bad | Review is biased and noisy; first separate scope, quality, and luck | (Lee et al., 2013; Karpathy, 2016) |
+| An appeal always overturns the decision | Only factual or procedural problems are worth appealing; purely academic disagreements should be revised and resubmitted | [Experience] |
+| Reviewer comments are all personal preference | Comments must distinguish fact, evidence, and preference; “if it were me, I would…” is not a reason to reject | [Experience] |
+| A longer response letter shows more sincerity | Point by point, brief, and pointing to the place of change is fastest for the editor and reviewers to check | (Noble, 2017) |
+| When a reviewer asks for more experiments, run them all | First judge whether they would change the conclusion; if they cannot be done, state the limits and qualify the conclusion | [Experience] |
+| Submit first and figure out where later; the venue does not matter | The target reader decides how to write; choosing the venue comes before writing | (Zhang, 2014; Whitesides, 2004) |
+| Statistical significance means the conclusion is solid | Separate confirmatory from exploratory analysis, report uncertainty, and do not report only p values | (Kass et al., 2016; Simmons et al., 2011) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **评审形式（单盲、双盲、公开评审）能否减少偏差**（初步）：Lee et al. (2013) 综述的偏差来源多样；双盲
-  （double-blind）能遮住部分身份线索，但是否提高总体质量与公平性，研究报告结果不一。没有一种形式被
-  证明能消除偏差。
-- **预印本与发表后评审**（初步）：评审从"发表前的一道门"变成"发表前后的一个过程"；预注册 (Nosek et al., 2018)
-  等透明化实践带来同类变化，但对审稿与申诉制度的替代作用还没有定论。
-- **大模型参与评审与回复**（初步，【经验】）：Kobak et al. (2025) 发现 LLM 辅助写作在生物医学文献中留下
-  超额词汇（如 delve、underscore 一类词的使用频率在 ChatGPT 发布后异常上升）；用模型代写回复信同样会留下
-  可检测的套话痕迹。是否允许、如何披露，尚无规范。
-- **回复信该多强硬**（【经验】）：Noble (2017) 主张不同意也要有证据和礼貌论证；也有编辑希望作者直接照改。
-  强硬与顺从的边界没有实证依据，看编辑与期刊风格。
-- **审稿人的激励与质量**（【经验】）：审稿是志愿劳动，质量参差；如何评价、训练、认证审稿人，既无统一
-  标准也少有系统数据。
+- **Can review formats (single-blind, double-blind, open review) reduce bias?** (preliminary): Lee et al. (2013)'s review finds diverse sources of bias; double-blind review hides some identity cues, but studies differ on whether it improves overall quality and fairness. No format has been shown to eliminate bias.
+- **Preprints and post-publication review** (preliminary): review is turning from “a gate before publication” into “a process around publication”; transparency practices such as preregistration (Nosek et al., 2018) bring similar changes, but whether they can replace the review and appeal system is still unsettled.
+- **LLMs in reviewing and responding** (preliminary, [Experience]): Kobak et al. (2025) find that LLM-assisted writing leaves excess vocabulary in the biomedical literature (words such as delve and underscore rose abnormally after ChatGPT's release); using a model to draft response letters likewise leaves detectable boilerplate traces. Whether it is allowed and how to disclose it has no norm yet.
+- **How firm should a response letter be?** ([Experience]): Noble (2017) argues that disagreement still needs evidence and a polite argument; some editors prefer authors to just make the changes. The line between firmness and deference has no empirical basis and depends on the editor and the journal's style.
+- **Reviewer incentives and quality** ([Experience]): review is volunteer labor of uneven quality; how to evaluate, train, and certify reviewers has neither a common standard nor much systematic data.
 
-## 引用边界
+## Citation boundaries
 
-- Bourne & Korngreen (2006)、Noble (2017)、Rahman & DeBlasio (2026)：Ten Simple Rules 系列，实践者经验清单，
-  不是"照做就能录用"的实证证据；各刊审稿流程不同。
-- Rahman & DeBlasio (2026)：要点据标题与系列体例、未核全文；只借它"三个问题"的框架，不引申细节。
-- Lee et al. (2013)：同行评审偏差的综述（JASIST）；偏差大小随领域与评审形式而异；不能推广成"同行评审
-  不可信"。
-- Simmons et al. (2011)：用实验心理学演示与模拟说明研究者自由度；可用来问"分析是否透明"，不能据此
-  断定作者造假。
-- Kass et al. (2016)：偏统计实践与量化研究；定性或理论工作不能照搬同一套。
-- Nosek et al. (2018)：以心理学/社会科学为例；预注册不能替代好的设计，"没预注册"也不等于不可信。
-- Sandve et al. (2013)：面向计算科学的技术实践；不覆盖实验记录与湿实验的全部。
-- Keshav (2007)：三遍读法面向计算机系统论文；审稿时借的是阅读顺序，不是审稿规范。
-- Gopen & Swan (1990)：基于英语修辞；中文写作迁移原则，不照搬句法。
-- Zhang (2014)、Whitesides (2004)：写作指南里的"目标读者"，不是选择期刊的实证研究。
-- Steinhardt (2018)：作者自述的经验框架；借"按降低不确定性排序"来给修改排优先级是类推，不是实证。
-- Karpathy (2016)、Schwartz (2008)：个人博客与随笔；用来支持心态，不是关于被拒率或能力的证据。
-- Kobak et al. (2025)：基于生物医学文献的词频分析，不能据此判断单篇论文是否由 LLM 撰写。
+- Bourne & Korngreen (2006), Noble (2017), Rahman & DeBlasio (2026): Ten Simple Rules series, practitioner experience checklists, not empirical evidence that “following them gets you accepted”; review procedures differ by journal.
+- Rahman & DeBlasio (2026): key points from the title and the series format, full text not checked; only its “three questions” framework is borrowed, without extending to details.
+- Lee et al. (2013): a review of peer-review bias (JASIST); the size of bias varies by field and review format; it cannot be generalized into “peer review is untrustworthy.”
+- Simmons et al. (2011): demonstrations and simulations from experimental psychology illustrate researcher degrees of freedom; it can be used to ask “is the analysis transparent,” not to conclude that an author fabricated results.
+- Kass et al. (2016): oriented toward statistical practice and quantitative research; qualitative or theoretical work cannot copy the same set wholesale.
+- Nosek et al. (2018): examples from psychology/social science; preregistration cannot replace good design, and “not preregistered” does not mean untrustworthy either.
+- Sandve et al. (2013): technical practice for computational science; does not cover the full range of experimental records and wet-lab work.
+- Keshav (2007): the three-pass approach is aimed at computer systems papers; what reviewing borrows is the reading order, not a review standard.
+- Gopen & Swan (1990): based on English rhetoric; for Chinese writing, transfer the principles, not the syntax.
+- Zhang (2014), Whitesides (2004): “target reader” comes from writing guides, not empirical research on journal choice.
+- Steinhardt (2018): the author's own experience-based framework; borrowing “sort by reducing uncertainty” to prioritize revisions is an analogy, not empirical evidence.
+- Karpathy (2016), Schwartz (2008): personal blogs and essays; used to support mindset, not as evidence about rejection rates or ability.
+- Kobak et al. (2025): a word-frequency analysis of biomedical literature; it cannot be used to judge whether an individual paper was written by an LLM.

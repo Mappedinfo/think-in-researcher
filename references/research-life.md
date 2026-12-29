@@ -1,149 +1,107 @@
-# 科研习惯与生涯：写作日程、拖延、导师关系、合作与读博心态
+# Research habits and career: Writing schedules, procrastination, advisor relationships, collaboration, and doctoral mindset
 
-回答"总是拖怎么办""写不出来""怎么跟导师沟通""觉得自己笨、想退学""读博怎么规划""怎么跟人合作"这类问题。
-选题与方向的判断见 `choosing-problems.md`，论文结构与修改见 `paper-writing.md`，组会与报告见
-`figures-and-talks.md`。这里引的多是实践者指南、演讲与个人随笔，证据强度逐条标注。
+Answers questions such as “Why do I always procrastinate?”, “I cannot write”, “How do I communicate with my advisor?”, “I feel stupid and want to quit”, “How do I plan a PhD?”, and “How do I collaborate with people?”. For judgments about choosing a topic and direction, see `choosing-problems.md`; for paper structure and revision see `paper-writing.md`; for group meetings and talks see `figures-and-talks.md`. Most of what is cited here is practitioner guides, talks, and personal essays, with evidence strength marked item by item.
 
-## 核心观点
+## Core claims
 
-1. **写作与推进靠日程，不靠灵感。** Silvia (2018) 的核心主张：设定固定的写作时间，用写作小组与记录
-   维持产出，把"找时间写"换成"排时间写"；写作是可训练的习惯。Becker (2007) 从另一头补充：学术写作的
-   障碍多半不是技巧，而是"必须一次写对"的完美主义与身份焦虑。两条合起来：先把开写的门槛降到
-   "这一小时写一段"，再谈质量。证据强度：实践者经验（心理学写作训练指南 + 个人化随笔）。
+1. **Writing and progress depend on a schedule, not on inspiration.** Silvia (2018)'s central claim: set fixed writing times, use writing groups and records to sustain output, replace “finding time to write” with “scheduling time to write”; writing is a trainable habit. Becker (2007) adds from the other side: the obstacles to academic writing are mostly not technique but the perfectionism of “having to get it right the first time” and identity anxiety. Together: first lower the threshold for starting to “write one paragraph this hour,” then talk about quality. Evidence strength: practitioner experience (a psychology writing-training guide + a personal essay).
 
-2. **拖和写不出来，通常是标准问题或任务太大，不是意志问题。** Becker (2007) 把障碍指认在完美主义与
-   身份焦虑上；Steinhardt (2018) 建议把研究任务拆成 20 分钟到 2 小时的小块，按"单位时间最快降低
-   不确定性"排序。把"写论文"拆成"写摘要第一句""改图 2""回三条意见"，每次只面对一个能完成的小块，
-   拖延的入口就小了。证据强度：实践者经验框架。
+2. **Procrastination and inability to write are usually problems of standards or of a task that is too big, not of willpower.** Becker (2007) locates the obstacle in perfectionism and identity anxiety; Steinhardt (2018) suggests breaking research tasks into blocks of 20 minutes to 2 hours, ordered by “how fast this reduces uncertainty per unit time.” Break “write a paper” into “write the first sentence of the abstract,” “fix figure 2,” “reply to three comments”: face one finishable block at a time, and the entry point for procrastination gets smaller. Evidence strength: practitioner experience framework.
 
-3. **读研/读博最大的困难是结构缺失与信息不对称：课表没了，目标要自己定，问题要主动问。**
-   desJardins (1994) 把研究生阶段的核心困难归为结构缺失与信息不对称，建议尽早明确目标、主动与导师
-   沟通、建研究日志与文献数据库、按周/月设小目标、学会向同行求助。Gu & Bourne (2007) 把研究生定位为
-   "初级合作者"：选导师与课题看匹配度，主动提计划与阶段目标，定期汇报，练写作、做报告、处理反馈。
-   证据强度：实践者经验（1994 年计算机研究生指南 + Ten Simple Rules）。
+3. **The biggest difficulty in grad school/a PhD is missing structure and information asymmetry: there is no timetable anymore, you have to set your own goals, and you have to ask questions proactively.** desJardins (1994) puts the core difficulties of graduate school down to missing structure and information asymmetry, and recommends clarifying goals early, communicating proactively with the advisor, keeping a research log and a literature database, setting small weekly/monthly goals, and learning to ask peers for help. Gu & Bourne (2007) position the graduate student as a “junior collaborator”: choose advisor and project for fit, propose plans and milestones proactively, report regularly, and practice writing, presenting, and handling feedback. Evidence strength: practitioner experience (a 1994 computer science graduate guide + Ten Simple Rules).
 
-4. **导师关系是一份要主动经营的工作关系；"等导师安排"是研究生最常见的被动。** Gu & Bourne (2007)
-   要求主动提计划与阶段目标、定期汇报进展；desJardins (1994) 要求尽早明确目标、主动沟通。导师同时
-   带多个学生、写基金、上课、审稿，不会记得你没说出口的困难【经验】；把每次见面变成"做了什么、
-   卡在哪、下一步、需要你决定什么"的短汇报。Feibelman (2011) 更进一步：导师、项目与运气只是外部条件，
-   职业要自己设计。证据强度：实践共识。
+4. **The advisor relationship is a working relationship you have to manage actively; “waiting for the advisor to assign me” is the most common passivity among graduate students.** Gu & Bourne (2007) ask for plans and milestones to be proposed proactively and progress reported regularly; desJardins (1994) asks for goals to be clarified early and communication to be proactive. An advisor supervises several students, writes grants, teaches, and reviews papers, and will not remember difficulties you never spoke out loud [Experience]; turn each meeting into a short report of “what I did, where I am stuck, what is next, what I need you to decide.” Feibelman (2011) goes further: advisor, project, and luck are only external conditions; a career has to be designed by yourself. Evidence strength: practitioner consensus.
 
-5. **"觉得自己笨"是研究过程的常态，不是不适合科研的判决。** Schwartz (2008) 说，科研里最难受的不是
-   "不知道"，而是"知道自己不知道什么"；从解题转向发现问题时的那种愚蠢感是正常的，它标志着你进入了
-   真正的研究。Karpathy (2016) 把读博比作马拉松：接受研究中的随机性与低谷，重视写作、表达与反馈，
-   主动经营导师和同行关系。证据强度：随笔与个人博客，用来正常化体验，不是流行病学证据。
+5. **“Feeling stupid” is normal in the research process, not a verdict that you are unsuited to research.** Schwartz (2008) says the hardest thing in research is not “not knowing” but “knowing what you do not know”; the feeling of foolishness when you move from solving problems to finding problems is normal—it marks that you have entered real research. Karpathy (2016) compares a PhD to a marathon: accept the randomness and low points of research, value writing, presentation, and feedback, and actively manage relationships with advisors and peers. Evidence strength: essays and personal blogs, used to normalize the experience, not epidemiological evidence.
 
-6. **研究是长期、概率、反馈驱动的过程：选题决定上限，短周期的反馈决定你爬多快。** Hamming (1986)：
-   产出高度取决于问题选择，要持续追问领域里最重要的问题、做有长期复利的工作、把想法讲给能挑战你的
-   人听，好问题比好方法更稀缺。Nielsen (2004)：有效研究者同时保持长期愿景与短期目标的张力，对自己的
-   强项和短板诚实，把问题改写成多种表述。Steinhardt (2018)：把研究当高不确定性下的决策序列，按
-   "单位时间最快降低不确定性"排序任务，优先做能证伪当前假设的实验。证据强度：演讲、博客与经验框架，非实证。
+6. **Research is a long-run, probabilistic, feedback-driven process: choosing a problem sets the ceiling, and short-cycle feedback determines how fast you climb.** Hamming (1986): output depends heavily on problem choice; keep asking what the most important problems in the field are, do work that compounds over the long run, and tell your ideas to people who can challenge you—good problems are scarcer than good methods. Nielsen (2004): effective researchers hold the tension between long-term vision and short-term goals, are honest about their strengths and weaknesses, and rewrite problems in multiple formulations. Steinhardt (2018): treat research as a sequence of decisions under high uncertainty, order tasks by “how fast they reduce uncertainty per unit time,” and prioritize experiments that can falsify the current hypothesis. Evidence strength: talks, blogs, and experience frameworks, not empirical.
 
-7. **职业要自己设计：博士训练不等于职业准备。** Feibelman (2011) 认为要主动经营可见度、发表、人脉、
-   申请与职业规划，导师、项目和运气只是外部条件。落到实处：读博期间就想清楚毕业时的"作品集"——
-   几篇论文、一个能讲清的研究故事、几个能合作的人、一份能拿出手的简历【经验】。证据强度：实践者经验
-   （写于 1990 年代，制度信息部分过时）。
+7. **Career has to be designed by yourself: doctoral training is not the same as career preparation.** Feibelman (2011) argues that you should actively manage visibility, publications, networks, applications, and career planning, while advisor, project, and luck are only external conditions. Concretely: during the PhD think through the “portfolio” you will have at graduation—a few papers, a research story you can tell clearly, a few people you can collaborate with, a presentable CV [Experience]. Evidence strength: practitioner experience (written in the 1990s; some institutional information is out of date).
 
-8. **把想法讲给能挑战你的人听；求助与合作是研究技能，不是示弱。** Hamming (1986) 把这当作研究者的日常；
-   desJardins (1994) 把"学会向同行求助"列为研究生该练的技能；Karpathy (2016) 也强调主动经营导师和同行
-   关系。求助还有一层作用：把问题说清楚的过程本身就在整理思路。证据强度：实践者经验。
+8. **Tell your ideas to people who can challenge you; asking for help and collaborating are research skills, not signs of weakness.** Hamming (1986) treats this as part of a researcher's daily life; desJardins (1994) lists “learn to ask peers for help” among the skills graduate students should practice; Karpathy (2016) also stresses actively managing relationships with advisors and peers. Asking for help has another effect: the process of making the problem clear is itself organizing your thinking. Evidence strength: practitioner experience.
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-以下每条，带文献的是文献里的做法；标【经验】的是领域通行做法，没有单独文献。
+Below, each item with a citation is a practice from the literature; items marked [Experience] are common practice in the field with no single source.
 
-**总是拖 / 写不出来（writer's block）**
-- 先分型：怕写不对（完美主义、身份焦虑）(Becker, 2007)；任务太大不知从哪下嘴 (Steinhardt, 2018)；没有
-  固定时段 (Silvia, 2018)。三种处方的侧重不同【经验】。
-- 先占住时间：把写作时段写进日历，像上课一样不挪动 (Silvia, 2018)；从每周几次、每次一小时上下开始【经验】。
-- 降低开写成本：从最容易的部分开始——方法、图注、给朋友讲一遍再整理成文字；先有草稿再改 (Becker, 2007)。
-- 拆小块：每次只做一件 20 分钟到 2 小时能完成的事，做完就勾掉 (Steinhardt, 2018)。
-- 有记录：写下每次写了多久、写了什么；周末看一眼，比"感觉"可靠 (Silvia, 2018)。
-- 找人陪：写作小组或写作伙伴，固定时间碰头、互相报进度 (Silvia, 2018)；这类外部承诺比自我要求管用【经验】。
-- 【经验】卡住时换成 15 分钟输入型动作：读相关段落、整理参考文献、画一张草图的框；常常写着写着就动起来了。
+**Always procrastinating / cannot write (writer's block)**
+- Classify first: fear of getting it wrong (perfectionism, identity anxiety) (Becker, 2007); the task is too big to know where to start (Steinhardt, 2018); no fixed time slot (Silvia, 2018). The three prescriptions differ in emphasis [Experience].
+- Claim the time first: put writing slots in the calendar and do not move them, like a class (Silvia, 2018); start with a few times a week, about an hour each [Experience].
+- Lower the cost of starting: start from the easiest part—methods, figure captions, explaining it to a friend and then writing that down; get a draft first, then revise (Becker, 2007).
+- Cut it small: do only one thing that can be finished in 20 minutes to 2 hours at a time, and tick it off when done (Steinhardt, 2018).
+- Keep a record: write down how long you wrote and what you wrote; look at it once a week—more reliable than “how it felt” (Silvia, 2018).
+- Get company: a writing group or writing partner, meeting at fixed times and reporting progress to each other (Silvia, 2018); external commitments like these work better than self-demands [Experience].
+- [Experience] When stuck, switch to a 15-minute input task: read a relevant paragraph, tidy the references, sketch the boxes of a figure; often the writing starts to flow along the way.
 
-**和导师沟通**
-- 固定节奏：每周或每两周一次短汇报，一页纸：上周做了什么、结果、卡点、下周计划、需要的决定
-  (Gu & Bourne, 2007; desJardins, 1994)。
-- 带着选项去问：给 A/B 两个方案和你的倾向与理由，而不是"老师我该怎么办"【经验】。
-- 坏消息早说：进度落后、结果不对、方向走不通，越早说成本越低【经验】。
-- 尽早对齐预期：目标、时间表、作者署名、数据归属、导师参与的程度 (desJardins, 1994; Gu & Bourne, 2007)。
-- 导师很忙或不回：把问题缩成"是/否"或"选哪个"，降低回复成本；同时另找能给反馈的人 (Hamming, 1986)【经验】。
-- 长期不匹配：先调沟通方式，再尽早和导师、学院谈换组或联合指导的选项【经验】；选导师和课题要看
-  匹配度 (Gu & Bourne, 2007)。
+**Communicating with your advisor**
+- Fixed rhythm: a short report once a week or every two weeks, one page: what I did last week, results, blockers, plan for next week, decisions needed (Gu & Bourne, 2007; desJardins, 1994).
+- Bring options: give two plans, A and B, plus your preference and reasons, rather than “what should I do?” [Experience].
+- Bad news early: falling behind, wrong results, a direction that does not work—the earlier you say it, the lower the cost [Experience].
+- Align expectations early: goals, timeline, authorship, data ownership, how involved the advisor will be (desJardins, 1994; Gu & Bourne, 2007).
+- Advisor is busy or does not reply: shrink the question to “yes/no” or “which one,” lowering the cost of replying; meanwhile find other people who can give feedback (Hamming, 1986) [Experience].
+- Long-term mismatch: adjust how you communicate first, then talk early with the advisor and the department about switching groups or co-supervision [Experience]; choose advisor and project for fit (Gu & Bourne, 2007).
 
-**觉得自己笨 / 卡住 / 不想读了**
-- 先把感觉正常化："知道自己不知道什么"的难受是进入真研究的标志 (Schwartz, 2008)；读博有随机性与低谷 (Karpathy, 2016)。
-- 把"我不会"拆成能问的具体问题：卡在哪个定义、哪个证明、哪个步骤，写成一句话 (desJardins, 1994)【经验】。
-- 找个能挑战你的人聊 30 分钟（导师、师兄、同行）(Hamming, 1986; desJardins, 1994)；别独自扛【经验】。
-- 用长期视角：一时做不出来不等于不适合；看三个月前不会的东西现在会不会了 (Hamming, 1986)【经验】。
-- 持续的情绪低落、失眠、失去兴趣，找学校心理支持或医生，不要只靠"科研就是苦"硬撑【经验】。
+**Feeling stupid / stuck / not wanting to continue**
+- Normalize the feeling first: the discomfort of “knowing what you do not know” is the mark of entering real research (Schwartz, 2008); a PhD has randomness and low points (Karpathy, 2016).
+- Turn “I don't know how” into a specific question you can ask: which definition, which proof, which step you are stuck on—write it as one sentence (desJardins, 1994) [Experience].
+- Talk for 30 minutes with someone who can challenge you (advisor, senior labmate, peer) (Hamming, 1986; desJardins, 1994); do not carry it alone [Experience].
+- Take the long view: failing at something for now does not mean you are unsuited; check whether you can now do what you could not three months ago (Hamming, 1986) [Experience].
+- For persistent low mood, insomnia, or loss of interest, seek the university's psychological support or a doctor; do not just tough it out with “research is just hard” [Experience].
 
-**读博/读研的规划与节奏**
-- 每学期/学年定 2–3 个可交付的小目标（一篇投稿、一个实验、一个开源工具），按月检查 (desJardins, 1994)【经验】。
-- 双轨：一个长期方向的项目 + 一两个短周期能出结果的项目 (Nielsen, 2004; Karpathy, 2016)。
-- 按"降低不确定性"给任务排序，先做能证伪当前想法的实验；一次只做一件 (Steinhardt, 2018)。
-- 保住固定的写作与阅读时间，别让会议和杂事把它挤掉 (Silvia, 2018)【经验】。
-- 把职业当项目：每年更新简历、作品集、合作者名单，想清楚毕业后去哪 (Feibelman, 2011)【经验】。
-- 每周问自己一句："这周我降低了哪个不确定性"；忙不等于有进展 (Steinhardt, 2018)【经验】。
-- 选方向时问 Hamming (1986) 的两个问题：这是领域里最重要的问题吗？它有长期复利吗？
+**Planning and pace for graduate school and a PhD**
+- Each semester/year set 2–3 deliverable small goals (one submission, one experiment, one open-source tool), check monthly (desJardins, 1994) [Experience].
+- Two tracks: one long-horizon project + one or two short-cycle projects that produce results (Nielsen, 2004; Karpathy, 2016).
+- Order tasks by “reducing uncertainty,” and do first the experiments that can falsify the current idea; one thing at a time (Steinhardt, 2018).
+- Protect fixed writing and reading time; do not let meetings and chores crowd it out (Silvia, 2018) [Experience].
+- Treat your career as a project: update your CV, portfolio, and collaborator list every year, and think through where you want to go after graduation (Feibelman, 2011) [Experience].
+- Ask yourself once a week: “which uncertainty did I reduce this week?” Being busy is not the same as making progress (Steinhardt, 2018) [Experience].
+- When choosing a direction, ask Hamming (1986)'s two questions: is this the most important problem in the field? Does it compound over the long run?
 
-**合作与求助**
-- 越早把想法讲出去越好，被驳比被夸信息量更大 (Hamming, 1986)【经验】。
-- 求助时带上四样：问题一句话、你试过什么、卡在哪、你猜的原因 (desJardins, 1994)【经验】。
-- 合作前说清：分工、时间表、署名顺序、数据与代码归属、谁最后定稿【经验】。
-- 定期同步，别等 deadline 前才对进度；分歧回到证据与目标，而不是"我觉得"【经验】。
-- 收到批评时先谢再改、对事不对人 (Bourne & Korngreen, 2006; Noble, 2017)；具体做法见 `review-and-rebuttal.md`。
-- 别人来问你时给具体可操作的反馈，别只说"挺好的"【经验】。
+**Collaboration and asking for help**
+- The earlier you share an idea, the better; being refuted is more informative than being praised (Hamming, 1986) [Experience].
+- When asking for help, bring four things: the problem in one sentence, what you have tried, where you are stuck, your guess at the cause (desJardins, 1994) [Experience].
+- Before collaborating, state clearly: division of labor, timeline, author order, ownership of data and code, who has the final say on the manuscript [Experience].
+- Sync regularly; do not wait until the deadline to compare progress; disagreements go back to evidence and goals, not “I feel” [Experience].
+- When criticized, thank first, then revise; address the work, not the person (Bourne & Korngreen, 2006; Noble, 2017); for specifics see `review-and-rebuttal.md`.
+- When others ask you, give concrete, actionable feedback; do not just say “looks good” [Experience].
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common claim | How the field sees it | Basis |
 |---|---|---|
-| 灵感来了才能写 | 写作靠固定时段与记录维持，是可训练的习惯 | (Silvia, 2018) |
-| 写不出来是没天赋 | 学术写作的障碍多半是"必须一次写对"的完美主义与身份焦虑 | (Becker, 2007) |
-| 拖延是因为懒 | 常是任务太大没拆开；拆成 20 分钟–2 小时的小块 | (Steinhardt, 2018) |
-| 导师应该主动安排我 | 研究生应把自己当初级合作者：主动提计划、定期汇报 | (Gu & Bourne, 2007; desJardins, 1994) |
-| 问问题显得水平低 | 向同行求助是研究生该练的技能 | (desJardins, 1994) |
-| 做研究的人都自信、不迷茫 | "知道自己不知道什么"的难受是进入真研究的标志 | (Schwartz, 2008) |
-| 读博就是给导师打工 | 结构、目标、职业都要自己搭、自己设计 | (desJardins, 1994; Feibelman, 2011) |
-| 好想法自然会被看见 | 要主动把想法讲给能挑战你的人听 | (Hamming, 1986) |
-| 博士毕业自然有出路 | 博士训练不等于职业准备，要经营可见度、发表、人脉 | (Feibelman, 2011) |
-| 得等整块时间才能开始 | 小块推进，按降低不确定性的速度排序 | (Steinhardt, 2018) |
-| 越忙说明越努力 | 忙不等于进展；看这周降低了哪个不确定性 | (Steinhardt, 2018)；【经验】 |
-| 只有我读博读得痛苦 | 读博有随机性与低谷，不是个人失败 | (Karpathy, 2016) |
-| 情绪问题靠意志扛 | 持续低落要找心理支持；"科研就是苦"不是方案 | 【经验】 |
+| I can only write when inspiration strikes | Writing is sustained by fixed slots and records; it is a trainable habit | (Silvia, 2018) |
+| Not being able to write means no talent | Obstacles to academic writing are mostly the perfectionism of “having to get it right the first time” and identity anxiety | (Becker, 2007) |
+| Procrastination is laziness | It is often a task that is too big and not broken down; split it into 20-minute to 2-hour blocks | (Steinhardt, 2018) |
+| My advisor should assign me work proactively | Graduate students should treat themselves as junior collaborators: propose plans, report regularly | (Gu & Bourne, 2007; desJardins, 1994) |
+| Asking a question makes me look bad | Asking peers for help is a skill graduate students should practice | (desJardins, 1994) |
+| People who do research are confident and never lost | The discomfort of “knowing what you do not know” is the mark of entering real research | (Schwartz, 2008) |
+| A PhD is just working for your advisor | Structure, goals, and career all have to be built and designed by yourself | (desJardins, 1994; Feibelman, 2011) |
+| Good ideas will be noticed on their own | You have to take your ideas to people who can challenge you | (Hamming, 1986) |
+| A PhD automatically leads to a career | Doctoral training is not career preparation; manage visibility, publications, and networks | (Feibelman, 2011) |
+| I have to wait for a big block of time to start | Advance in small blocks, ordered by speed of reducing uncertainty | (Steinhardt, 2018) |
+| Being busier means working harder | Busy is not progress; look at which uncertainty you reduced this week | (Steinhardt, 2018); [Experience] |
+| I am the only one who finds a PhD painful | A PhD has randomness and low points; it is not a personal failure | (Karpathy, 2016) |
+| Emotional problems should be toughed out by willpower | Persistent low mood calls for psychological support; “research is just hard” is not a plan | [Experience] |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **固定写作时段 vs 大块深度时间**（【经验】）：Silvia (2018) 主张固定时段、小组与记录；也有人认为深度
-  工作要连续两三个小时不被打断。证据主要是实践者经验，个人节奏与学科节奏差异很大；可以两种都试，
-  看哪种让你每周真正写出来的字更多。
-- **读博值不值、学术职业前景**（初步，【经验】）：Feibelman (2011) 的"博士训练不等于职业准备"写于
-  1990 年代，制度信息已变；Karpathy (2016) 是 AI 方向的个人博客。把读博当学术职业的起点，还是当可迁移
-  能力的训练，两种立场都有人支持；用什么标准衡量是价值判断，文献只能提供权衡。
-- **导师—学生关系模式**（【经验】）：学徒制还是"初级合作者"制。Gu & Bourne (2007) 主张后者；但导师风格、
-  学科文化与学生的阶段不同，没有一种模式适合所有人。
-- **"觉得自己笨"的边界**（【经验】）：Schwartz (2008) 是一页随笔，用来正常化体验，不是关于研究生的
-  流行病学证据，也不能替代心理支持。
-- **研究节奏的经验框架**（【经验】）：Steinhardt (2018) 的"按降低不确定性的速度排序"与"20 分钟到 2 小时
-  的小块"是作者自述；没有对照研究，对需要长周期沉淀的理论工作未必适用。
-- **AI 与写作习惯**（初步）：Kobak et al. (2025) 发现 LLM 辅助写作在生物医学文献里留下超额词汇（如 delve、
-  underscore 这类词在 ChatGPT 发布后频率异常上升）；用模型起稿或润色会带来可检测的套话痕迹，也绕过了
-  "把话说清楚"的训练。用到什么程度、如何披露，尚无规范。
+- **Fixed writing slots vs. long blocks of deep time** ([Experience]): Silvia (2018) argues for fixed slots, groups, and records; others hold that deep work needs two or three uninterrupted hours. The evidence is mainly practitioner experience, and personal and disciplinary rhythms vary widely; try both and see which makes you actually write more words each week.
+- **Is a PhD worth it, and the academic career outlook** (preliminary, [Experience]): Feibelman (2011)'s “doctoral training is not career preparation” was written in the 1990s, and the institutional facts have changed; Karpathy (2016) is a personal blog in AI. Whether to treat a PhD as the start of an academic career or as training in transferable skills—both positions have supporters; what standard to measure by is a value judgement, and the literature can only supply the trade-offs.
+- **Advisor–student relationship models** ([Experience]): apprenticeship or “junior collaborator.” Gu & Bourne (2007) argue for the latter; but advisor styles, disciplinary cultures, and the student's stage differ, and no one model suits everyone.
+- **The boundary of “feeling stupid”** ([Experience]): Schwartz (2008) is a one-page essay, used to normalize the experience; it is not epidemiological evidence about graduate students, and it cannot replace psychological support.
+- **Experience frameworks for research pace** ([Experience]): Steinhardt (2018)'s “order by speed of reducing uncertainty” and “20-minute to 2-hour blocks” are the author's own account; there is no controlled study, and they may not apply to theoretical work that needs long maturation.
+- **AI and writing habits** (preliminary): Kobak et al. (2025) find that LLM-assisted writing leaves excess vocabulary in the biomedical literature (words such as delve and underscore rose abnormally in frequency after ChatGPT was released); drafting or polishing with a model brings detectable cliché traces and also bypasses the training of “saying it clearly.” How much to use it and how to disclose it have no norms yet.
 
-## 引用边界
+## Citation boundaries
 
-- Silvia (2018)：面向心理学/社会科学写作者，部分建议偏个人经验；"每次写多久、每周几次"没有统一剂量。
-- Becker (2007)：面向社会学/人文学者的个人化随笔；不是关于拖延或写作障碍的实证研究。
-- desJardins (1994)：面向计算机研究生，1994 年发表；工具类细节过时，"结构缺失、主动求助"的观察仍适用。
-- Feibelman (2011)：面向物理学/自然科学博士，写于 1990 年代；部分制度信息过时，不能当今天的就业数据。
-- Gu & Bourne (2007)：Ten Simple Rules 经验指南；不是师生关系的系统研究。
-- Hamming (1986)：1986 年演讲整理稿，面向计算机/数学研究者；经验之谈、非实证；"好问题比好方法更稀缺"
-  是价值判断。
-- Karpathy (2016)：个人博客，AI/计算机方向，要点据通行介绍；Karpathy (2019) 是训练神经网络的经验清单，
-  别当成读博建议。
-- Nielsen (2004)：2004 年分节连载的博客长文，原站现不可访问（Wayback 存档）；"解题者/出题者"是作者个人框架。
-- Schwartz (2008)：一页随笔，适合用来安慰和鼓励学生；不是方法论，也不是心理健康证据。
-- Steinhardt (2018)：作者自述的经验框架；页面未标日期，2018 据页面源码与作者站点；任务分块是个人经验。
-- Kobak et al. (2025)：基于生物医学文献的词频分析；不能据此判断单篇论文是否由 LLM 撰写。
+- Silvia (2018): aimed at psychology/social science writers; some advice leans on personal experience; there is no uniform dose for “how long each session, how many times a week.”
+- Becker (2007): a personal essay for sociologists/humanists; not an empirical study of procrastination or writer's block.
+- desJardins (1994): aimed at computer science graduate students, published in 1994; tool details are out of date, but the observations about “missing structure, asking for help proactively” still apply.
+- Feibelman (2011): aimed at physics/natural science PhDs, written in the 1990s; some institutional information is out of date and it cannot serve as today's employment data.
+- Gu & Bourne (2007): a Ten Simple Rules experience guide; not a systematic study of advisor–student relationships.
+- Hamming (1986): a transcript of a 1986 talk, aimed at computer/mathematics researchers; experience, not empirical; “good problems are scarcer than good methods” is a value judgement.
+- Karpathy (2016): a personal blog, AI/computer science, the points follow a widely circulated introduction; Karpathy (2019) is an experience checklist for training neural networks—do not take it as PhD advice.
+- Nielsen (2004): a long blog essay serialized in sections in 2004; the original site is no longer accessible (Wayback archive); “problem solvers/problem choosers” is the author's personal framework.
+- Schwartz (2008): a one-page essay, useful for comforting and encouraging students; not a methodology, and not mental-health evidence.
+- Steinhardt (2018): the author's own experience framework; the page carries no date, and 2018 comes from the page source and the author's site; task chunking is personal experience.
+- Kobak et al. (2025): word-frequency analysis of the biomedical literature; it cannot be used to judge whether a single paper was written by an LLM.

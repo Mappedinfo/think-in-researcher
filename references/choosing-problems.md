@@ -1,135 +1,104 @@
-# 选题与研究品味：怎么找到值得做、又做得完的问题
+# Choosing problems and research taste: How to find questions worth doing and possible to finish
 
-回答"选什么题""怎么判断一个方向值不值得进""什么算好问题""导师给的题不喜欢怎么办""怎么培养品味"这类问题。
-用户做开题、换方向、评估要不要接手某个课题时读。把问题写清楚见 `research-framing.md`；课题定下来之后的
-设计见 `research-design.md`；读文献怎么帮选题见 `literature-reading.md`。
+Answers questions such as “What topic should I choose?”, “How do I judge whether a direction is worth entering?”, “What counts as a good question?”, “What if I do not like the topic my advisor gave me?”, and “How do I build taste?”.
+Read it when writing a proposal, switching direction, or evaluating whether to take on a project. Writing the question clearly is in `research-framing.md`; the design after the topic is set is in `research-design.md`; how reading the literature helps topic choice is in `literature-reading.md`.
 
-## 核心观点
+## Core claims
 
-1. **选题是研究里回报最高的决策，方法上的勤奋补不了选题的平庸。** Hamming (1986) 在演讲里反复问自己和
-   同行"领域里最重要的问题是什么"，主张持续投入在能长期复利的问题上，并认为好问题比好方法更稀缺。
-   证据强度：一位资深研究者的经验演讲，非实证研究——但它与多数实验室的共识一致。
+1. **Choosing a problem is the highest-return decision in research; diligence in method cannot make up for a mediocre topic.** Hamming (1986) repeatedly asks himself and his colleagues in his talk “what are the most important questions in the field,” argues for sustained investment in questions that compound over the long term, and holds that good questions are scarcer than good methods. Evidence strength: an experienced researcher's reflective talk, not empirical research—but it aligns with the consensus of most labs.
 
-2. **好问题不是"新"，是"重要且能被回答"。** Booth et al. (2016) 用"那又怎样"检验一个问题值不值得问；
-   只满足重要（做不完）或只满足可行（没意思）都不是好题；Nielsen (2004) 说有效研究者要主动经营"长期
-   愿景与短期目标之间的张力"，而不是等二者恰好重合。它推翻的常识是"选题 = 找一个没人做过的新点"——
-   新点可以很多，值得做的很少。
+2. **A good question is not “new”; it is “important and answerable.”** Booth et al. (2016) use the “so what” test to judge whether a question is worth asking; a question that satisfies only importance (unfinishable) or only feasibility (uninteresting) is not a good topic; Nielsen (2004) says an effective researcher actively manages the tension between long-term vision and short-term goals rather than waiting for the two to coincide. The common belief it overturns is “topic choice = find a new point nobody has done”—new points are plentiful, worthwhile ones are few.
 
-3. **研究品味不是天赋，是"大量读 + 大量做 + 反复预测"积累出的判断力。** Nielsen (2004) 主张对自己的强项
-   和短板诚实，把问题改写成多种表述找突破口；Hamming (1986) 建议主动把想法讲给能挑战你的人听——品味
-   在被人追问中校准。品味是对"什么问题值得做、什么结果算有意义"的预测能力，能被实践检验。
+3. **Research taste is not a gift but a judgment built from “reading a lot + doing a lot + predicting repeatedly.”** Nielsen (2004) argues for being honest about your strengths and weaknesses and rewriting the question in several formulations to find a way in; Hamming (1986) suggests actively telling your ideas to people who will challenge them—taste is calibrated under questioning. Taste is the ability to predict “what problem is worth doing, what result counts as meaningful,” and it can be tested in practice.
 
-4. **研究是随机决策过程：按"单位时间内降低的不确定性"排序，不按"从易到难"。** Steinhardt (2018) 把研究
-   拆成 20 分钟到 2 小时的任务块，优先做能证伪当前假设的实验。这给选题一个可操作的版本：别问"这个题
-   难不难"，问"做完哪个动作之后，我对它的判断会更确定"。
+4. **Research is a stochastic decision process: sort by “uncertainty reduced per unit time,” not by “easy to hard.”** Steinhardt (2018) splits research into 20-minute to 2-hour task blocks and prioritizes experiments that can falsify the current hypothesis. This gives topic choice an operational version: do not ask “is this topic hard,” ask “after which action will my judgment about it be more certain?”
 
-5. **选题和导师 / 领域的关系是"协商"，不是"接收"或"对抗"。** Gu & Bourne (2007) 建议研究生选导师与课题
-   看匹配度、主动提出计划与阶段目标；desJardins (1994) 把研究生阶段最大的困难归为结构缺失与信息不对称，
-   对策是尽早明确目标、主动沟通。导师手里的数据、设备、人脉是选题的约束条件，不是可有可无的背景。
+5. **The relation of topic choice to advisor/field is a negotiation, not reception or confrontation.** Gu & Bourne (2007) advise graduate students to look at fit when choosing an advisor and a topic and to propose plans and stage goals proactively; desJardins (1994) attributes the biggest difficulty of graduate school to lack of structure and information asymmetry, with the remedy of clarifying goals early and communicating proactively. The data, equipment, and contacts the advisor holds are constraints on topic choice, not optional background.
 
-6. **意外、失败和"卡住"常是好问题的入口，前提是它们被当成信息。** Schwartz (2008) 说研究中最难受的不是
-   "不知道"，而是"知道自己不知道什么"——这种"愚蠢感"是进入真正研究的标志。方法上的对应：失败要分类，
-   是"假设错了"（可能是新问题）、"实现错了"（bug）还是"数据错了"【经验】。
+6. **Accidents, failures, and being stuck are often entry points to good questions—provided they are treated as information.** Schwartz (2008) says the most uncomfortable thing in research is not “not knowing” but “knowing what you do not know”—this “feeling stupid” is the sign of entering real research. The methodological counterpart: classify failures—was the hypothesis wrong (possibly a new question), the implementation wrong (a bug), or the data wrong [Experience].
 
-7. **长期议程 + 短期项目：每一步都要能独立交付。** Nielsen (2004) 的"解题者 / 出题者"之分提醒：只做
-   别人给的题会失去方向；Hamming (1986) 的复利论要求方向有连续性。可操作的标准【经验】：每个短期项目
-   既是一个能投出去的结果，也要回答"它给我的长期问题添了哪块证据"。
+7. **Long-term agenda + short-term projects: every step must be deliverable on its own.** Nielsen (2004)'s distinction between “problem solver” and “problem finder” is a reminder: only solving problems handed to you loses direction; Hamming (1986)'s compounding argument requires continuity of direction. An operational standard [Experience]: each short-term project is both a submittable result and an answer to “which piece of evidence does it add to my long-term question?”
 
-8. **"重要"由社区定义，不是自己觉得。** Hamming (1986) 建议把想法讲给别人、听他们的反应；Bourne (2007)
-   说口头报告要让听众带走一条信息——反过来也是选题的检验：能不能用一句话对同行说清"这个问题为什么
-   重要"？说不清可能不是表达问题，是问题真没那么重要【经验】。
+8. **“Important” is defined by the community, not by your own feeling.** Hamming (1986) suggests telling others your ideas and listening to their reactions; Bourne (2007) says a talk should leave the audience with one message—read in reverse, that is also a test for topic choice: can you tell a peer in one sentence “why this question matters”? If you cannot, it may not be an expression problem; the question really may not be that important [Experience].
 
-9. **领域在变，题目跟着证据走。** Feibelman (2011) 提醒职业要自己设计，导师、项目和运气只是外部条件；
-   Karpathy (2016) 把读博比作马拉松，要接受研究中的随机性与低谷。选题不是一锤定音：用阶段性证据决定
-   继续、转向还是收尾。
+9. **The field changes; the topic follows the evidence.** Feibelman (2011) reminds us that a career has to be designed by oneself—advisor, projects, and luck are only external conditions; Karpathy (2016) compares the PhD to a marathon and says to accept the randomness and low points of research. Topic choice is not once and for all: use stage-by-stage evidence to decide whether to continue, pivot, or wrap up.
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-### 打分：一个候选问题好不好
+### Scoring: is a candidate question any good?
 
-| 维度 | 要问的问题 | 不合格的信号 |
+| Dimension | Question to ask | Signal of failure |
 |---|---|---|
-| 重要 | 答了它，谁会改变做法？ | 只有"没人做过" |
-| 可回答 | 有没有比较对象、指标、判据？ | 只能用"深入探讨"描述 |
-| 可行 | 数据、算力、时间、技能是否在手里？ | 关键资源在别人手里且不确定 |
-| 位置 | 它和领域现在的争论接口在哪？ | 和文献接不上，自说自话 |
-| 增量 | 做完之后别人能拿走什么（方法 / 数据 / 结论）？ | 只有"我们试了" |
-| 复利 | 它能长出第二、第三个项目吗？ | 一次性的，做完就没了 |
+| Importance | If it is answered, who would change what they do? | Only “nobody has done it” |
+| Answerable | Is there a comparison, a metric, a criterion? | Can only be described as “an in-depth exploration” |
+| Feasible | Are the data, compute, time, and skills in hand? | Key resources are in someone else's hands and uncertain |
+| Position | Where does it connect to the field's current debates? | Does not connect to the literature; talking to yourself |
+| Increment | Once it is done, what can others take away (method / data / conclusion)? | Only “we tried it” |
+| Compounding | Can it grow a second and third project? | One-off; gone once finished |
 
-- 六格里有两格不过关就换题；"重要"和"可行"打架时才需要协商（缩小范围或换路径）【经验】。
-- 把"重要 vs 可行"的冲突写成两个具体方案再选，不要停留在感觉上【经验】；Nielsen (2004) 的"把问题改写
-  成多种表述"在这里同样管用。
+- If two of the six cells fail, change the topic; negotiation (narrow the scope or change the path) is needed only when “important” and “feasible” collide [Experience].
+- Write the “important vs feasible” conflict as two concrete plans and choose between them; do not stay at the level of feeling [Experience]; Nielsen (2004)'s “rewrite the question in several formulations” works here too.
 
-### 培养品味
+### Building taste
 
-- 每周读一篇你所在小领域最好的论文，记一条"如果我做，我会问什么"【经验】——把"读"变成"预测"。
-- 每月挑一个你佩服的工作，写出它的三个决策：问题怎么选、方法为什么这么设计、评价怎么定【经验】。
-- 把想法讲给比你强的人，记下他们第一个追问 (Hamming, 1986)；第一个追问通常就是缺的那一格。
-- 项目做完做一次复盘：哪个判断对了、哪个错了、当时凭什么【经验】。
+- Read one of the best papers in your subfield each week and write one line: “if I did this, what would I ask?” [Experience]—turn “reading” into “predicting.”
+- Each month pick one work you admire and write down its three decisions: how the question was chosen, why the method was designed that way, and how evaluation was set [Experience].
+- Tell your idea to people stronger than you and note their first follow-up question (Hamming, 1986); the first follow-up is usually the missing slot.
+- After a project, run a retrospective: which judgment was right, which was wrong, and on what basis at the time [Experience].
 
-### 从宽泛兴趣到候选题目
+### From a broad interest to candidate topics
 
-- 找矛盾：现有方法在哪类样本 / 场景失效？文献之间哪里打架（读法见 `literature-reading.md`）。
-- 找空白：某个问题被讨论过，却没有干净证据；某个数据集 / 场景没人测过。
-- 找新条件：新数据、新工具、新方法让旧问题第一次变得可做——这就是 proposal 里的"为什么现在必须做"
-  (Botham et al., 2017)。
-- 找"意外"：自己实验里不听话的那条曲线——先归因（实现 / 数据 / 假设），再考虑把它变成问题【经验】。
-- 每个候选写成五格，填不出来的格就是风险（见 `research-framing.md`）。
+- Look for contradictions: on what kind of sample/setting do current methods fail? Where does the literature conflict (for how to read, see `literature-reading.md`).
+- Look for gaps: a question has been discussed but has no clean evidence; a dataset/setting has never been tested.
+- Look for new conditions: new data, tools, or methods make an old question doable for the first time—this is the “why it must be done now” in a proposal (Botham et al., 2017).
+- Look for “accidents”: the curve that misbehaves in your own experiments—attribute it first (implementation / data / hypothesis), then consider turning it into a question [Experience].
+- Write each candidate in the five slots; a slot you cannot fill is the risk (see `research-framing.md`).
 
-### 选题与导师
+### Topic choice and the advisor
 
-- 早期多听、多试、多问，别急着定终身题；可以说"我想在两三个方向里各试一个小项目"【经验】。
-- 给导师递提案，而不是问"我该做什么"：一页纸，写问题、为什么值得做、怎么做、需要什么支持【经验】
-  (Gu & Bourne, 2007; desJardins, 1994)。
-- 导师说"这个想法不行"时问理由：是判断（值得记录）还是资源（可协商）【经验】。
-- 定期把进展和困难写下来发给导师 (desJardins, 1994)，别等到"做出东西再说"。
+- Early on, listen more, try more, ask more; do not rush into a lifelong topic; you can say “I want to try a small project in each of two or three directions” [Experience].
+- Hand your advisor a proposal rather than asking “what should I do”: one page stating the question, why it is worth doing, how to do it, and what support you need [Experience] (Gu & Bourne, 2007; desJardins, 1994).
+- When your advisor says “this idea will not work,” ask why: is it a judgment (worth recording) or a resource issue (negotiable) [Experience].
+- Write down progress and difficulties regularly and send them to your advisor (desJardins, 1994); do not wait until “I have something to show.”
 
-### 长期议程与短期项目
+### Long-term agenda and short-term projects
 
-- 写一段"五年后我希望别人引用我什么"，一年改一次【经验】——它是长期议程的显式版本。
-- 短期项目选几个月内能出一个可投结果的工作量【经验】；过长的项目拆成有交付物的里程碑。
-- 用 Steinhardt (2018) 的排序给每周任务排优先级：先做最能让判断变确定的那一件。
-- 一年做一次"要不要换题"的检查：连续几个项目都没结果，问题可能不在执行【经验】。
+- Write a paragraph on “what I hope people will cite me for in five years” and revise it once a year [Experience]—it is the explicit version of your long-term agenda.
+- Size a short-term project to yield a submittable result within a few months [Experience]; split overly long projects into milestones with deliverables.
+- Use Steinhardt (2018)'s ordering to prioritize the week's tasks: do the one that makes your judgment most certain first.
+- Once a year, run a “should I change topics” check: if several projects in a row have produced nothing, the problem may not be execution [Experience].
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common claim | How the field sees it | Basis |
 |---|---|---|
-| 题越新越好，没人做过就是好题 | 稀缺不证明价值；要过"那又怎样"和"做得完" | (Booth et al., 2016; Hamming, 1986) |
-| 选题是导师的事，我负责做 | 研究生是初级合作者，要主动提计划与阶段目标 | (Gu & Bourne, 2007; desJardins, 1994) |
-| 先把容易的做完，难的以后再说 | 按降低不确定性排序，不是按难度排序 | (Steinhardt, 2018) |
-| 实验失败说明这条路走不通 | 失败先分类：实现错、假设错、数据错；假设错常是新问题入口 | (Schwartz, 2008) |
-| 品味是天赋，学不来 | 品味是预测能力，靠读、做、复盘和被人追问累积 | (Hamming, 1986; Nielsen, 2004) |
-| 有兴趣就是选了题 | 兴趣要收敛成带对象、条件、判据的问题 | (Booth et al., 2016) |
-| 跟着热门方向做就行 | 位置和增量要自己算；跟着做要说清"我加的是哪块" | (Nielsen, 2004) |
-| 重要和可行不可兼得，只能妥协 | 张力要主动经营：拆小、换路径、改写问题 | (Nielsen, 2004; Botham et al., 2017) |
-| 想不出好问题，说明我不适合做研究 | 从解题转向发现问题时的"愚蠢感"是正常的 | (Schwartz, 2008) |
-| 读博是短跑，拼的是智力 | 是马拉松：长期方向、写作表达、关系经营、接受随机性 | (Karpathy, 2016; Feibelman, 2011) |
-| 选题一次定终身 | 用阶段性证据决定继续、转向还是收尾 | (Feibelman, 2011; Karpathy, 2016) |
+| The newer the topic the better; nobody having done it makes it a good topic | Scarcity does not prove value; it must pass “so what” and “can it be finished” | (Booth et al., 2016; Hamming, 1986) |
+| Topic choice is the advisor's job; I just do the work | A graduate student is a junior collaborator and should propose plans and stage goals proactively | (Gu & Bourne, 2007; desJardins, 1994) |
+| Finish the easy things first and worry about the hard ones later | Sort by reducing uncertainty, not by difficulty | (Steinhardt, 2018) |
+| An experiment failed, so this path is a dead end | Classify the failure first: wrong implementation, wrong hypothesis, wrong data; a wrong hypothesis is often the entry to a new question | (Schwartz, 2008) |
+| Taste is a gift you cannot learn | Taste is a predictive ability built by reading, doing, retrospectives, and being questioned | (Hamming, 1986; Nielsen, 2004) |
+| Having an interest means you have chosen a topic | An interest has to be narrowed into a question with an object, conditions, and criterion | (Booth et al., 2016) |
+| Just follow the hot direction | Position and increment are for you to work out; if you follow, say clearly “which piece I add” | (Nielsen, 2004) |
+| Important and feasible cannot coexist; you just compromise | The tension must be actively managed: split it smaller, change the path, rewrite the question | (Nielsen, 2004; Botham et al., 2017) |
+| If I cannot think of a good question, I am not cut out for research | The “feeling stupid” of moving from solving to finding problems is normal | (Schwartz, 2008) |
+| A PhD is a sprint decided by intelligence | It is a marathon: long-term direction, writing and expression, relationships, and accepting randomness | (Karpathy, 2016; Feibelman, 2011) |
+| Topic choice is once and for all | Use stage-by-stage evidence to decide whether to continue, pivot, or wrap up | (Feibelman, 2011; Karpathy, 2016) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **追热点还是守冷门**：Hamming (1986) 主张做最重要的问题，Nielsen (2004) 主张经营自己的长期愿景；但
-  Feibelman (2011) 强调可见度与职业经营，Karpathy (2016) 承认随机性与低谷。实践共识偏向"在能力圈里
-  选重要方向"，两者冲突时以资源和时间表为准【经验】——没有实证研究能裁决。
-- **博士生该不该自己选题**：Gu & Bourne (2007) 强调主动，desJardins (1994) 指出结构缺失是最大困难，
-  说明"等导师给题"风险高；但完全自选也容易选到做不了的题【经验】。折中：早期在导师的范围内选，
-  中期拓展自己的议程。
-- **AI 时代的选题**：目前没有可靠实证文献说明哪种选题策略会因 AI 失效——这是空白，不要把"AI 会取代
-  哪些题"当结论讲【经验】。
+- **Chase hot topics or hold a niche?**: Hamming (1986) argues for the most important questions, Nielsen (2004) for managing your own long-term vision; but Feibelman (2011) stresses visibility and career management, and Karpathy (2016) acknowledges randomness and low points. Practitioner consensus leans toward “choose an important direction within your circle of competence,” and when the two conflict, resources and timeline decide [Experience]—no empirical study can adjudicate.
+- **Should PhD students choose their own topics?**: Gu & Bourne (2007) stress initiative, and desJardins (1994) identifies lack of structure as the biggest difficulty, showing that “waiting for the advisor to give a topic” is risky; but choosing entirely on your own also tends to land on topics you cannot finish [Experience]. Compromise: choose within your advisor's scope early, and expand your own agenda in the middle years.
+- **Topic choice in the age of AI**: there is currently no reliable empirical literature on which topic-selection strategies will fail because of AI—this is a gap; do not present “which questions AI will replace” as a conclusion [Experience].
 
-## 引用边界
+## Citation boundaries
 
-- Hamming (1986)：1986 年演讲的文字稿，面向计算机 / 数学研究者；经验之谈，非实证研究；不要读成"只有
-  最重要的问题才值得做"。
-- Nielsen (2004)：2004 年博客长文，原站当前不可访问（据 Wayback 存档）；"解题者 / 出题者"是作者的个人
-  分类，不是实证类型学。
-- Steinhardt (2018)：作者自述框架；页面未标日期，年份按 2018 写；20 分钟到 2 小时的任务块是他自己的
-  实践，不是普适标准。
-- Schwartz (2008)：一页随笔，用于安慰和鼓励学生，不是方法论；不要引成"研究发现"。
-- Karpathy (2016)：个人博客，面向 AI / 计算机方向；经验之谈，要点据通行介绍。
-- desJardins (1994)：面向计算机研究生，1994 年发表，与今天的培养制度有差异。
-- Feibelman (2011)：写于 1990 年代，部分制度信息已过时；面向物理学 / 自然科学博士。
-- Gu & Bourne (2007)：Ten Simple Rules 经验性指南，非系统评价。
-- Botham et al. (2017)："为什么现在必须做"那套对齐要求来自生物医学 K 系列基金，迁移到其他学科要调整。
-- Bourne (2007)：讲的是口头报告，这里只是借用"一条信息"的检验，不是选题研究。
+- Hamming (1986): the transcript of a 1986 talk aimed at computer science/mathematics researchers; experience-based talk, not empirical research; do not read it as “only the most important questions are worth doing.”
+- Nielsen (2004): a long 2004 blog post, the original site currently inaccessible (per the Wayback archive); “problem solver / problem finder” is the author's personal classification, not an empirical typology.
+- Steinhardt (2018): the author's self-described framework; the page is undated and the year is given as 2018; the 20-minute to 2-hour task blocks are his own practice, not a universal standard.
+- Schwartz (2008): a one-page essay meant to comfort and encourage students, not methodology; do not cite it as a “research finding.”
+- Karpathy (2016): a personal blog aimed at AI/computer science; experience-based, with key points from general accounts.
+- desJardins (1994): aimed at computer science graduate students, published in 1994, with differences from today's training system.
+- Feibelman (2011): written in the 1990s, some institutional details are outdated; aimed at PhDs in physics/natural sciences.
+- Gu & Bourne (2007): an experience-based Ten Simple Rules guide, not a systematic review.
+- Botham et al. (2017): the alignment requirement for “why it must be done now” comes from biomedical K-series grants; transferring it to other fields requires adjustment.
+- Bourne (2007): it is about oral presentations; only the “one message” test is borrowed here, not a study of topic choice.

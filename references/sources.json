@@ -88,7 +88,9 @@
       "override": {
         "title": "The craft of research",
         "edition": "4"
-      }
+      },
+      "note_en": "Research starts from a concrete problem: first find the problem, then frame it as an answerable research question, and test its value with the 'so what?' question. The book uses the claim–reason–evidence–qualification model of argument to turn a vague interest into a testable research design.",
+      "caveat_en": "Aimed at humanities, social science, and general research writing; experimental work needs methodology sources for its specific procedures."
     },
     {
       "id": "10.1371/journal.pcbi.1005619",
@@ -155,7 +157,9 @@
       "note": "一篇论文只讲一件事：按'背景—问题—方法—结果—意义'组织单一主线，每段只承担一个功能，段首句先给判断。若不能用一句话说清论文的贡献，说明研究还没想清楚。",
       "caveat": "面向实验/计算科学的论文结构建议；不是期刊格式指南。",
       "cite_year": "2017",
-      "year_label": "2017"
+      "year_label": "2017",
+      "note_en": "A paper makes one point: organize it around a single through-line of context–problem–method–results–significance, with each paragraph serving one function and its first sentence stating the point. If you cannot state the paper's contribution in one sentence, the research is not yet thought through.",
+      "caveat_en": "Structure advice for experimental and computational science papers; not a journal formatting guide."
     },
     {
       "id": "10.1002/adma.200400767",
@@ -193,7 +197,9 @@
       "note": "写论文前先回答四个问题：问题是什么、为什么重要、解决方案是什么、证据是什么。论文是写给忙碌同行的，结构应让读者尽快抓住贡献，而不是按时间记录工作流程。",
       "caveat": "作者个人经验，以化学/材料领域为例。",
       "cite_year": "2004",
-      "year_label": "2004"
+      "year_label": "2004",
+      "note_en": "Before writing, answer four questions: What is the problem? Why does it matter? What is the solution? What is the evidence? A paper is written for busy colleagues, so its structure should let readers grasp the contribution quickly rather than chronicle the workflow in chronological order.",
+      "caveat_en": "Personal experience of the author, drawing on chemistry and materials examples."
     },
     {
       "id": "10.1371/journal.pcbi.1003453",
@@ -244,7 +250,9 @@
       "note": "把写作当作研究设计的延伸：先明确要回答的问题、目标读者与核心贡献，再检查标题、摘要、引言、方法、结果、讨论是否都在为同一个主张服务。",
       "caveat": "Ten Simple Rules 系列的经验性建议，非系统评价。",
       "cite_year": "2014",
-      "year_label": "2014"
+      "year_label": "2014",
+      "note_en": "Treat writing as an extension of research design: first clarify the question you are answering, the target readers, and the core contribution, then check whether the title, abstract, introduction, methods, results, and discussion all serve the same claim.",
+      "caveat_en": "Experience-based advice from the Ten Simple Rules series, not a systematic review."
     },
     {
       "id": "10.1371/journal.pcbi.1005863",
@@ -333,7 +341,9 @@
       "note": "写研究计划或基金申请时，先讲清领域缺口与'为什么现在必须做'，再让目标、假设、实验路径、风险应对与评价标准互相对齐；评审看的是'想法—路径—产出'是否闭合。",
       "caveat": "面向美国生物医学职业发展基金（K 系列）申请；通用框架可迁移，具体规则按资助机构调整。",
       "cite_year": "2017",
-      "year_label": "2017"
+      "year_label": "2017",
+      "note_en": "When writing a research plan or grant proposal, first state the gap in the field and why the work must be done now, then align objectives, hypotheses, experimental path, risk mitigation, and evaluation criteria. Reviewers check whether the idea–path–output loop closes.",
+      "caveat_en": "Aimed at US biomedical career development (K-series) awards; the general framework transfers, but specific rules follow the funder."
     },
     {
       "id": "hamming-1986-you-your",
@@ -365,7 +375,9 @@
       "note": "科研产出高度取决于问题选择：要持续追问领域里'最重要的问题是什么'，做有长期复利的工作，并主动把想法讲给能挑战你的人听。好问题比好方法更稀缺。",
       "caveat": "1986 年在 Bellcore 的演讲（J. F. Kaiser 整理文字稿），面向计算机/数学研究者；经验之谈，非实证研究。",
       "cite_year": "1986",
-      "year_label": "1986, March 7"
+      "year_label": "1986, March 7",
+      "note_en": "Research output depends heavily on problem choice: keep asking what the most important problems in the field are, work on things that compound over the long term, and actively present ideas to people who will challenge them. Good problems are scarcer than good methods.",
+      "caveat_en": "A 1986 talk at Bellcore (transcript edited by J. F. Kaiser), aimed at computing and mathematics researchers; experience-based, not empirical research."
     },
     {
       "id": "nielsen-2004-principles-effective",
@@ -397,7 +409,9 @@
       "note": "有效研究者会主动经营自己的研究：保持长期愿景与短期目标的张力，对自己的强项和短板诚实，并把问题改写成多种表述以寻找突破口；作者区分'解题者'与'出题者'两种风格。",
       "caveat": "2004 年分节连载的个人博客长文；原站当前不可访问，本条用 Wayback 存档链接。",
       "cite_year": "2004",
-      "year_label": "2004"
+      "year_label": "2004",
+      "note_en": "Effective researchers actively manage their own research: they hold the tension between a long-term vision and short-term goals, are honest about their strengths and weaknesses, and reformulate problems in multiple ways to find traction. The author distinguishes 'problem solvers' from 'problem choosers.'",
+      "caveat_en": "A long personal blog essay serialized in sections in 2004; the original site is currently unreachable, so this entry uses a Wayback archive link."
     },
     {
       "id": "steinhardt-2018-research-as",
@@ -429,7 +443,9 @@
       "note": "研究是在高不确定性任务序列中做决策：按'单位时间内最快降低不确定性'排序，而不是按'从易到难'；把任务拆成 20 分钟到 2 小时的小块，优先做能证伪当前假设的实验。",
       "caveat": "作者自述的经验框架；页面未标日期，2018 据页面源码与作者站点（简报原记 2015）。",
       "cite_year": "2018",
-      "year_label": "2018"
+      "year_label": "2018",
+      "note_en": "Research is decision-making over a sequence of tasks under high uncertainty: prioritize by which task reduces uncertainty fastest per unit of time, not by easy-to-hard; break tasks into 20-minute to 2-hour chunks, and favor experiments that can falsify the current hypothesis.",
+      "caveat_en": "The author's self-described experience-based framework; the page carries no date, and 2018 comes from the page source and the author's site (earlier noted as 2015)."
     },
     {
       "id": "karpathy-2016-survival-guide",
@@ -461,7 +477,9 @@
       "note": "把读博当作一场马拉松：选一个能长期积累的方向，重视写作、表达与反馈，主动经营导师和同行关系，接受研究中的随机性与低谷。",
       "caveat": "个人博客的读博指南，面向 AI/计算机方向；经验之谈，要点据通行介绍。",
       "cite_year": "2016",
-      "year_label": "2016, September 7"
+      "year_label": "2016, September 7",
+      "note_en": "Treat a PhD as a marathon: pick a direction that accumulates over the long run, value writing, communication, and feedback, actively cultivate relationships with advisors and peers, and accept the randomness and lows of research.",
+      "caveat_en": "A personal blog guide to the PhD aimed at AI and computing; experience-based, with points drawn from its general reception."
     },
     {
       "id": "10.1242/jcs.033340",
@@ -506,7 +524,9 @@
       "year_label": "2008",
       "override": {
         "page": "1771"
-      }
+      },
+      "note_en": "The hardest thing in research is not not knowing but knowing what you do not know: the feeling of stupidity that comes when you shift from solving problems to finding them is normal—it marks entry into real research.",
+      "caveat_en": "A one-page essay in Journal of Cell Science; useful for reassuring and encouraging students, not a methodology."
     },
     {
       "id": "10.1145/1273445.1273458",
@@ -548,7 +568,9 @@
       "note": "读论文分三遍：第一遍读标题、摘要、引言、结论与图表，判断是否相关；第二遍读方法与证据，弄清主张如何成立；第三遍才逐行推演，只留给少数真正需要的论文。",
       "caveat": "面向计算机系统的三遍读法；不涉及文献综述的组织方法。",
       "cite_year": "2007",
-      "year_label": "2007"
+      "year_label": "2007",
+      "note_en": "The three-pass approach: a first pass over the title, abstract, introduction, conclusions, and figures to judge relevance; a second pass over methods and evidence to see how the claims hold up; and only a third, line-by-line pass reserved for the few papers you truly need.",
+      "caveat_en": "A three-pass approach aimed at computer systems; it does not cover how to organize a literature review."
     },
     {
       "id": "10.1371/journal.pcbi.1003149",
@@ -599,7 +621,9 @@
       "note": "文献综述不是文献摘要的堆叠，而是围绕一个明确问题、按主题或方法脉络组织证据，指出共识、分歧与空白；先搭结构再写作，避免'一篇一段'的罗列。",
       "caveat": "Ten Simple Rules 系列的经验性指南。",
       "cite_year": "2013",
-      "year_label": "2013"
+      "year_label": "2013",
+      "note_en": "A literature review is not a pile of summaries: it organizes evidence around a clear question and along thematic or methodological lines, identifying consensus, disagreement, and gaps. Build the structure before writing, and avoid one-paragraph-per-paper listing.",
+      "caveat_en": "An experience-based guide from the Ten Simple Rules series."
     },
     {
       "id": "adler-1972-how-read",
@@ -638,7 +662,9 @@
       "year_label": "1972",
       "override": {
         "publisher": "Simon & Schuster"
-      }
+      },
+      "note_en": "Reading has levels: elementary reading, inspectional reading (quickly judging what a book is about and how it is organized), analytical reading (conversing with the author and extracting the argument), and syntopical reading (comparing several books around one question). Before reading a book, ask what it is about, whether it is right, and what it has to do with you.",
+      "caveat_en": "The book addresses general reading and classic works, not research literature management; this entry is the 1972 revised edition."
     },
     {
       "id": "10.2307/4132319",
@@ -696,7 +722,9 @@
       "note": "好的文献综述要先建立概念结构：定义核心概念并分类，再按概念矩阵组织文献，从而识别已有研究的空白，把综述变成后续研究的论证基础。",
       "caveat": "面向信息系统领域；以概念为中心的综述方法，不适用于所有学科。",
       "cite_year": "2002",
-      "year_label": "2002"
+      "year_label": "2002",
+      "note_en": "A good literature review first builds a conceptual structure: define and classify core concepts, then organize the literature in a concept matrix to identify gaps and turn the review into an argumentative foundation for later research.",
+      "caveat_en": "Aimed at information systems; this concept-centered review method does not suit every discipline."
     },
     {
       "id": "10.1037/0033-2909.118.2.172",
@@ -737,7 +765,9 @@
       "year_label": "1995",
       "override": {
         "title": "Writing a review article for Psychological Bulletin"
-      }
+      },
+      "note_en": "A review article should center on a contested theoretical question: state the consensus and the disagreements first, then develop the evidence logically so readers see why this review is needed now. It is an argued article, not a collection of abstracts.",
+      "caveat_en": "A writing guide aimed at Psychological Bulletin; specific journal requirements vary."
     },
     {
       "id": "10.1371/journal.pcbi.1004961",
@@ -850,7 +880,9 @@
       "note": "统计实践从设计开始：明确要估计的效应与变异来源，保证样本量与随机化，区分验证性分析与探索性分析，报告不确定性而不是只报 p 值。",
       "caveat": "Ten Simple Rules 系列的经验性建议。",
       "cite_year": "2016",
-      "year_label": "2016"
+      "year_label": "2016",
+      "note_en": "Statistical practice starts at design: specify the effect to be estimated and the sources of variation, ensure adequate sample size and randomization, distinguish confirmatory from exploratory analysis, and report uncertainty rather than only p values.",
+      "caveat_en": "Experience-based advice from the Ten Simple Rules series."
     },
     {
       "id": "shadish-2002-experimental-quasi",
@@ -890,7 +922,9 @@
       "note": "因果推断的关键是区分随机实验与准实验：设计要明确因果主张、比较组、时间结构与可忽略性假设；不能随机分配时，要系统考虑选择、成熟、历史、回归等偏差来源。",
       "caveat": "经典教科书（2002），偏社会科学与项目评估；不是某一学科的实验操作手册。",
       "cite_year": "2002",
-      "year_label": "2002"
+      "year_label": "2002",
+      "note_en": "Causal inference hinges on distinguishing randomized experiments from quasi-experiments: a design must specify the causal claim, comparison groups, temporal structure, and ignorability assumptions; without random assignment, systematically consider selection, maturation, history, regression, and other threats.",
+      "caveat_en": "A classic textbook (2002) oriented to social science and program evaluation; not an operations manual for any one discipline's experiments."
     },
     {
       "id": "10.1073/pnas.1708274114",
@@ -991,7 +1025,9 @@
       "note": "预注册把假设、分析计划与决策规则在研究前固定并公开，使验证性研究与探索性研究可以区分；它不禁止探索，而是让探索被明确标注为探索。",
       "caveat": "以心理学/社会科学为例；预注册不能替代好的设计。",
       "cite_year": "2018",
-      "year_label": "2018"
+      "year_label": "2018",
+      "note_en": "Preregistration fixes and makes public the hypotheses, analysis plan, and decision rules before the study, allowing confirmatory and exploratory research to be distinguished. It does not forbid exploration; it requires exploration to be labeled as such.",
+      "caveat_en": "Draws on psychology and social science examples; preregistration does not substitute for good design."
     },
     {
       "id": "montgomery-2017-design-analysis",
@@ -1023,7 +1059,9 @@
       "note": "实验设计是用最少资源获得可靠因果信息：随机化、区组、重复、析因设计与响应面方法决定了能估计哪些效应以及估计的精度。",
       "caveat": "工程统计教材，偏析因/响应面；不覆盖定性设计。",
       "cite_year": "2017",
-      "year_label": "2017"
+      "year_label": "2017",
+      "note_en": "Experimental design is about getting reliable causal information with the least resources: randomization, blocking, replication, factorial designs, and response surface methods determine which effects can be estimated and with what precision.",
+      "caveat_en": "An engineering statistics textbook focused on factorial and response surface designs; it does not cover qualitative designs."
     },
     {
       "id": "10.1177/0956797611417632",
@@ -1097,7 +1135,9 @@
       "note": "研究者自由度（何时停止收数据、排除哪些被试、控制哪些变量、报告哪些因变量）足以让'显著结果'变成任意选择的结果；透明报告所有决策、预先设定分析方案是避免自欺的最低要求。",
       "caveat": "基于实验心理学的演示与模拟；偏差大小随领域而异。",
       "cite_year": "2011",
-      "year_label": "2011"
+      "year_label": "2011",
+      "note_en": "Researcher degrees of freedom—when to stop collecting data, which participants to exclude, which covariates to control, which dependent variables to report—are enough to turn a 'significant result' into an arbitrary choice. Transparently reporting every decision and prespecifying the analysis plan is the minimum for avoiding self-deception.",
+      "caveat_en": "Demonstrations and simulations from experimental psychology; the size of the bias varies by field."
     },
     {
       "id": "10.1371/journal.pcbi.1003285",
@@ -1184,7 +1224,9 @@
       "note": "复现性不是最后打包一下，而是贯穿日常：所有中间结果由脚本生成、原始数据只读、用版本控制和参数文件记录每一步，并保留能一键重跑的入口。",
       "caveat": "面向计算科学；侧重技术实践，不覆盖实验记录的全部。",
       "cite_year": "2013",
-      "year_label": "2013"
+      "year_label": "2013",
+      "note_en": "Reproducibility is not a final packaging step but a daily practice: generate all intermediate results by script, keep raw data read-only, record every step with version control and parameter files, and keep a one-command entry point to rerun everything.",
+      "caveat_en": "Aimed at computational science; focused on technical practice and not a complete treatment of lab records."
     },
     {
       "id": "10.1371/journal.pcbi.1004947",
@@ -1426,7 +1468,9 @@
       "year_label": "2016",
       "override": {
         "title": "Ten simple rules for taking advantage of Git and GitHub"
-      }
+      },
+      "note_en": "Git/GitHub is more than code hosting: use branches to manage experiments, issues to track to-dos and discussion, and README and environment files to document how to reproduce, turning research collaboration into an auditable version history.",
+      "caveat_en": "Aimed at computational and bioinformatics projects; does not address sensitive-data compliance."
     },
     {
       "id": "10.1038/sdata.2016.18",
@@ -2183,7 +2227,9 @@
       "year_label": "2016",
       "override": {
         "page": "160018"
-      }
+      },
+      "note_en": "Reusable scientific data should be FAIR—findable, accessible, interoperable, and reusable: data, metadata, and persistent identifiers deserve the same care as papers.",
+      "caveat_en": "FAIR is a data management principle, not a requirement that all data be open."
     },
     {
       "id": "10.1371/journal.pcbi.1003542",
@@ -2402,7 +2448,9 @@
       "note": "科学数据需要'养'：从项目开始就规划命名、目录、元数据、备份与存档，记录数据如何产生、由谁维护、如何引用，而不是等到投稿前才收拾。",
       "caveat": "经验性 Ten Simple Rules。",
       "cite_year": "2014",
-      "year_label": "2014"
+      "year_label": "2014",
+      "note_en": "Scientific data needs stewardship: plan naming, directory structure, metadata, backup, and archiving from the start of a project, recording how data were produced, who maintains them, and how to cite them—rather than tidying up before submission.",
+      "caveat_en": "Experience-based Ten Simple Rules."
     },
     {
       "id": "karpathy-2019-recipe-training",
@@ -2434,7 +2482,9 @@
       "note": "训练模型前先用小数据集把模型过拟合，确认流程无误；之后逐步增加复杂度，每次只改一件事并对照损失曲线与日志定位问题，警惕数据泄漏和验证集污染。",
       "caveat": "面向深度学习的经验清单；不适用于传统统计实验。",
       "cite_year": "2019",
-      "year_label": "2019, April 25"
+      "year_label": "2019, April 25",
+      "note_en": "Before training on the full dataset, overfit the model on a small subset to confirm the pipeline is correct; then add complexity gradually, changing one thing at a time and diagnosing problems against loss curves and logs. Watch for data leakage and validation-set contamination.",
+      "caveat_en": "An experience-based checklist for deep learning; not applicable to traditional statistical experiments."
     },
     {
       "id": "pineau-2021-improving-reproducibility",
@@ -2494,7 +2544,9 @@
       "note": "可复现性需要把代码、数据、环境、随机种子与计算资源一并报告；NeurIPS 2019 可复现性报告（含调查与检查清单）说明，公开代码和详细实验说明能显著提高结果被复现的概率。",
       "caveat": "机器学习会议的报告与调查；结论以 ML 实验为主。",
       "cite_year": "2021",
-      "year_label": "2021"
+      "year_label": "2021",
+      "note_en": "Reproducibility requires reporting code, data, environment, random seeds, and compute together; the NeurIPS 2019 reproducibility report (survey plus checklist) argues that releasing code and detailed experimental descriptions significantly increases the chance results can be reproduced.",
+      "caveat_en": "A machine learning conference report and survey; conclusions are based mainly on ML experiments."
     },
     {
       "id": "schimel-2012-writing-science",
@@ -2526,7 +2578,9 @@
       "note": "科学写作是把研究讲成一个'故事'：明确核心问题与主要发现，按'问题—结果—意义'安排叙事，让每一节都推进同一个论点；先定故事线，再写句子。",
       "caveat": "面向生态/自然科学写作；'故事'不等于编造叙事。",
       "cite_year": "2012",
-      "year_label": "2012"
+      "year_label": "2012",
+      "note_en": "Scientific writing tells research as a story: identify the core question and main finding, structure the narrative as question–results–implications, and let every section advance the same argument. Fix the storyline before writing sentences.",
+      "caveat_en": "Aimed at ecology and natural science writing; 'story' does not mean inventing a narrative."
     },
     {
       "id": "10.1007/978-1-4419-8288-9",
@@ -2568,7 +2622,9 @@
       "override": {
         "publisher": "Springer",
         "edition": "4"
-      }
+      },
+      "note_en": "Technical writing first analyzes the audience, purpose, and occasion before deciding on detail and structure; sentences should avoid ambiguity and put the emphasis where the reader expects it, with figures and text dividing the labor.",
+      "caveat_en": "Uses engineering and technical writing examples; covers papers, reports, proposals, and other genres."
     },
     {
       "id": "10.1142/p605",
@@ -2614,7 +2670,9 @@
       "override": {
         "publisher": "Imperial College Press",
         "year": 2010
-      }
+      },
+      "note_en": "Each section of a research paper has a fixed rhetorical function: the introduction establishes the gap and objective, the methods establish credibility, the results report only findings, and the discussion interprets significance and limitations. Write the functional sentence of each section first, then fill in details.",
+      "caveat_en": "A writing textbook for non-native English speakers; examples are mainly from science and engineering papers."
     },
     {
       "id": "10.7208/chicago/9780226041377.001.0001",
@@ -2674,7 +2732,9 @@
             "given": "Howard S."
           }
         ]
-      }
+      },
+      "note_en": "The obstacle to academic writing is usually not technique but perfectionism—having to get it right the first time—and identity anxiety. Write first and revise later; treat writing as a daily craft rather than waiting for inspiration.",
+      "caveat_en": "Aimed at sociologists and humanities scholars; personal, essayistic advice."
     },
     {
       "id": "peyton-jones-2016-how",
@@ -2706,7 +2766,9 @@
       "note": "写论文的目标是让读者接受一个想法：从'问题—洞见—结果'三句话出发，先写引言和结论，再写方法；用具体例子解释核心洞见，删掉与主线无关的细节。",
       "caveat": "面向计算机科学论文的演讲；具体格式因领域而异。",
       "cite_year": "2016",
-      "year_label": "2016"
+      "year_label": "2016",
+      "note_en": "The goal of writing a paper is to get readers to accept an idea: start from the three sentences problem–insight–results, write the introduction and conclusion before the methods, explain the core insight with a concrete example, and cut details unrelated to the main line.",
+      "caveat_en": "A talk aimed at computer science papers; specific formats vary by field."
     },
     {
       "id": "10.1371/journal.pcbi.1003833",
@@ -2768,7 +2830,9 @@
       "note": "图是为了让读者在最短时间看见数据：按信息选图型（分布用点/箱线、关系用散点、趋势用线），去掉无信息的装饰，保证字号与颜色可读，并让图能脱离正文独立读懂。",
       "caveat": "面向科研图表；不含交互式可视化。",
       "cite_year": "2014",
-      "year_label": "2014"
+      "year_label": "2014",
+      "note_en": "Figures exist so readers can see the data in the shortest time: choose the chart type by the message (points or box plots for distributions, scatter plots for relationships, lines for trends), strip uninformative decoration, keep fonts and colors readable, and make each figure understandable without the text.",
+      "caveat_en": "Aimed at scientific figures; does not cover interactive visualization."
     },
     {
       "id": "10.1371/journal.pcbi.0030102",
@@ -2818,7 +2882,9 @@
       "note": "海报是'30 秒内能被读懂'的研究摘要：一个核心信息、清晰的标题与图，按'目的—方法—结果—结论'布局，留白比塞满更有说服力。",
       "caveat": "经验性 Ten Simple Rules；不同会议的尺寸规范不同。",
       "cite_year": "2007",
-      "year_label": "2007"
+      "year_label": "2007",
+      "note_en": "A poster is a research summary readable in 30 seconds: one core message, a clear title and figures, laid out as objective–methods–results–conclusion, with whitespace more persuasive than crowding.",
+      "caveat_en": "Experience-based Ten Simple Rules; size requirements vary by conference."
     },
     {
       "id": "10.1371/journal.pcbi.0030077",
@@ -2856,7 +2922,9 @@
       "note": "口头报告要围绕听众能带走的一条信息：控制语速与时间，每页只讲一件事，用图不用字，提前演练并准备被提问；报告不是把论文念一遍。",
       "caveat": "经验性 Ten Simple Rules。",
       "cite_year": "2007",
-      "year_label": "2007"
+      "year_label": "2007",
+      "note_en": "A talk should center on one message the audience can take away: control pace and time, make one point per slide, use figures rather than text, rehearse in advance, and prepare for questions. A talk is not reading the paper aloud.",
+      "caveat_en": "Experience-based Ten Simple Rules."
     },
     {
       "id": "tufte-2001-visual-display",
@@ -2888,7 +2956,9 @@
       "note": "好的统计图形以'数据墨水比'为核心：少用装饰性网格、阴影和 3D 效果，让每一滴墨水都用来呈现数据；小多图、散点图与直接标注比花哨图表更能显示结构。",
       "caveat": "经典视觉设计著作；部分极端主张（如极简坐标轴）有争议。",
       "cite_year": "2001",
-      "year_label": "2001"
+      "year_label": "2001",
+      "note_en": "Good statistical graphics center on the data–ink ratio: minimize decorative gridlines, shading, and 3D effects so every drop of ink presents data; small multiples, scatter plots, and direct labeling reveal structure better than flashy charts.",
+      "caveat_en": "A classic work on visual design; some extreme prescriptions (such as minimal axes) are contested."
     },
     {
       "id": "10.1371/journal.pbio.1002128",
@@ -2962,7 +3032,9 @@
       "note": "只画均值柱状图加误差线会掩盖数据分布和离群值；应直接展示个体数据点（散点、箱线、小提琴或点图），并说明样本量与统计方法。",
       "caveat": "基于生物医学期刊的图表审查；面向小样本实验。",
       "cite_year": "2015",
-      "year_label": "2015"
+      "year_label": "2015",
+      "note_en": "Bar charts of means with error bars hide the distribution and outliers; show individual data points directly (scatter, box, violin, or dot plots) and state the sample size and statistical method.",
+      "caveat_en": "Based on a figure audit of biomedical journals; aimed at small-sample experiments."
     },
     {
       "id": "10.1371/journal.pcbi.0020110",
@@ -3012,7 +3084,9 @@
       "note": "审稿是帮助编辑和作者改进论文：先读摘要判断贡献，再看方法是否支撑结论、证据是否充分、表述是否清楚；评价对事不对人，并给出可操作的修改建议。",
       "caveat": "经验性 Ten Simple Rules；不是审稿伦理的完整规范。",
       "cite_year": "2006",
-      "year_label": "2006"
+      "year_label": "2006",
+      "note_en": "Reviewing helps editors and authors improve a paper: read the abstract to judge the contribution, then check whether the methods support the conclusions, the evidence is sufficient, and the writing is clear. Critique the work, not the person, and give actionable revision suggestions.",
+      "caveat_en": "Experience-based Ten Simple Rules; not a complete code of review ethics."
     },
     {
       "id": "10.1371/journal.pcbi.1005730",
@@ -3052,7 +3126,9 @@
       "note": "回复审稿人要逐条回应：先感谢，再复述对方的关切，说明你改了什么或为什么这样改；即使不同意，也要给出证据与礼貌的论证，并标出修改稿中的位置。",
       "caveat": "经验性 Ten Simple Rules。",
       "cite_year": "2017",
-      "year_label": "2017"
+      "year_label": "2017",
+      "note_en": "Respond to reviewers point by point: thank them, restate their concern, and explain what you changed or why you changed it that way. Even when you disagree, give evidence and a courteous argument, and indicate where the revision addresses the point.",
+      "caveat_en": "Experience-based Ten Simple Rules."
     },
     {
       "id": "10.1371/journal.pcbi.1014359",
@@ -3117,7 +3193,9 @@
       "note": "写审稿意见要围绕'论文是否回答了它提出的问题、证据是否足够、读者能否读懂'展开：先给总体判断，再分条列具体问题与建议，避免情绪化语言。",
       "caveat": "2026 年 PLOS Comput Biol 的 Ten Simple Rules；要点据标题与系列体例，未核全文。",
       "cite_year": "2026",
-      "year_label": "2026"
+      "year_label": "2026",
+      "note_en": "A review should address whether the paper answers the question it poses, whether the evidence is sufficient, and whether readers can follow it: give an overall judgment first, then list specific problems and suggestions point by point, avoiding emotional language.",
+      "caveat_en": "A 2026 PLOS Computational Biology Ten Simple Rules piece; points are based on the title and the series format, not verified against the full text."
     },
     {
       "id": "10.1002/asi.22784",
@@ -3207,7 +3285,9 @@
       "note": "同行评审存在作者—审稿人关系、性别、机构声望、创新性偏好等系统性偏差；理解这些偏差能让作者在写作与回复中更主动地减少误解，也让审稿人更自觉。",
       "caveat": "文献综述（JASIST）；偏差大小随领域与评审形式而异。",
       "cite_year": "2013",
-      "year_label": "2013"
+      "year_label": "2013",
+      "note_en": "Peer review exhibits systematic biases—author–reviewer relationships, gender, institutional prestige, and preferences for novelty; understanding them helps authors reduce misunderstandings in writing and responses and makes reviewers more self-aware.",
+      "caveat_en": "A literature review in JASIST; the magnitude of bias varies by field and review format."
     },
     {
       "id": "10.1037/0000109-000",
@@ -3250,7 +3330,9 @@
         "title": "How to write a lot: A practical guide to productive academic writing",
         "edition": "2",
         "year": 2018
-      }
+      },
+      "note_en": "Academic writing depends on a schedule, not inspiration: set fixed writing times, use writing groups and tracking to sustain output, and replace 'finding time to write' with 'scheduling time to write.' Writing is a trainable habit.",
+      "caveat_en": "Aimed at psychology and social science writers; some advice reflects personal experience."
     },
     {
       "id": "feibelman-2011-phd-is",
@@ -3282,7 +3364,9 @@
       "note": "博士训练不等于职业准备：要主动经营可见度、发表、人脉、申请与职业规划；导师、项目和运气只是外部条件，职业需要自己去设计。",
       "caveat": "面向物理学/自然科学博士；写于 1990 年代，部分制度信息已过时。",
       "cite_year": "2011",
-      "year_label": "2011"
+      "year_label": "2011",
+      "note_en": "Doctoral training is not career preparation: actively manage visibility, publications, networks, applications, and career planning; advisors, projects, and luck are only external conditions—you have to design your own career.",
+      "caveat_en": "Aimed at physics and natural science PhDs; written in the 1990s, so some institutional details are outdated."
     },
     {
       "id": "10.1145/197149.197154",
@@ -3327,7 +3411,9 @@
       "year_label": "1994",
       "override": {
         "title": "How to succeed in graduate school: A guide for students and advisors: Part I of II"
-      }
+      },
+      "note_en": "The biggest difficulties in graduate school are lack of structure and information asymmetry: clarify goals early, communicate proactively with your advisor, keep a research log and a literature database, set weekly and monthly goals, and learn to ask peers for help.",
+      "caveat_en": "Aimed at computing graduate students; published in two parts in ACM Crossroads in 1994/1995, and this entry is Part 1."
     },
     {
       "id": "10.1371/journal.pcbi.0030229",
@@ -3377,7 +3463,9 @@
       "note": "研究生要把自己当初级合作者：选导师与课题看匹配度，主动提出计划与阶段目标，定期汇报进展，学会写论文、做报告和处理反馈。",
       "caveat": "Ten Simple Rules 经验性指南。",
       "cite_year": "2007",
-      "year_label": "2007"
+      "year_label": "2007",
+      "note_en": "Graduate students should act as junior collaborators: choose advisors and projects for fit, proactively propose plans and milestones, report progress regularly, and learn to write papers, give talks, and handle feedback.",
+      "caveat_en": "An experience-based Ten Simple Rules guide."
     },
     {
       "id": "orwell-1946-politics-english",
@@ -3409,7 +3497,9 @@
       "note": "政治与学术语言常被现成短语、死隐喻和空洞套话占据；好的写作要问'我到底想说什么'，用具体、简短、主动的句子，删掉为了显得高深的词。",
       "caveat": "1946 年的随笔，不是学术写作规范；其规则带时代色彩，宜作原则而非教条。",
       "cite_year": "1946",
-      "year_label": "1946, April"
+      "year_label": "1946, April",
+      "note_en": "Political and academic language is often overrun by ready-made phrases, dead metaphors, and hollow clichés; good writing asks 'what am I really trying to say,' uses concrete, short, active sentences, and cuts words used to sound profound.",
+      "caveat_en": "A 1946 essay, not a style manual for academic writing; its rules are dated and should be treated as principles, not dogma."
     },
     {
       "id": "pinker-2014-sense-style",
@@ -3441,7 +3531,9 @@
       "note": "好的非虚构写作要理解读者的认知：用'经典风格'把已知信息放句首、新信息放句尾，避免名词化和不必要的术语；清晰不是浅薄，而是把复杂的事讲明白。",
       "caveat": "面向大众非虚构写作；学术论文的惯例不完全适用。",
       "cite_year": "2014",
-      "year_label": "2014"
+      "year_label": "2014",
+      "note_en": "Good nonfiction writing understands how readers think: use the 'classic style' to put given information at the start of a sentence and new information at the end, avoid nominalizations and unnecessary jargon. Clarity is not shallowness; it is making complex things understandable.",
+      "caveat_en": "Aimed at general nonfiction; academic paper conventions do not fully apply."
     },
     {
       "id": "strunk-2000-elements-style",
@@ -3477,7 +3569,9 @@
       "note": "写作要简洁：删去多余的词，用主动语态，把相关的话放在一起，用具体词而不是抽象名词；'省略不必要的词'是清晰的第一要务。",
       "caveat": "20 世纪美国英语的传统规范；部分规则（如禁用被动语态）已被现代文体学修正。",
       "cite_year": "2000",
-      "year_label": "2000"
+      "year_label": "2000",
+      "note_en": "Write concisely: cut needless words, use the active voice, put related words together, and prefer concrete words to abstract nouns; 'omit needless words' is the first rule of clarity.",
+      "caveat_en": "A traditional 20th-century American English standard; some rules (such as banning the passive voice) have been revised by modern stylistics."
     },
     {
       "id": "gopen-1990-science-scientific",
@@ -3513,7 +3607,9 @@
       "note": "读者按句子结构而不是按作者意图来理解：把已知信息放句首、把要强调的新信息放句尾，让主语与动词靠近，保持段落的'话题—评论'结构，读者就能更准确地抓住意思。",
       "caveat": "基于英语修辞经验；规则是倾向性的，不是绝对语法。",
       "cite_year": "1990",
-      "year_label": "1990"
+      "year_label": "1990",
+      "note_en": "Readers interpret by sentence structure rather than authorial intent: put given information at the start and the new information to stress at the end, keep subject and verb close, and maintain the topic–comment structure of paragraphs, and readers will grasp the meaning more accurately.",
+      "caveat_en": "Based on English rhetorical experience; the rules are tendencies, not absolute grammar."
     },
     {
       "id": "sword-2012-stylish-academic",
@@ -3545,7 +3641,9 @@
       "note": "对学术文体的抽样分析发现，'好的学术写作'并不等于堆砌术语：受好评的学术文本往往使用具体动词、清晰的叙事结构和个人化表达，而不是抽象名词与黑话。",
       "caveat": "基于学术文本的抽样与体裁分析；'好'的标准带学科差异。",
       "cite_year": "2012",
-      "year_label": "2012"
+      "year_label": "2012",
+      "note_en": "A sample-based analysis of academic style finds that 'good academic writing' is not piling on jargon: well-regarded academic texts tend to use concrete verbs, clear narrative structure, and personal expression rather than abstract nouns and buzzwords.",
+      "caveat_en": "Based on sampling and genre analysis of academic texts; what counts as 'good' varies by discipline."
     },
     {
       "id": "10.1126/sciadv.adt3813",
@@ -3644,7 +3742,9 @@
       "year_label": "2025",
       "override": {
         "page": "eadt3813"
-      }
+      },
+      "note_en": "LLM-assisted writing leaves 'excess vocabulary' in text: words such as delve and underscore rose abnormally in frequency after ChatGPT's release; such stock phrases are detectable and remind authors not to let model boilerplate replace their own voice.",
+      "caveat_en": "A word-frequency analysis of biomedical literature; it cannot determine whether an individual paper was written by an LLM."
     },
     {
       "id": "10.2307/1958356",
@@ -3682,7 +3782,9 @@
       "note": "提出“概念拉伸”（conceptual stretching）：把源自某一语境的概念不加限定地推广到别的语境，会让概念外延扩张、内涵变空；比较研究要沿“抽象阶梯”明确概念层次与适用范围。支持：跨语言/跨语境直接搬运术语容易造成混淆。",
       "caveat": "比较政治学的概念方法论论文，不是翻译研究；不提供具体术语的译法。",
       "cite_year": "1970",
-      "year_label": "1970"
+      "year_label": "1970",
+      "note_en": "Introduces conceptual stretching: extending a concept from one context to another without qualification expands its extension and empties its intension; comparative research should specify conceptual levels and scope along the ladder of abstraction. Supports: transferring terms directly across languages or contexts easily causes confusion.",
+      "caveat_en": "A conceptual-methodology paper in comparative politics, not translation studies; it does not provide translations for specific terms."
     },
     {
       "id": "10.1016/j.esp.2007.06.001",
@@ -3720,7 +3822,9 @@
       "note": "用大型学术英语语料比较不同学科学术论文中四词词块（lexical bundles）的使用：不同学科有各自惯用的表达套路与功能分布；学术写作的“地道”是学科社群惯例，不只是通用语法。",
       "caveat": "语料为英语学术论文，结论是语料统计规律而非写作规范；未核全文。",
       "cite_year": "2008",
-      "year_label": "2008"
+      "year_label": "2008",
+      "note_en": "Uses a large corpus of academic English to compare four-word lexical bundles across disciplines: fields have their own conventional phrases and functional distributions; sounding 'natural' in academic writing is a disciplinary community convention, not just general grammar.",
+      "caveat_en": "The corpus consists of English research articles, and the findings are corpus statistics, not writing rules; not verified against the full text."
     },
     {
       "id": "swales-1990-genre-analysis",
@@ -3752,7 +3856,9 @@
       "note": "提出“话语社群”（discourse community）与体裁分析：学术论文是一种有规约的交际体裁，引言用 CARS 模型在既有文献的对话中给自己定位；阅读与写作学术文本先要识别“这是哪个社群的对话、它在回应谁”。",
       "caveat": "应用语言学/体裁分析专著，不是实证研究；CARS 模型后来有修订与批评；未核全文。",
       "cite_year": "1990",
-      "year_label": "1990"
+      "year_label": "1990",
+      "note_en": "Introduces the discourse community and genre analysis: the research article is a conventionalized communicative genre, and its introduction uses the CARS model to position the work within an ongoing conversation. Reading and writing academic texts starts with identifying which community's conversation this is and whom it answers.",
+      "caveat_en": "A monograph in applied linguistics and genre analysis, not an empirical study; the CARS model has since been revised and criticized; not verified against the full text."
     },
     {
       "id": "10.4324/9781315619187",
@@ -3790,7 +3896,9 @@
       "note": "系统讨论翻译中的“对等”问题：词层、语法层与语用层都存在非对等，直译或直接借用可能产生误导（如假朋友）；译者需识别语义场、搭配与语境差异后再选择。",
       "caveat": "翻译教材（第 3 版），面向翻译实践而非学术术语规范；不提供具体术语的标准译法。",
       "cite_year": "2018",
-      "year_label": "2018"
+      "year_label": "2018",
+      "note_en": "Systematically discusses equivalence in translation: non-equivalence exists at the word, grammatical, and pragmatic levels, so literal translation or direct borrowing can mislead (e.g., false friends); translators must recognize differences in semantic fields, collocation, and context before choosing.",
+      "caveat_en": "A translation textbook (3rd edition) aimed at translation practice rather than academic terminology standards; it does not provide standard translations for specific terms."
     },
     {
       "id": "bazerman-1988-shaping-written",
@@ -3822,7 +3930,9 @@
       "note": "用科学史材料说明实验论文这一体裁如何在社会活动系统中演化：论文不只是报告结果，而是在特定读者、机构与期刊惯例中建立事实、争取认同；写论文是参与一个持续的知识对话。",
       "caveat": "科学史/修辞学专著（案例以物理学为主），非量化研究。",
       "cite_year": "1988",
-      "year_label": "1988"
+      "year_label": "1988",
+      "note_en": "Uses history-of-science material to show how the experimental article evolved as a genre within systems of social activity: a paper does not merely report results but establishes facts and seeks assent among specific readers, institutions, and journal conventions; writing a paper means joining an ongoing knowledge conversation.",
+      "caveat_en": "A history of science and rhetoric monograph (case studies mainly from physics), not a quantitative study."
     },
     {
       "id": "10.1177/030631289019003001",
@@ -3883,7 +3993,9 @@
       "year_label": "1989",
       "override": {
         "title": "Institutional ecology, 'translations' and boundary objects: Amateurs and professionals in Berkeley's Museum of Vertebrate Zoology, 1907-39"
-      }
+      },
+      "note_en": "Introduces the boundary object: different communities and actors can cooperate on the same object while retaining different interpretations and uses; sharing a term or object does not mean sharing one meaning, and cross-community communication needs standardized methods and translatable boundary objects.",
+      "caveat_en": "A case study based on a natural history museum; the concept was later widely borrowed in management and STS with varying usage."
     },
     {
       "id": "10.7208/chicago/9780226458106.001.0001",
@@ -3921,7 +4033,9 @@
       "note": "科学共同体在范式内共享范例、术语与实践；危机与革命改变的不只是理论，还有“什么问题算问题、什么词指什么”。不同圈子术语不一致，常是范式差异的表征。",
       "caveat": "1962 年初版、1970 年第二版增补后记；此条按 1996 年芝加哥大学出版社版注册；“范式”用法有争议，不是精确操作定义。",
       "cite_year": "1996",
-      "year_label": "1996"
+      "year_label": "1996",
+      "note_en": "Scientific communities share exemplars, terminology, and practices within a paradigm; crises and revolutions change not only theories but also what counts as a question and what words refer to. Inconsistent terminology across groups is often a symptom of paradigmatic difference.",
+      "caveat_en": "First published in 1962, with a postscript added in the 1970 second edition; this entry is registered to the 1996 University of Chicago Press edition; 'paradigm' is contested and not a precise operational definition."
     },
     {
       "id": "10.1126/science.159.3810.56",
@@ -3966,7 +4080,9 @@
       "year_label": "1968",
       "override": {
         "title": "The Matthew effect in science: The reward and communication systems of science are considered"
-      }
+      },
+      "note_en": "The Matthew effect in science's reward system: already-renowned scholars and institutions receive visibility and resources disproportionate to their contributions, while lesser-known contributions are harder to see; the distribution of academic influence does not equal the distribution of contribution.",
+      "caveat_en": "A 1968 sociological analysis, not contemporary empirical work; it shows cumulative advantage in prestige and visibility and does not dismiss all citation metrics."
     },
     {
       "id": "10.1038/520429a",
@@ -4055,7 +4171,9 @@
       "year_label": "2015",
       "override": {
         "title": "Bibliometrics: The Leiden Manifesto for research metrics"
-      }
+      },
+      "note_en": "The Leiden Manifesto sets out ten principles for research evaluation: metrics should support rather than replace expert judgment, account for disciplinary differences, mission, and local context, and avoid misusing the journal impact factor to evaluate a single paper or an individual.",
+      "caveat_en": "A position statement, not empirical research; it opposes the misuse of metrics, not quantification itself."
     },
     {
       "id": "10.1016/j.respol.2017.06.006",
@@ -4117,7 +4235,9 @@
       "note": "用论文层面数据发现：高新颖性论文短期被引用更少、长期可能有更大影响；用短期引用指标评估研究会系统性低估新颖工作。",
       "caveat": "基于特定文献计量数据与作者对“新颖性”的操作定义，不能直接外推到所有领域；提示的是指标时间窗偏差。",
       "cite_year": "2017",
-      "year_label": "2017"
+      "year_label": "2017",
+      "note_en": "Using paper-level data, finds that highly novel papers are cited less in the short run but may have greater long-term impact; evaluating research with short-window citation metrics systematically undervalues novel work.",
+      "caveat_en": "Based on a particular bibliometric dataset and the authors' operational definition of novelty, so it does not generalize directly to all fields; the point is time-window bias in metrics."
     },
     {
       "id": "10.5465/amr.2007.26586086",
@@ -4187,7 +4307,9 @@
             "given": "Stacy E."
           }
         ]
-      }
+      },
+      "note_en": "Introduces methodological fit: the research question, prior research, research design, and theoretical contribution must be internally consistent; methods follow from the question and the stage of the research, not the reverse.",
+      "caveat_en": "A framework for management field research, not a one-size-fits-all standard; not verified against the full text."
     },
     {
       "id": "10.2307/258554",
@@ -4228,7 +4350,9 @@
       "year_label": "1989",
       "override": {
         "page": "490-495"
-      }
+      },
+      "note_en": "Theoretical contribution is about change, not kind: relative to existing theory, specify what factors are new (what), why (why), under what conditions (when/where), and how (how); changing only labels or settings without answering 'what changed' is hard to count as a contribution.",
+      "caveat_en": "An editorial or methodological note, not empirical research; the size of a contribution still requires domain judgment. Points are based on the abstract and general knowledge, not verified against the full text."
     },
     {
       "id": "10.4324/9780203875858",
@@ -4266,7 +4390,9 @@
       "note": "区分“知道怎么做”（knowing how）与“知道那个事实”（knowing that）：做某事的技能与能力不能被还原为一组命题知识；这一区分是后来 know-how / knowing-that 讨论的源头。",
       "caveat": "1949 年初版；此条为 60 周年 Routledge 版（2009）；哲学论证，不涉及科研训练的实证。",
       "cite_year": "2009",
-      "year_label": "2009"
+      "year_label": "2009",
+      "note_en": "Distinguishes knowing how from knowing that: the skill and ability to do something cannot be reduced to a set of propositional knowledge; this distinction is the source of later know-how/knowing-that debates.",
+      "caveat_en": "First published in 1949; this entry is the 60th-anniversary Routledge edition (2009); a philosophical argument, not empirical work on research training."
     },
     {
       "id": "polanyi-2009-tacit-dimension",
@@ -4298,7 +4424,9 @@
       "note": "提出“默会知识”（tacit knowledge）：我们知道的比能说出来的多，许多技能、判断与识别依赖长期实践中形成的、难以完全言传的知识。",
       "caveat": "1966 年初版（Doubleday），此条为 2009 年芝加哥大学出版社重印本；哲学性论述，非实证研究；不能拿它替“说不清”辩护。",
       "cite_year": "2009",
-      "year_label": "2009"
+      "year_label": "2009",
+      "note_en": "Introduces tacit knowledge: we know more than we can tell, and many skills, judgments, and recognitions rely on knowledge formed through long practice that cannot be fully put into words.",
+      "caveat_en": "First published in 1966 (Doubleday); this entry is the 2009 University of Chicago Press reprint; a philosophical discussion, not empirical research; it should not be used to excuse being unable to explain."
     },
     {
       "id": "10.1287/orsc.5.1.14",
@@ -4340,7 +4468,9 @@
       "note": "组织知识通过隐性与显性知识的持续互动（社会化、外化、组合、内化）被创造；隐性知识需要实践共同体中的互动与默会学习。",
       "caveat": "组织管理领域的理论模型，非科研训练实证；SECI 模型存在批评，不能当普遍实证规律。",
       "cite_year": "1994",
-      "year_label": "1994"
+      "year_label": "1994",
+      "note_en": "Organizational knowledge is created through continuous interaction between tacit and explicit knowledge (socialization, externalization, combination, internalization); tacit knowledge requires interaction and tacit learning in communities of practice.",
+      "caveat_en": "A theoretical model from organization and management studies, not empirical work on research training; the SECI model has been criticized and should not be treated as a universal empirical law."
     },
     {
       "id": "10.1086/392759",
@@ -4402,7 +4532,9 @@
       "note": "分析“机制”概念：由实体（entities）与活动（activities）组织起来、产生规律性变化；理解“为什么”在于给出机制说明，而不只是找相关或列定律。",
       "caveat": "科学哲学论文，例子来自生物科学；不提供做实验的操作手册。",
       "cite_year": "2000",
-      "year_label": "2000"
+      "year_label": "2000",
+      "note_en": "Analyzes the concept of mechanism: entities and activities organized so as to produce regular changes; understanding 'why' means giving a mechanistic explanation, not just finding correlations or listing laws.",
+      "caveat_en": "A philosophy of science paper with examples from biology; not an operational manual for doing experiments."
     },
     {
       "id": "10.1111/1365-2664.12321",
@@ -4447,7 +4579,9 @@
       "year_label": "2014",
       "override": {
         "title": "Bridging the knowing-doing gap: Know-who, know-what, know-why, know-how and know-when"
-      }
+      },
+      "note_en": "Distinguishes knowledge types—know-who, know-what, know-why, know-how, know-when—and argues that translating knowledge into practice requires different types working together; knowing why alone or how alone cannot close the knowing–doing gap.",
+      "caveat_en": "An editorial in applied ecology, not systematic empirical work; the typology is the authors' synthesis, not a standard definition."
     },
     {
       "id": "kaplan-1998-conduct-inquiry",
@@ -4477,7 +4611,9 @@
         "original": "1964"
       },
       "note": "方法论经典：科学方法不是固定规程，而是提出问题、选择工具与解释结果的整体探究；其中“工具定律”（law of the instrument）提醒：给小男孩一把锤子，他会觉得一切都需要敲打——工具会影响你看见什么问题。",
-      "caveat": "1964 年初版（Chandler），此条为 1998 年 Transaction 重印版；“工具定律”是比喻，不是实证结论。"
+      "caveat": "1964 年初版（Chandler），此条为 1998 年 Transaction 重印版；“工具定律”是比喻，不是实证结论。",
+      "note_en": "A methodology classic: the scientific method is not a fixed procedure but an integrated inquiry of posing questions, choosing tools, and interpreting results; the law of the instrument warns that give a small boy a hammer and he will find everything needs pounding—tools shape what problems you see.",
+      "caveat_en": "First published in 1964 (Chandler); this entry is the 1998 Transaction reprint; the law of the instrument is a metaphor, not an empirical finding."
     },
     {
       "id": "10.2307/25148625",
@@ -4568,7 +4704,9 @@
       "caveat": "面向信息系统/管理信息系统的设计科学研究；不是通用工程研究手册；'人工物'不等于任何系统实现，工程实现不自动构成设计科学贡献；要点据摘要与通识，未核全文。",
       "override": {
         "title": "Design science in information systems research"
-      }
+      },
+      "note_en": "Divides information systems research into two paradigms—behavioral science (developing and testing theories that explain or predict human and organizational behavior) and design science (extending human and organizational capabilities by building and applying artifacts); design science knowledge comes from constructing and evaluating artifacts, and the paper gives design and evaluation guidelines.",
+      "caveat_en": "Aimed at design science research in information systems; not a general engineering research manual; 'artifact' does not mean any system implementation, and engineering implementation is not automatically a design science contribution; points are based on the abstract and general knowledge, not verified against the full text."
     },
     {
       "id": "10.1002/ev.1427",
@@ -4616,7 +4754,23 @@
         "doi": "10.1002/ev.1427"
       },
       "note": "回应自然主义探究'是否严谨'的质疑，提出两套标准：trustworthiness（可信、可迁移、可依赖、可确认）与常规标准平行，authenticity 标准则直接来自新范式的假设。",
-      "caveat": "1986 年项目评估期刊文章，面向自然主义/建构主义探究与评估；是替代性质量标准，不是放宽证据要求；具体条目应配合方法与证据链使用，不能只贴标签；要点据摘要与通识，未核全文。"
+      "caveat": "1986 年项目评估期刊文章，面向自然主义/建构主义探究与评估；是替代性质量标准，不是放宽证据要求；具体条目应配合方法与证据链使用，不能只贴标签；要点据摘要与通识，未核全文。",
+      "note_en": "Responds to doubts about whether naturalistic inquiry is rigorous by proposing two sets of criteria: trustworthiness (credibility, transferability, dependability, confirmability), parallel to conventional criteria, and authenticity criteria drawn directly from the new paradigm's assumptions.",
+      "caveat_en": "A 1986 program evaluation journal article aimed at naturalistic and constructivist inquiry and evaluation; these are alternative quality criteria, not a relaxation of evidence standards; specific criteria should be used with methods and an evidence chain, not as labels alone; points are based on the abstract and general knowledge, not verified against the full text."
     }
-  ]
+  ],
+  "themes_en": {
+    "研究问题的表述": "Formulating research questions",
+    "选题与研究品味": "Choosing problems and research taste",
+    "读文献与综述": "Reading the literature and reviewing it",
+    "研究设计与实验": "Research design and experiments",
+    "实验执行与复现": "Running experiments and reproducibility",
+    "论文写作": "Writing papers",
+    "图表与汇报": "Figures and presentations",
+    "审稿与回复": "Reviewing and responding to reviewers",
+    "科研习惯与生涯": "Research habits and career",
+    "语言与表达": "Language and expression",
+    "科研判断（术语·对话·方法与第一性原理）": "Research judgment (terminology, dialogue, method, and first principles)",
+    "研究范式综述": "Research paradigms: an overview"
+  }
 }
