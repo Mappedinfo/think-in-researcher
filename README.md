@@ -13,13 +13,13 @@
 | 文件 | 说明 |
 |---|---|
 | `SKILL.md` | 入口：世界观、**招牌模板「30 秒讲清研究：背景 → 输入 → 方法 → 输出 → 评价」**、常见误区、常见做法、回答流程、引用规则、路由表 |
-| `references/<主题>.md` | 11 个主题文件（见下） |
-| `references/references.md` | 参考文献表（68 条，APA 第 7 版） |
+| `references/<主题>.md` | 12 个主题文件（见下） |
+| `references/references.md` | 参考文献表（70 条，APA 第 7 版） |
 | `references/source-notes.md` | 要点卡：短引用 → 主张转述 → 引用边界 |
 | `references/sources.json` | 文献元数据快照（Crossref / DataCite / 手工核对） |
 | `scripts/build_references.py` | 文献入库、生成与核对脚本 |
 
-主题文件：`research-framing` · `choosing-problems` · `literature-reading` · `research-design` ·
+主题文件：`research-paradigms` · `research-framing` · `choosing-problems` · `literature-reading` · `research-design` ·
 `experiment-practice` · `paper-writing` · `plain-language` · `figures-and-talks` · `review-and-rebuttal` · `research-life` ·
 `research-judgment`
 

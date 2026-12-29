@@ -2,7 +2,7 @@
 
 > 本文件由 `scripts/build_references.py build` 从 `sources.json` 生成，请勿手改——增删文献改 `sources.json` 后重新 build。
 > 每条的作者、年份、卷期页与 DOI 取自 Crossref / DataCite 的注册记录；HTML 注释里是 DOI 或手工条目编号。
-> 共 68 条。
+> 共 70 条。
 
 Adler, M. J., & Van Doren, C. (1972). *How to read a book: The classic guide to intelligent reading*. Simon & Schuster.
 <!-- adler-1972-how-read -->
@@ -61,6 +61,9 @@ Gu, J., & Bourne, P. E. (2007). Ten simple rules for graduate students. *PLoS Co
 Hamming, R. W. (1986, March 7). *You and your research*. Princeton University. https://www.cs.princeton.edu/~jrex/teaching/spring2005/fft/hamming.html
 <!-- hamming-1986-you-your -->
 
+Hevner, A. R., March, S. T., Park, J., & Ram, S. (2004). Design science in information systems research. *MIS Quarterly*, *28*(1), 75–106. https://doi.org/10.2307/25148625
+<!-- 10.2307/25148625 -->
+
 Hicks, D., Wouters, P., Waltman, L., de Rijcke, S., & Rafols, I. (2015). Bibliometrics: The Leiden Manifesto for research metrics. *Nature*, *520*(7548), 429–431. https://doi.org/10.1038/520429a
 <!-- 10.1038/520429a -->
 
@@ -93,6 +96,9 @@ Kuhn, T. S. (1996). *The structure of scientific revolutions*. University of Chi
 
 Lee, C. J., Sugimoto, C. R., Zhang, G., & Cronin, B. (2013). Bias in peer review. *Journal of the American Society for Information Science and Technology*, *64*(1), 2–17. https://doi.org/10.1002/asi.22784
 <!-- 10.1002/asi.22784 -->
+
+Lincoln, Y. S., & Guba, E. G. (1986). But is it rigorous? Trustworthiness and authenticity in naturalistic evaluation. *New Directions for Program Evaluation*, *1986*(30), 73–84. https://doi.org/10.1002/ev.1427
+<!-- 10.1002/ev.1427 -->
 
 Machamer, P., Darden, L., & Craver, C. F. (2000). Thinking about mechanisms. *Philosophy of Science*, *67*(1), 1–25. https://doi.org/10.1086/392759
 <!-- 10.1086/392759 -->

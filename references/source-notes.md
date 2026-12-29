@@ -97,6 +97,11 @@
 - **Schwartz (2008)** The importance of stupidity in scientific research. 科研中最难受的不是'不知道'，而是'知道自己不知道什么'：从解题转向发现问题时的那种'愚蠢感'是正常的，它标志着你进入了真正的研究。 *边界*：一篇一页的随笔（Journal of Cell Science），适合用来安慰和鼓励学生，不是方法论。
 - **Steinhardt (2018)** Research as a stochastic decision process. 研究是在高不确定性任务序列中做决策：按'单位时间内最快降低不确定性'排序，而不是按'从易到难'；把任务拆成 20 分钟到 2 小时的小块，优先做能证伪当前假设的实验。 *边界*：作者自述的经验框架；页面未标日期，2018 据页面源码与作者站点（简报原记 2015）。
 
+## 研究范式综述
+
+- **Hevner et al. (2004)** Design science in information systems research. 把信息系统研究分为行为科学（发展并检验解释或预测人类与组织行为的理论）与设计科学（通过构建并应用人工物扩展人类与组织能力）两种范式；设计科学的知识来自人工物的构建与评价，并给出设计与评价的准则。 *边界*：面向信息系统/管理信息系统的设计科学研究；不是通用工程研究手册；'人工物'不等于任何系统实现，工程实现不自动构成设计科学贡献；要点据摘要与通识，未核全文。
+- **Lincoln & Guba (1986)** But is it rigorous? Trustworthiness and authenticity in naturalistic evaluation. 回应自然主义探究'是否严谨'的质疑，提出两套标准：trustworthiness（可信、可迁移、可依赖、可确认）与常规标准平行，authenticity 标准则直接来自新范式的假设。 *边界*：1986 年项目评估期刊文章，面向自然主义/建构主义探究与评估；是替代性质量标准，不是放宽证据要求；具体条目应配合方法与证据链使用，不能只贴标签；要点据摘要与通识，未核全文。
+
 ## 研究设计与实验
 
 - **Kass et al. (2016)** Ten Simple Rules for Effective Statistical Practice. 统计实践从设计开始：明确要估计的效应与变异来源，保证样本量与随机化，区分验证性分析与探索性分析，报告不确定性而不是只报 p 值。 *边界*：Ten Simple Rules 系列的经验性建议。

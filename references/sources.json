@@ -4478,6 +4478,145 @@
       },
       "note": "方法论经典：科学方法不是固定规程，而是提出问题、选择工具与解释结果的整体探究；其中“工具定律”（law of the instrument）提醒：给小男孩一把锤子，他会觉得一切都需要敲打——工具会影响你看见什么问题。",
       "caveat": "1964 年初版（Chandler），此条为 1998 年 Transaction 重印版；“工具定律”是比喻，不是实证结论。"
+    },
+    {
+      "id": "10.2307/25148625",
+      "kind": "doi",
+      "theme": "研究范式综述",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Design Science in Information Systems Research1",
+        "container": "MIS Quarterly",
+        "authors": [
+          {
+            "given": "Alan R.",
+            "family": "Hevner",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Information Systems and Decision Sciences, College of Business Administration, University of South Florida, Tampa, FL 33620, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Salvatore T.",
+            "family": "March",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Own Graduate School of Management, Vanderbilt University, Nashville, TN 37203, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Jinsoo",
+            "family": "Park",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "College of Business Administration, Korea University, Seoul, 136-701, Korea"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Sudha",
+            "family": "Ram",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Management Information Systems, Eller College of Business and Public Administration, University of Arizona, Tucson, AZ 85721, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2004,
+        "volume": "28",
+        "issue": "1",
+        "page": "75-106",
+        "publisher": "MIS Quarterly",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.2307/25148625"
+      },
+      "note": "把信息系统研究分为行为科学（发展并检验解释或预测人类与组织行为的理论）与设计科学（通过构建并应用人工物扩展人类与组织能力）两种范式；设计科学的知识来自人工物的构建与评价，并给出设计与评价的准则。",
+      "caveat": "面向信息系统/管理信息系统的设计科学研究；不是通用工程研究手册；'人工物'不等于任何系统实现，工程实现不自动构成设计科学贡献；要点据摘要与通识，未核全文。",
+      "override": {
+        "title": "Design science in information systems research"
+      }
+    },
+    {
+      "id": "10.1002/ev.1427",
+      "kind": "doi",
+      "theme": "研究范式综述",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "But is it rigorous? Trustworthiness and authenticity in naturalistic evaluation",
+        "container": "New Directions for Program Evaluation",
+        "authors": [
+          {
+            "given": "Yvonna S.",
+            "family": "Lincoln",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Egon G.",
+            "family": "Guba",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 1986,
+        "volume": "1986",
+        "issue": "30",
+        "page": "73-84",
+        "publisher": "Wiley",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1002/ev.1427"
+      },
+      "note": "回应自然主义探究'是否严谨'的质疑，提出两套标准：trustworthiness（可信、可迁移、可依赖、可确认）与常规标准平行，authenticity 标准则直接来自新范式的假设。",
+      "caveat": "1986 年项目评估期刊文章，面向自然主义/建构主义探究与评估；是替代性质量标准，不是放宽证据要求；具体条目应配合方法与证据链使用，不能只贴标签；要点据摘要与通识，未核全文。"
     }
   ]
 }
